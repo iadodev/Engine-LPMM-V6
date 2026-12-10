@@ -1,0 +1,1689 @@
+{
+ "geradoDe": "projects/*/narracao.txt",
+ "fontes": [
+  "projects/dia-e-noite/narracao.txt",
+  "projects/exemplo-casa/narracao.txt",
+  "projects/exemplo-v4/narracao.txt",
+  "projects/exemplo-v5/narracao.txt",
+  "projects/fim-do-onibus-fretado-escolar/narracao.txt",
+  "projects/simulacao-de-pais-casa-do-streamer/narracao.txt",
+  "projects/simulacao-pais-atualizacao-1/narracao.txt"
+ ],
+ "aviso": "Candidatos por heurística local; confira se cada termo é mesmo um substantivo sem asset/receita.",
+ "faltas": [
+  {
+   "termo": "pra",
+   "contagem": 8,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "regra",
+   "contagem": 7,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "comentario",
+   "contagem": 6,
+   "projetos": [
+    "dia-e-noite",
+    "exemplo-v5",
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "mil",
+   "contagem": 6,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "morador",
+   "contagem": 6,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "seguidor",
+   "contagem": 5,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "oito",
+   "contagem": 4,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "rede",
+   "contagem": 4,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "terra",
+   "contagem": 4,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "trinta",
+   "contagem": 4,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "vinte",
+   "contagem": 4,
+   "projetos": [
+    "dia-e-noite",
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "comenta",
+   "contagem": 3,
+   "projetos": [
+    "exemplo-casa",
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "duzento",
+   "contagem": 3,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "filho",
+   "contagem": 3,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "instagram",
+   "contagem": 3,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "leva",
+   "contagem": 3,
+   "projetos": [
+    "dia-e-noite",
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "manha",
+   "contagem": 3,
+   "projetos": [
+    "dia-e-noite",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "prefeitura",
+   "contagem": 3,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "pro",
+   "contagem": 3,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "proxima",
+   "contagem": 3,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "quatro",
+   "contagem": 3,
+   "projetos": [
+    "dia-e-noite",
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "quatrocento",
+   "contagem": 3,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "ser",
+   "contagem": 3,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "traz",
+   "contagem": 3,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "tudo",
+   "contagem": 3,
+   "projetos": [
+    "exemplo-v4",
+    "exemplo-v5",
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "youtube",
+   "contagem": 3,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "acostamento",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "alguem",
+   "contagem": 2,
+   "projetos": [
+    "dia-e-noite",
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "aperta",
+   "contagem": 2,
+   "projetos": [
+    "exemplo-v5"
+   ]
+  },
+  {
+   "termo": "contra",
+   "contagem": 2,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "contrato",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "convenio",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "curte",
+   "contagem": 2,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "dele",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "foi",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "governo",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "manda",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "mandar",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "mata",
+   "contagem": 2,
+   "projetos": [
+    "exemplo-v4",
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "milhare",
+   "contagem": 2,
+   "projetos": [
+    "dia-e-noite",
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "misterioso",
+   "contagem": 2,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "nem",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "noite",
+   "contagem": 2,
+   "projetos": [
+    "dia-e-noite",
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "num",
+   "contagem": 2,
+   "projetos": [
+    "exemplo-v4",
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "paulo",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "pequena",
+   "contagem": 2,
+   "projetos": [
+    "exemplo-casa",
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "propria",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "quilometro",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "seguir",
+   "contagem": 2,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "sozinha",
+   "contagem": 2,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "sozinho",
+   "contagem": 2,
+   "projetos": [
+    "exemplo-v4",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "sumir",
+   "contagem": 2,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "tao",
+   "contagem": 2,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "tiktok",
+   "contagem": 2,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "tinha",
+   "contagem": 2,
+   "projetos": [
+    "exemplo-v5",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "valvula",
+   "contagem": 2,
+   "projetos": [
+    "exemplo-v5"
+   ]
+  },
+  {
+   "termo": "veio",
+   "contagem": 2,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar",
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "vulto",
+   "contagem": 2,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "zero",
+   "contagem": 2,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer",
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "acao",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "acorda",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "acordam",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "acucar",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "afasta",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "alcanca",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "alem",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "ana",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "aparece",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "aparecer",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "arrisca",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "assusta",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "atra",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "atrasar",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "aviso",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "bate",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "bia",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "bolha",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "caminho",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "carbonico",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "caro",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "casca",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "cento",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "cinco",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "cinquenta",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "claro",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "claudia",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "colhe",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "come",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "comer",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "comigo",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "comodo",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-casa"
+   ]
+  },
+  {
+   "termo": "completa",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "comprar",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "conselho",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "contrata",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "corrigia",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "criterio",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "crocante",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "cuidar",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "daqui",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "dar",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "defender",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "depende",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "descobrir",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-casa"
+   ]
+  },
+  {
+   "termo": "dezena",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-casa"
+   ]
+  },
+  {
+   "termo": "dezenove",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "direito",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v5"
+   ]
+  },
+  {
+   "termo": "diretoria",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "disse",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "disso",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "doente",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "doze",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "dudu",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "dura",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "duro",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "duzenta",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "embora",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "enquanto",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "ensino",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "escreve",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "escrito",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "escuro",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "espalha",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-casa"
+   ]
+  },
+  {
+   "termo": "esqueci",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "esquina",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "estadual",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "estranho",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "existe",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "falta",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "favorito",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "feio",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "ferraz",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "fez",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "finalzinho",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "flavin",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "fofinho",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "frota",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "fungo",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "gabriel",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "gas",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "gastar",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v5"
+   ]
+  },
+  {
+   "termo": "guarulho",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "gustavo",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "heitor",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "helena",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "henrique",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "horario",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "ilusao",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "infancia",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "inteira",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "irregularidade",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "joaozinho",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "jose",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "julho",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "junto",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v5"
+   ]
+  },
+  {
+   "termo": "justica",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "kauan",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "lee",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "levar",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "levarem",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "libera",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v5"
+   ]
+  },
+  {
+   "termo": "lory",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "luca",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "lukita",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "luze",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "madeiramento",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-casa"
+   ]
+  },
+  {
+   "termo": "maioria",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-casa"
+   ]
+  },
+  {
+   "termo": "mantem",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "mantinha",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "mapa",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "marcia",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "meia",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "meno",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "miguel",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "minusculo",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "moradore",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "mostre",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "nascer",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "negarem",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "nele",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "nessa",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "ninguem",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "noventa",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "numa",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "oficial",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "oitenta",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "perigo",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "perigosa",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "piao",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "pilare",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-casa"
+   ]
+  },
+  {
+   "termo": "piracicaba",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "pire",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "presa",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "presta",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "procure",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "promotoria",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "quinhenta",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "quiserem",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "reavaliacao",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "reclamar",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "repara",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "resolucao",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "resolve",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "ribeirao",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "rodovia",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "rodrigue",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "samuel",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "scachetti",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "segredo",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "segue",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "seguinte",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "segunda",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "seguro",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "sessenta",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "sete",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "silva",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "social",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "some",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "suzano",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "tarde",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "tentativa",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "toa",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v5"
+   ]
+  },
+  {
+   "termo": "torta",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v5"
+   ]
+  },
+  {
+   "termo": "trabalhar",
+   "contagem": 1,
+   "projetos": [
+    "dia-e-noite"
+   ]
+  },
+  {
+   "termo": "trazer",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "trocar",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "tutelar",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "uau",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v4"
+   ]
+  },
+  {
+   "termo": "ultima",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-pais-atualizacao-1"
+   ]
+  },
+  {
+   "termo": "vaga",
+   "contagem": 1,
+   "projetos": [
+    "simulacao-de-pais-casa-do-streamer"
+   ]
+  },
+  {
+   "termo": "vasconcelo",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  },
+  {
+   "termo": "visto",
+   "contagem": 1,
+   "projetos": [
+    "exemplo-v5"
+   ]
+  },
+  {
+   "termo": "zona",
+   "contagem": 1,
+   "projetos": [
+    "fim-do-onibus-fretado-escolar"
+   ]
+  }
+ ]
+}

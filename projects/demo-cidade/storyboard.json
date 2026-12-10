@@ -1,0 +1,216 @@
+{
+ "versao": 5,
+ "titulo": "demo-cidade — cidade viva com horizonte",
+ "narrador": "guia",
+ "ritmo": "continuo",
+ "musica": "curiosidade",
+ "ambiente": {
+  "fundo": "cidade"
+ },
+ "vida": {
+  "populacao": 0.8
+ },
+ "mundo": {
+  "personagens": [
+   {
+    "id": "guia",
+    "preset": "mundinho",
+    "pos": [
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ "cenas": [
+  {
+   "frases": [
+    1
+   ],
+   "nota": "A cidade nunca para, tem gente andando e carro passando.",
+   "ambiente": {
+    "horario": "dia"
+   },
+   "textos": [
+    {
+     "texto": "A CIDADE VIVA",
+     "estilo": "titulo"
+    }
+   ],
+   "camera": "geral:guia",
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "wave"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "carro0",
+     "asset": "carro_sedan",
+     "pos": [
+      -14,
+      -7
+     ],
+     "movimentos": [
+      {
+       "para": [
+        14,
+        -7
+       ],
+       "de": "+0",
+       "ate": "+5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "frases": [
+    2
+   ],
+   "nota": "Lá no fundo dá para ver os prédios e as montanhas.",
+   "ambiente": {
+    "horario": "dia"
+   },
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     0,
+     3,
+     16
+    ],
+    "olha": [
+     0,
+     10,
+     -60
+    ]
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "point"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "carro1",
+     "asset": "carro_sedan",
+     "pos": [
+      -14,
+      -7
+     ],
+     "movimentos": [
+      {
+       "para": [
+        14,
+        -7
+       ],
+       "de": "+0",
+       "ate": "+5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "frases": [
+    3
+   ],
+   "nota": "No fim da tarde as luzes começam a acender.",
+   "ambiente": {
+    "horario": "tarde"
+   },
+   "camera": {
+    "alvo": "guia",
+    "plano": "geral",
+    "elevacao": 4,
+    "fov": 55
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "present"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "carro2",
+     "asset": "carro_sedan",
+     "pos": [
+      -14,
+      -7
+     ],
+     "movimentos": [
+      {
+       "para": [
+        14,
+        -7
+       ],
+       "de": "+0",
+       "ate": "+5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "frases": [
+    4
+   ],
+   "nota": "Você mora numa cidade grande ou pequena?",
+   "ambiente": {
+    "horario": "noite"
+   },
+   "textos": [
+    {
+     "texto": "GRANDE OU PEQUENA?",
+     "estilo": "pergunta"
+    }
+   ],
+   "camera": "medio:guia",
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "look_around"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "carro3",
+     "asset": "carro_sedan",
+     "pos": [
+      -14,
+      -7
+     ],
+     "movimentos": [
+      {
+       "para": [
+        14,
+        -7
+       ],
+       "de": "+0",
+       "ate": "+5"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

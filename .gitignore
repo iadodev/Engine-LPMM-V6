@@ -1,0 +1,16 @@
+node_modules/
+.voz/
+.env
+projects/*/render/
+graphify-out/cache/
+*.wav
+*.mp4
+projects/_teste-*/
+*.zip
+prova-final-resultados/
+*.log
+rust/target/
+.claude/worktrees/
+verificacao/**/*.bmp
+verificacao/**/*.mmcena
+verificacao/**/*.mmcena.manifesto.json

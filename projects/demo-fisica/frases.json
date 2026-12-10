@@ -1,0 +1,6 @@
+[
+ {"n": 1, "texto": "Empurre a caixa e a bola da mesa e veja o que acontece.", "inicio": 0, "fim": 5},
+ {"n": 2, "texto": "A bola rola, bate na outra e passa o empurrão para frente.", "inicio": 5, "fim": 10},
+ {"n": 3, "texto": "Cada coisa quica de um jeito, a bola vermelha sobe mais alto.", "inicio": 10, "fim": 15},
+ {"n": 4, "texto": "E aí, você acha que a caixa ou a bola chega primeiro no chão?", "inicio": 15, "fim": 20}
+]

@@ -1,0 +1,243 @@
+{
+  "versao": 6,
+  "titulo": "demo-camera — drone, grua, perseguição e chaves",
+  "narrador": "guia",
+  "ritmo": "continuo",
+  "musica": "curiosidade",
+  "ambiente": {
+    "fundo": "bairro"
+  },
+  "vida": {
+    "populacao": 0.6
+  },
+  "mundo": {
+    "personagens": [
+      {
+        "id": "guia",
+        "preset": "mundinho",
+        "pos": [
+          2,
+          2
+        ]
+      }
+    ],
+    "objetos": [
+      {
+        "id": "casa",
+        "asset": "casa_simples",
+        "pos": [
+          0,
+          -14
+        ]
+      }
+    ]
+  },
+  "cenas": [
+    {
+      "frases": [
+        1
+      ],
+      "nota": "A câmera pode voar alto e mostrar o bairro inteiro.",
+      "textos": [
+        {
+          "texto": "CÂMERA VOANDO",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "tipo": "drone",
+        "alvo": "casa",
+        "raio": 30,
+        "altura": 24,
+        "graus": 80
+      },
+      "personagens": [
+        {
+          "id": "guia",
+          "acoes": [
+            {
+              "clip": "wave"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "id": "carro0",
+          "asset": "carro_sedan",
+          "pos": [
+            -16,
+            -6
+          ],
+          "movimentos": [
+            {
+              "para": [
+                16,
+                -6
+              ],
+              "de": "+0",
+              "ate": "+4.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frases": [
+        2
+      ],
+      "nota": "Ela também sobe devagar e revela a casa.",
+      "camera": {
+        "tipo": "revela",
+        "alvo": "casa"
+      },
+      "personagens": [
+        {
+          "id": "guia",
+          "acoes": [
+            {
+              "clip": "point"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "id": "carro1",
+          "asset": "carro_sedan",
+          "pos": [
+            -16,
+            -6
+          ],
+          "movimentos": [
+            {
+              "para": [
+                16,
+                -6
+              ],
+              "de": "+0",
+              "ate": "+4.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frases": [
+        3
+      ],
+      "nota": "Ou corre atrás do carro pela rua.",
+      "camera": {
+        "tipo": "segue",
+        "alvo": "carro2",
+        "angulo": 200,
+        "altura": 4.5
+      },
+      "personagens": [
+        {
+          "id": "guia",
+          "acoes": [
+            {
+              "clip": "cheer"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "id": "carro2",
+          "asset": "carro_sedan",
+          "pos": [
+            -16,
+            -6
+          ],
+          "movimentos": [
+            {
+              "para": [
+                16,
+                -6
+              ],
+              "de": "+0",
+              "ate": "+4.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frases": [
+        4
+      ],
+      "nota": "Qual movimento de câmera você achou mais bonito?",
+      "textos": [
+        {
+          "texto": "QUAL O MELHOR?",
+          "estilo": "pergunta"
+        }
+      ],
+      "camera": {
+        "tipo": "chaves",
+        "chaves": [
+          {
+            "t": 0,
+            "pos": [
+              8,
+              2,
+              10
+            ],
+            "olha": "guia"
+          },
+          {
+            "t": 2.5,
+            "pos": [
+              0,
+              3,
+              9
+            ],
+            "olha": "guia"
+          },
+          {
+            "t": 5,
+            "pos": [
+              -8,
+              4,
+              10
+            ],
+            "olha": "casa"
+          }
+        ]
+      },
+      "personagens": [
+        {
+          "id": "guia",
+          "acoes": [
+            {
+              "clip": "talk",
+              "emocao": "curioso"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "id": "carro3",
+          "asset": "carro_sedan",
+          "pos": [
+            -16,
+            -6
+          ],
+          "movimentos": [
+            {
+              "para": [
+                16,
+                -6
+              ],
+              "de": "+0",
+              "ate": "+4.6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

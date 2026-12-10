@@ -1,0 +1,396 @@
+{
+ "versao": 6,
+ "titulo": "demo-ambiente — chão em corte, fundo povoado e raios de sol",
+ "narrador": "guia",
+ "ritmo": "continuo",
+ "musica": "curiosidade",
+ "ambiente": {
+  "fundo": "bairro",
+  "horario": "dia"
+ },
+ "mundo": {
+  "personagens": [
+   {
+    "id": "guia",
+    "preset": "mundinho",
+    "pos": [
+     2.6,
+     1.5
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "id": "casa",
+    "asset": "casa_simples",
+    "pos": [
+     0,
+     -2.6
+    ]
+   },
+   {
+    "id": "cano",
+    "asset": "tubo",
+    "pos": [
+     -1.6,
+     0,
+     2.45
+    ],
+    "params": {
+     "pontos": [
+      [
+       0,
+       0.3,
+       0
+      ],
+      [
+       0,
+       -1.3,
+       0
+      ],
+      [
+       0.6,
+       -1.9,
+       0
+      ],
+      [
+       7,
+       -2.3,
+       0
+      ]
+     ],
+     "raio": 0.18,
+     "cor": "#e3cf9f"
+    },
+    "opacidade": 0.45
+   },
+   {
+    "id": "estaca1",
+    "asset": "forma",
+    "pos": [
+     -2.9,
+     -3.4,
+     2.3
+    ],
+    "params": {
+     "tipo": "cilindro",
+     "tamanho": [
+      0.4,
+      3.3,
+      0.4
+     ],
+     "cor": "#b9b4aa"
+    }
+   },
+   {
+    "id": "estaca2",
+    "asset": "forma",
+    "pos": [
+     2.9,
+     -3.4,
+     2.3
+    ],
+    "params": {
+     "tipo": "cilindro",
+     "tamanho": [
+      0.4,
+      3.3,
+      0.4
+     ],
+     "cor": "#b9b4aa"
+    }
+   }
+  ]
+ },
+ "cenas": [
+  {
+   "frases": [
+    1
+   ],
+   "nota": "Olha a casa em corte, com o cano e as estacas enterrados embaixo dela.",
+   "ambiente": {
+    "corte": {
+     "eixo": "z",
+     "em": 2,
+     "camadas": [
+      "grama",
+      "terra",
+      "argila",
+      "areia",
+      "rocha"
+     ],
+     "profundidade": 6
+    }
+   },
+   "textos": [
+    {
+     "texto": "CASA EM CORTE",
+     "estilo": "titulo"
+    }
+   ],
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "point"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "agua",
+     "caminho": [
+      [
+       -1.6,
+       0.3,
+       2.45
+      ],
+      [
+       -1.6,
+       -1.3,
+       2.45
+      ],
+      [
+       -1,
+       -1.9,
+       2.45
+      ],
+      [
+       5.4,
+       -2.3,
+       2.45
+      ]
+     ],
+     "taxa": 30
+    }
+   ],
+   "objetos": [
+    {
+     "id": "estaca1",
+     "anim": {
+      "pulsa": 0.04
+     }
+    },
+    {
+     "id": "estaca2",
+     "anim": {
+      "pulsa": 0.04
+     }
+    }
+   ],
+   "camera": {
+    "alvo": "casa",
+    "plano": "geral",
+    "elevacao": 1.5,
+    "fov": 60
+   }
+  },
+  {
+   "frases": [
+    2
+   ],
+   "nota": "Embaixo da grama vem terra, argila, areia e rocha lá no fundo.",
+   "ambiente": {
+    "corte": {
+     "eixo": "z",
+     "em": 2,
+     "camadas": [
+      "grama",
+      "terra",
+      "argila",
+      "areia",
+      "rocha"
+     ],
+     "profundidade": 6
+    }
+   },
+   "textos": [
+    {
+     "texto": "5 CAMADAS DE SOLO",
+     "estilo": "dado",
+     "de": "+1"
+    }
+   ],
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "surprised"
+      }
+     ],
+     "movimentos": [
+      {
+       "para": [
+        1.2,
+        1.5
+       ],
+       "de": "+0",
+       "ate": "+3"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "agua",
+     "caminho": [
+      [
+       -1.6,
+       0.3,
+       2.45
+      ],
+      [
+       -1.6,
+       -1.3,
+       2.45
+      ],
+      [
+       -1,
+       -1.9,
+       2.45
+      ],
+      [
+       5.4,
+       -2.3,
+       2.45
+      ]
+     ],
+     "taxa": 30
+    }
+   ],
+   "camera": {
+    "alvo": "cano",
+    "plano": "medio",
+    "angulo": 12,
+    "elevacao": -0.5,
+    "deriva": 8
+   }
+  },
+  {
+   "frases": [
+    3
+   ],
+   "nota": "Lá longe, os morros do bairro ficam cheios de casinhas até o horizonte.",
+   "textos": [
+    {
+     "texto": "MORROS CHEIOS DE CASAS",
+     "estilo": "destaque",
+     "de": "+1"
+    }
+   ],
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "wave"
+      }
+     ],
+     "movimentos": [
+      {
+       "para": [
+        5.5,
+        -1.5
+       ],
+       "de": "+0",
+       "ate": "+4.5"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "travelling",
+    "de": {
+     "pos": [
+      8,
+      8,
+      16
+     ],
+     "olha": [
+      -10,
+      6,
+      -150
+     ]
+    },
+    "para": {
+     "pos": [
+      2,
+      10,
+      18
+     ],
+     "olha": [
+      -30,
+      6,
+      -150
+     ]
+    }
+   }
+  },
+  {
+   "frases": [
+    4
+   ],
+   "nota": "E no fim da tarde, você já reparou nos raios do sol girando?",
+   "ambiente": {
+    "horario": "tarde",
+    "fundo": "campo"
+   },
+   "textos": [
+    {
+     "texto": "JÁ VIU OS RAIOS DO SOL?",
+     "estilo": "pergunta"
+    }
+   ],
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "shrug"
+      }
+     ],
+     "movimentos": [
+      {
+       "para": [
+        1,
+        3
+       ],
+       "de": "+0",
+       "ate": "+3"
+      }
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "folhas",
+     "area": [
+      -6,
+      -6,
+      6,
+      4
+     ],
+     "altura": 7,
+     "taxa": 10
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     0,
+     8,
+     12
+    ],
+    "olha": [
+     4,
+     11,
+     -40
+    ],
+    "fov": 78
+   }
+  }
+ ]
+}

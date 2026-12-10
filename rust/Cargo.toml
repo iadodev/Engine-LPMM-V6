@@ -1,0 +1,12 @@
+[package]
+name = "mundomodelado-render"
+version = "0.1.0"
+edition = "2021"
+description = "Renderizador nativo da V5 Rust (wgpu headless). Etapa 5: carregador .mmcena."
+
+[dependencies]
+wgpu = "30"
+pollster = "0.4"
+
+[profile.release]
+opt-level = 3

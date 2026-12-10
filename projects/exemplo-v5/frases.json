@@ -1,0 +1,56 @@
+[
+ {
+  "n": 1,
+  "texto": "Você aperta o botão e a água desce de uma vez. Mas o que acontece dentro da descarga?",
+  "inicio": 0,
+  "fim": 5.0
+ },
+ {
+  "n": 2,
+  "texto": "Vamos ver a descarga por dentro, como funciona cada parte.",
+  "inicio": 5.0,
+  "fim": 10.0
+ },
+ {
+  "n": 3,
+  "texto": "Quando você aperta, a válvula abre e a água da caixa corre para o vaso.",
+  "inicio": 10.0,
+  "fim": 15.0
+ },
+ {
+  "n": 4,
+  "texto": "A boia desce junto com o nível da água e libera a entrada.",
+  "inicio": 15.0,
+  "fim": 20.0
+ },
+ {
+  "n": 5,
+  "texto": "Depois a válvula fecha, a caixa enche de novo e a boia sobe.",
+  "inicio": 20.0,
+  "fim": 25.0
+ },
+ {
+  "n": 6,
+  "texto": "Quando a boia chega no ponto certo, ela fecha a entrada e para tudo.",
+  "inicio": 25.0,
+  "fim": 30.0
+ },
+ {
+  "n": 7,
+  "texto": "É um ciclo simples: abrir, descer, encher e fechar, sem gastar água à toa.",
+  "inicio": 30.0,
+  "fim": 35.0
+ },
+ {
+  "n": 8,
+  "texto": "Se a boia fica torta, a caixa nunca enche direito e fica vazando.",
+  "inicio": 35.0,
+  "fim": 40.0
+ },
+ {
+  "n": 9,
+  "texto": "Você já tinha visto uma descarga por dentro? Conta nos comentários!",
+  "inicio": 40.0,
+  "fim": 45.0
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {"n": 1, "texto": "Cinco caixas empilhadas ficam de pé, paradas, sem tremer nem um pouco.", "inicio": 0, "fim": 5},
+ {"n": 2, "texto": "Quando alguém anda contra a caixa, ela é empurrada pelo chão.", "inicio": 5, "fim": 10},
+ {"n": 3, "texto": "Um muro velho racha e vira um monte de blocos que caem e se espalham.", "inicio": 10, "fim": 15},
+ {"n": 4, "texto": "Na cena seguinte a caixa continua exatamente onde parou.", "inicio": 15, "fim": 20},
+ {"n": 5, "texto": "E aí, você empilharia uma caixa a mais nessa pilha?", "inicio": 20, "fim": 25}
+]

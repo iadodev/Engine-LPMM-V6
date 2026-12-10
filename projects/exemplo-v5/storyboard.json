@@ -1,0 +1,20 @@
+{
+ "versao": 5,
+ "titulo": "exemplo-v5 — a descarga por dentro",
+ "narrador": "guia",
+ "ritmo": "continuo",
+ "musica": "curiosidade",
+ "ambiente": {"fundo": "banheiro"},
+ "mundo": {"personagens": [{"id": "guia", "preset": "mundinho", "pos": [2.2, 2]}], "objetos": [{"id": "descarga", "asset": "descarga", "pos": [0, 0]}]},
+ "cenas": [
+  {"frases": [1], "nota": "Você aperta o botão e a água desce de uma vez. Mas o que acontece dentro da descarga?", "textos": [{"texto": "A DESCARGA POR DENTRO", "estilo": "titulo"}], "objetos": [{"id": "descarga", "funcionar": true, "fluxo_interno": true, "dentro": {"de": "+1.6"}}], "camera": "medio:descarga"},
+  {"frases": [2], "nota": "Vamos ver a descarga por dentro, como funciona cada parte.", "receitas": [{"receita": "por_dentro", "id": "descarga", "asset": "descarga"}]},
+  {"frases": [3], "nota": "Quando você aperta, a válvula abre e a água da caixa corre para o vaso.", "objetos": [{"id": "descarga", "dentro": true, "rotulos": true, "destacar": true, "funcionar": true, "fluxo_interno": true}], "camera": "geral:descarga"},
+  {"frases": [4], "nota": "A boia desce junto com o nível da água e libera a entrada.", "objetos": [{"id": "descarga", "dentro": true, "rotulos": ["boia"], "destacar": "boia", "funcionar": 0.7}], "camera": "close:descarga"},
+  {"frases": [5], "nota": "Depois a válvula fecha, a caixa enche de novo e a boia sobe.", "objetos": [{"id": "descarga", "dentro": true, "rotulos": true, "funcionar": true, "fluxo_interno": true}], "passos": ["abre", "desce", "enche", "fecha"], "camera": "geral:descarga"},
+  {"frases": [6], "nota": "Quando a boia chega no ponto certo, ela fecha a entrada e para tudo.", "objetos": [{"id": "descarga", "dentro": true, "destacar": "boia", "funcionar": 0.5}], "camera": "medio:descarga"},
+  {"frases": [7], "nota": "É um ciclo simples: abrir, descer, encher e fechar, sem gastar água à toa.", "objetos": [{"id": "descarga", "dentro": true, "rotulos": true, "funcionar": true}], "camera": "geral:descarga"},
+  {"frases": [8], "nota": "Se a boia fica torta, a caixa nunca enche direito e fica vazando.", "objetos": [{"id": "descarga", "dentro": true, "funcionar": 0.4, "fluxo_interno": true}], "receitas": [{"receita": "erro", "texto": "VAZANDO!"}], "camera": "medio:descarga"},
+  {"frases": [9], "nota": "Você já tinha visto uma descarga por dentro? Conta nos comentários!", "receitas": [{"receita": "parabens", "quem": "guia"}], "objetos": [{"id": "descarga"}], "personagens": [{"id": "guia", "acoes": [{"clip": "jump", "expressao": "happy"}]}], "textos": [{"texto": "VOCÊ JÁ SABIA?", "estilo": "pergunta"}], "camera": "medio:guia"}
+ ]
+}

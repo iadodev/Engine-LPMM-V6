@@ -1,0 +1,84 @@
+{
+  "ambiente": {
+    "fundo": "campo"
+  },
+  "cenas": [
+    {
+      "camera": {
+        "olha": [0, 1.4, 0],
+        "pos": [0, 3.4, 13],
+        "tipo": "fixa"
+      },
+      "detalhe": false,
+      "duracao": 3
+    }
+  ],
+  "diretor": false,
+  "duracao": 3,
+  "horario": [
+    ["inicio", "dia"]
+  ],
+  "mundo": {
+    "objetos": [
+      {
+        "asset": "chao",
+        "escala": 2,
+        "id": "chao",
+        "pos": [0, -2]
+      },
+      {
+        "asset": "descarga",
+        "dentro": [
+          [0, 0],
+          [0.8, 1]
+        ],
+        "destacar": [
+          [0.9, "boia"],
+          [1.9, "vedante"]
+        ],
+        "escala": 3,
+        "fluxo_interno": true,
+        "funcionar": [
+          [0, 1]
+        ],
+        "id": "descarga",
+        "pos": [-1.7, 0],
+        "rotulos": ["boia", "vedante", "sifao"]
+      },
+      {
+        "asset": "casa_simples",
+        "corte": {
+          "ate": 1.8,
+          "de": 0.3,
+          "eixo": "z"
+        },
+        "escala": 0.5,
+        "id": "casa",
+        "pos": [1.9, -1.6]
+      },
+      {
+        "asset": "carro_sedan",
+        "contorno": true,
+        "escala": 0.8,
+        "explodir": [
+          [0.4, 0],
+          [1.6, 1],
+          [2.8, 0.2]
+        ],
+        "giro": 90,
+        "id": "carro",
+        "pos": [0, 2.4],
+        "raiox": [
+          [0.4, 0],
+          [1.6, 0.8],
+          [2.8, 0.3]
+        ]
+      }
+    ]
+  },
+  "musica": "alegre",
+  "ritmo": "continuo",
+  "titulo": "FIXTURE RUST - DIDATICOS E POR DENTRO",
+  "versao": 5,
+  "vida": false
+}

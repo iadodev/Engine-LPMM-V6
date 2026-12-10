@@ -1,0 +1,19 @@
+{
+  "provedor": "elevenlabs",
+  "kokoro": {
+    "voz": "pf_dora",
+    "velocidade": 1,
+    "modelo": "kokoro-v1.0.onnx",
+    "vozes": "voices-v1.0.bin",
+    "whisper": "base"
+  },
+  "instalacao": {
+    "em": "2026-12-04T00:58:17.672Z",
+    "veredito": "ok",
+    "velocidadeRelativa": 0.95,
+    "coberturaTempos": 0.938
+  },
+  "elevenlabs": {
+    "voiceId": "IKpiSijWzlhOL6uX83EH"
+  }
+}

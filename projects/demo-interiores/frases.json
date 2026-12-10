@@ -1,0 +1,6 @@
+[
+ {"n": 1, "texto": "Cada cômodo conta uma história diferente, olha a sala.", "inicio": 0, "fim": 5},
+ {"n": 2, "texto": "Na padaria o pão sai quentinho do forno.", "inicio": 5, "fim": 10},
+ {"n": 3, "texto": "Na oficina o mecânico conserta o carro.", "inicio": 10, "fim": 15},
+ {"n": 4, "texto": "Qual desses lugares você visitaria primeiro?", "inicio": 15, "fim": 20}
+]

@@ -1,0 +1,22 @@
+{
+  "titulo": "TÍTULO DO VÍDEO",
+  "estrutura": "tentativa_e_erro",
+  "narrador": "guia",
+  "ritmo": "continuo",
+  "musica": "alegre",
+  "ambiente": { "fundo": "fazenda" },
+  "mundo": {
+    "personagens": [{ "id": "guia", "preset": "mundinho", "pos": [2.5, 2] }],
+    "objetos": [{ "id": "horta", "asset": "horta", "pos": [0, 0] }]
+  },
+  "cenas": [
+    { "frases": [1], "textos": [{ "texto": "VOCÊ FAZ ISSO ERRADO?", "estilo": "titulo" }],
+      "receitas": [{ "receita": "cai_do_ceu", "asset": "monte", "params": { "material": "esterco" }, "n": 4, "pos": [0, 0.5], "rosto": true }] },
+    { "frases": [2], "receitas": [{ "receita": "tempo_passa", "texto": "3 DIAS DEPOIS" }],
+      "objetos": [{ "id": "horta", "murchar": [["+0.3", 0], ["+2.5", 1]] }] },
+    { "frases": [3], "receitas": [{ "receita": "erro", "texto": "QUEIMOU!", "alvo": "horta" }] },
+    { "frases": [4], "capitulo": true, "receitas": [{ "receita": "composteira", "pos": [-4, 0] }] },
+    { "frases": [5], "receitas": [{ "receita": "parabens", "quem": "guia" }],
+      "textos": [{ "texto": "VOCÊ JÁ SABIA DISSO?", "estilo": "pergunta", "de": "+1" }] }
+  ]
+}

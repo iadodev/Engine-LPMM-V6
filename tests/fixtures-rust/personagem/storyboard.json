@@ -1,0 +1,32 @@
+{
+  "versao": 4,
+  "titulo": "FIXTURE RUST - PERSONAGEM EM CLOSE",
+  "duracao": 2,
+  "narrador": "guia",
+  "ritmo": "continuo",
+  "musica": "alegre",
+  "ambiente": { "fundo": "campo" },
+  "horario": [["inicio", "dia"]],
+  "vida": false,
+  "diretor": false,
+  "mundo": {
+    "personagens": [
+      { "id": "guia", "preset": "mundinho", "pos": [0, 0], "giro": 0,
+        "overrides": { "face": { "glasses": true }, "held": { "L": "lupa" } } }
+    ],
+    "objetos": [
+      { "id": "chao", "asset": "chao", "pos": [0, -2], "escala": 2 }
+    ]
+  },
+  "cenas": [
+    { "duracao": 2,
+      "camera": { "tipo": "enquadrar", "alvo": "guia", "plano": "close", "angulo": 12, "elevacao": 6, "deriva": 0 },
+      "personagens": [
+        { "id": "guia", "acoes": [
+          { "clip": "wave", "de": 0, "ate": 2, "expressao": "surprised" },
+          { "clip": "talk", "de": 0, "ate": 2, "fala": true, "camada": 1, "mascara": ["head", "face"] }
+        ] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "versao": 4,
+  "titulo": "FIXTURE RUST - CENARIO E OBJETOS",
+  "duracao": 3,
+  "ritmo": "continuo",
+  "musica": "alegre",
+  "ambiente": { "fundo": "campo" },
+  "horario": [["inicio", "dia"]],
+  "vida": false,
+  "diretor": false,
+  "mundo": {
+    "objetos": [
+      { "id": "chao", "asset": "chao", "pos": [0, -2], "escala": 2 },
+      { "id": "casa", "asset": "casa_simples", "pos": [0, -5] },
+      { "id": "rua", "asset": "rua_reta", "pos": [0, 4.5], "giro": 90 },
+      { "id": "carro", "asset": "carro_sedan", "pos": [-6, 4.5], "giro": 90,
+        "movimentos": [{ "de": 0, "ate": 3, "para": [6, 4.5] }] },
+      { "id": "esteira", "asset": "esteira", "pos": [-3.8, 1.6], "escala": 0.7 },
+      { "id": "engrenagem", "asset": "engrenagem", "pos": [4.2, 1.2] },
+      { "id": "arvore", "asset": "arvore_redonda", "pos": [-5.5, -3], "params": { "seed": 2 } },
+      { "id": "carvalho", "asset": "carvalho", "pos": [5.2, -3.5] }
+    ]
+  },
+  "cenas": [
+    { "duracao": 3,
+      "camera": { "tipo": "fixa", "pos": [0, 6.5, 21], "olha": [0, 1.5, -1] }
+    }
+  ]
+}

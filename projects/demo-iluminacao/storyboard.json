@@ -1,0 +1,50 @@
+{
+ "versao": 6,
+ "titulo": "demo-iluminacao — cone de luz à noite e vidro que reflete o céu",
+ "narrador": "guia",
+ "diretor": false,
+ "musica": "curiosidade",
+ "ambiente": {"fundo": "cidade", "horario": "noite"},
+ "mundo": {"personagens": [{"id": "guia", "preset": "mundinho", "pos": [2.2, 3.2]}]},
+ "cenas": [
+  {"frases": [1], "nota": "Postes acesos: cone transparente e mancha clara no chão (V6.15).",
+   "textos": [{"texto": "LUZ DA RUA", "estilo": "titulo"}],
+   "personagens": [{"id": "guia", "movimentos": [{"de": "+0.2", "ate": "+1.8", "para": [1.4, 2.6]}], "acoes": [{"clip": "point", "de": "+2", "ate": "+4.6"}]}],
+   "objetos": [
+    {"id": "poste1", "asset": "poste_duplo", "pos": [-1.5, 0]},
+    {"id": "poste2", "asset": "poste_luz", "pos": [-7, 0.5], "giro": 180},
+    {"id": "poste3", "asset": "poste_solar", "pos": [5, -0.5]},
+    {"id": "banco", "asset": "banco_praca", "pos": [-3.2, 1.2], "aparece": "+0.8", "entrada": "cai_do_ceu"}
+   ],
+   "camera": {"alvos": ["poste1", "guia"], "plano": "geral", "angulo": 12}},
+  {"frases": [2], "nota": "Prédios de vidro: tom de céu por vértice nos dois motores e reflexo do céu no JS (V6.14); holofote no prédio.",
+   "textos": [{"texto": "VIDRO = ESPELHO DO CÉU", "estilo": "dado", "de": "+1.2", "ate": "fim"}],
+   "personagens": [{"id": "guia", "pos": [3.4, 4], "acoes": [{"clip": "point", "de": "+0.4", "ate": "+3.6"}]}],
+   "objetos": [
+    {"id": "torre", "asset": "arranha_ceu", "params": {"floors": 8}, "escala": 0.45, "pos": [-3, -8]},
+    {"id": "comercial", "asset": "predio_comercial", "escala": 0.5, "pos": [6, -7], "giro": -20, "aparece": "+0.6", "entrada": "sobe_do_chao"},
+    {"id": "poste1", "asset": "poste_duplo", "pos": [1.5, -1]}
+   ],
+   "luzes": [{"tipo": "holofote", "pos": [1, 0.4, -2], "alvo": "torre", "cor": "#cfe6ff", "intensidade": [["+0.3", 0], ["+1", 3]]}],
+   "camera": {"alvos": ["torre", "guia"], "plano": "geral", "angulo": -15}},
+  {"frases": [3], "nota": "Carro andando com faróis: dois cones inclinados e a mancha alongada na frente.",
+   "personagens": [{"id": "guia", "pos": [3.4, 4], "acoes": [{"clip": "surprised", "de": "+2.2", "ate": "+4"}]}],
+   "objetos": [
+    {"id": "rua", "asset": "rua_reta", "pos": [0, 0], "giro": 90},
+    {"id": "carro", "asset": "carro_sedan", "pos": [-14, 1.6], "giro": 90, "movimentos": [{"de": "+0.3", "ate": "+4.8", "para": [12, 1.6]}]},
+    {"id": "poste1", "asset": "poste_duplo", "pos": [-4, -3]},
+    {"id": "poste2", "asset": "poste_duplo", "pos": [6, -3]}
+   ],
+   "camera": {"alvos": ["carro", "guia"], "plano": "geral", "angulo": 20}},
+  {"frases": [4], "nota": "Tudo junto e a pergunta final.",
+   "textos": [{"texto": "E A SUA RUA?", "estilo": "pergunta", "de": "+1.2"}],
+   "personagens": [{"id": "guia", "pos": [2, 3], "acoes": [{"clip": "shrug", "de": "+0.3", "ate": "+2"}]}],
+   "objetos": [
+    {"id": "torre", "asset": "arranha_ceu", "params": {"floors": 8}, "escala": 0.45, "pos": [-5, -10]},
+    {"id": "poste1", "asset": "poste_duplo", "pos": [-1, -1]},
+    {"id": "poste2", "asset": "poste_luz", "pos": [4, -1], "giro": 180},
+    {"id": "carro", "asset": "carro_hatch", "pos": [-10, 2], "giro": 90, "movimentos": [{"de": "+0.2", "ate": "+4.5", "para": [8, 2]}]}
+   ],
+   "camera": {"alvos": ["poste1", "guia"], "plano": "geral", "angulo": -10}}
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "engine-lpmm-v6",
+  "version": "6.1.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "description": "Kit para criar vídeos 3D explicativos (estilo cartoon low-poly) com IA: 201 personagens, 222 animações, 1011 objetos, 60 cenários, objetos por dentro, famílias de variantes, diretor de cena automático, mundo vivo, perfis de desempenho, 51 receitas, som gerado, render paralelo, guia de economia de tokens e o painel web MundoModelado Render Studio.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "preview": "node tools/serve.mjs",
+    "catalog": "node tools/build-catalog.mjs",
+    "check": "node tools/check.mjs",
+    "voz": "node tools/voz.mjs",
+    "novo": "node tools/novo-projeto.mjs",
+    "validar": "node tools/validar.mjs",
+    "render": "node tools/render.mjs",
+    "empacotar": "node tools/empacotar.mjs",
+    "estudio": "node tools/serve.mjs",
+    "ajuda": "node tools/ajuda.mjs",
+    "catalogo": "node tools/catalogo.mjs",
+    "esboco": "node tools/esboco.mjs",
+    "video": "node tools/video.mjs",
+    "studio": "node tools/render-studio.mjs",
+    "galeria": "node tools/miniaturas.mjs",
+    "compactar": "node tools/compactar.mjs",
+    "sons": "node tools/som/previa.mjs",
+    "app-celular": "node tools/voz.mjs servidor",
+    "desempenho": "node tools/desempenho.mjs",
+    "testes": "node tools/testes.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.43.1",
+    "three": "^0.187.0"
+  }
+}

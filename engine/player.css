@@ -1,0 +1,149 @@
+/* Tudo é medido em --u (1 --u = altura do quadro / 1920), então o vídeo fica igual em qualquer resolução.
+   Zonas da tela (vertical 9:16), pensando na interface do Shorts/Reels/TikTok (topo ~8% e base ~20% ficam cobertos):
+     título .......... 6% – 14%       destaque ........ 16% – 24%     pergunta final .. 10% – 22%
+     legenda ......... ~66% (desce um pouco quando há título na tela)                              */
+html, body { margin: 0; height: 100%; background: #111; overflow: hidden;
+  font-family: "Montserrat ExtraBold", "Poppins ExtraBold", "Arial Black", "Segoe UI Black", Impact, system-ui, sans-serif; }
+#palco { position: relative; overflow: hidden; background: #000; transform-origin: top left; }
+#palco canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+#camadas { position: absolute; inset: 0; pointer-events: none; }
+
+/* Legenda: pequena, branca, contorno preto, frase normal (sem caixa alta), poucas palavras por vez */
+.legenda {
+  position: absolute; left: 8%; right: 8%; top: calc(var(--pos-legenda, 0.68) * 100%); text-align: center;
+  font-size: calc(var(--u) * 62 * var(--tam-legenda, 1)); line-height: 1.12; font-weight: 900; color: #fff;
+  -webkit-text-stroke: calc(var(--u) * 9) #000; paint-order: stroke fill; letter-spacing: 0.01em;
+  filter: drop-shadow(0 calc(var(--u) * 4) calc(var(--u) * 6) rgba(0, 0, 0, .35));
+}
+.legenda span { display: inline-block; }
+.legenda span.ativa { color: var(--destaque, #fff); }
+
+.texto {
+  position: absolute; left: 9%; right: 9%; text-align: center; font-weight: 900; color: #fff; line-height: 1.08;
+  -webkit-text-stroke: calc(var(--u) * 8) #000; paint-order: stroke fill; transform-origin: center;
+  filter: drop-shadow(0 calc(var(--u) * 5) calc(var(--u) * 7) rgba(0, 0, 0, .35));
+}
+.texto.titulo { top: 6%; font-size: calc(var(--u) * 58); }
+.texto.destaque { top: 16%; font-size: calc(var(--u) * 64); color: #ffd60a; }
+.texto.pergunta {
+  top: 11%; font-size: calc(var(--u) * 50); background: #ffd60a; color: #111; -webkit-text-stroke: 0;
+  border-radius: calc(var(--u) * 30); padding: calc(var(--u) * 24) calc(var(--u) * 30); left: 10%; right: 10%;
+  box-shadow: 0 calc(var(--u) * 10) 0 rgba(0, 0, 0, .35); filter: none;
+}
+.texto.rodape { top: 74%; font-size: calc(var(--u) * 44); }
+
+/* Elementos opcionais: setas, ícones e etiquetas */
+.elemento { position: absolute; display: none; align-items: center; justify-content: center; transform-origin: center; }
+.elemento svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 calc(var(--u) * 6) calc(var(--u) * 6) rgba(0, 0, 0, .3)); }
+.elemento.etiqueta {
+  gap: calc(var(--u) * 14); white-space: nowrap; background: #fff; color: #111; border: calc(var(--u) * 6) solid #111;
+  border-radius: 999px; padding: calc(var(--u) * 14) calc(var(--u) * 34) calc(var(--u) * 14) calc(var(--u) * 22); font-weight: 900;
+  box-shadow: 0 calc(var(--u) * 8) 0 rgba(0, 0, 0, .3);
+}
+.elemento.etiqueta .ponto { width: 0.75em; height: 0.75em; border-radius: 50%; border: calc(var(--u) * 5) solid #111; flex: none; box-sizing: border-box; }
+/* V5: fundo escurecido do "dentro" e divisória do "comparar" */
+.elemento.vinheta { inset: 0; transform: none; pointer-events: none;
+  background: radial-gradient(ellipse 64% 50% at 50% 44%, rgba(4, 10, 28, 0) 38%, rgba(4, 10, 28, .74) 100%); }
+.elemento.divisoria { left: calc(50% - var(--u) * 7); top: 9%; height: 54%; width: calc(var(--u) * 14); transform: none; background: #fff;
+  border: calc(var(--u) * 5) solid #111; border-radius: 999px; box-sizing: border-box; }
+
+#fx { position: absolute; inset: 0; opacity: 0; background: #fff; }
+
+#controles[hidden] { display: none; }
+#controles { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 10px; align-items: center; padding: 8px 12px;
+  background: rgba(0, 0, 0, .75); color: #fff; font: 13px system-ui, sans-serif; z-index: 10; }
+#controles input[type=range] { flex: 1; }
+#controles button { padding: 4px 12px; }
+
+/* ---------- novos textos ---------- */
+.texto.tempo { top: 6%; display: flex; align-items: center; justify-content: center; gap: calc(var(--u) * 16); font-size: calc(var(--u) * 66); color: #fff; }
+.texto.tempo svg { width: calc(var(--u) * 78); height: calc(var(--u) * 78); flex: none; }
+.texto.erro { top: 12.5%; font-size: calc(var(--u) * 70); color: #ff3b30; -webkit-text-stroke: calc(var(--u) * 10) #2a0a08; }
+.texto.acerto { top: 12.5%; font-size: calc(var(--u) * 74); color: #4cd964; -webkit-text-stroke: calc(var(--u) * 10) #0b2a12; }
+.texto.dado { top: 12.5%; font-size: calc(var(--u) * 66); color: #ffb800; -webkit-text-stroke: calc(var(--u) * 9) #2a1a00; }
+.texto span { white-space: pre-wrap; }
+
+/* ---------- linhas (guias, cotas, setas curvas) ---------- */
+#linhas { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+#linhas .guia-fundo, #linhas .cota-fundo { stroke: #111; stroke-width: calc(var(--u) * 12); stroke-linecap: round; }
+#linhas .guia { stroke: #fff; stroke-width: calc(var(--u) * 5); stroke-linecap: round; }
+#linhas .guia-ponto { fill: #ffd60a; stroke: #111; stroke-width: calc(var(--u) * 5); }
+#linhas .cota { stroke: #ffd60a; stroke-width: calc(var(--u) * 6); stroke-linecap: round; }
+#linhas .cota-a, #linhas .cota-b { stroke: #ffd60a; stroke-width: calc(var(--u) * 7); stroke-linecap: round; }
+#linhas .curva-fundo { fill: none; stroke: #111; stroke-width: calc(var(--u) * 20); stroke-linecap: round; }
+#linhas .curva { fill: none; stroke-width: calc(var(--u) * 10); stroke-linecap: round; }
+#linhas .ponta { stroke: #111; stroke-width: calc(var(--u) * 5); stroke-linejoin: round; }
+
+/* ---------- novos elementos ---------- */
+.elemento.contador { flex-direction: column; font-weight: 900; color: #fff; -webkit-text-stroke: calc(var(--u) * 9) #111; paint-order: stroke fill; line-height: 1; }
+.elemento.contador b { font-size: 2.2em; color: #ffd60a; }
+.elemento.contador small { font-size: 0.8em; margin-bottom: 0.2em; }
+.elemento.balao { background: #fff; color: #111; border: calc(var(--u) * 6) solid #111; border-radius: 1.1em; padding: 0.45em 0.8em; font-weight: 900; max-width: calc(var(--u) * 640); text-align: center; box-shadow: 0 calc(var(--u) * 8) 0 rgba(0,0,0,.25); }
+.elemento.balao .rabo { position: absolute; left: 18%; bottom: calc(var(--u) * -34); width: 0; height: 0; border-left: calc(var(--u) * 18) solid transparent; border-right: calc(var(--u) * 18) solid transparent; border-top: calc(var(--u) * 34) solid #111; }
+.elemento.balao.pensamento { border-radius: 2em; }
+.elemento.balao.pensamento .rabo { border: calc(var(--u) * 6) solid #111; background: #fff; border-radius: 50%; width: calc(var(--u) * 26); height: calc(var(--u) * 26); bottom: calc(var(--u) * -44); }
+.elemento.balao.grito { background: #ffd60a; border-radius: 0.3em; transform-origin: center; }
+.elemento.lista { flex-direction: column; align-items: stretch; background: rgba(255,255,255,.95); border: calc(var(--u) * 6) solid #111; border-radius: calc(var(--u) * 34); padding: 0.5em 0.7em; color: #111; font-weight: 900; box-shadow: 0 calc(var(--u) * 10) 0 rgba(0,0,0,.25); }
+.elemento.lista h4, .elemento.grafico h4 { margin: 0 0 0.3em; text-align: center; font-size: 1.05em; }
+.elemento.lista ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.3em; }
+.elemento.lista li { display: flex; align-items: center; gap: 0.5em; font-size: 0.95em; }
+.elemento.lista li em { font-style: normal; flex: none; width: 1.5em; height: 1.5em; border-radius: 50%; background: #ffd60a; border: calc(var(--u) * 5) solid #111; display: flex; align-items: center; justify-content: center; font-size: 0.85em; }
+.elemento.lista li.feito em { background: #4cd964; }
+.elemento.grafico { flex-direction: column; background: rgba(255,255,255,.95); border: calc(var(--u) * 6) solid #111; border-radius: calc(var(--u) * 34); padding: 0.4em; color: #111; font-weight: 900; box-shadow: 0 calc(var(--u) * 10) 0 rgba(0,0,0,.25); }
+.elemento.grafico svg { width: 100%; height: auto; }
+.elemento.grafico .g-num { font-weight: 900; fill: #111; font-family: "Arial Black", Impact, sans-serif; }
+.elemento.grafico .g-rot { font-weight: 800; fill: #333; font-family: "Arial Black", Impact, sans-serif; }
+.elemento.cota, .elemento.seta_curva, .elemento.janela_rotulo { background: #111; color: #ffd60a; border-radius: 999px; padding: 0.2em 0.6em; font-weight: 900; }
+
+/* ---------- marca d'água, cartão final, progresso ---------- */
+.marca { position: absolute; left: 0; right: 0; top: 79%; text-align: center; color: #fff; font-weight: 800; font-size: calc(var(--u) * 30); letter-spacing: .02em; -webkit-text-stroke: calc(var(--u) * 3) rgba(0,0,0,.6); paint-order: stroke fill; }
+.cartao-final { position: absolute; left: 50%; top: 4.6%; display: flex; align-items: center; gap: calc(var(--u) * 18); background: #fff; border-radius: 999px; padding: calc(var(--u) * 12) calc(var(--u) * 14) calc(var(--u) * 12) calc(var(--u) * 14); box-shadow: 0 calc(var(--u) * 10) calc(var(--u) * 24) rgba(0,0,0,.3); font-size: calc(var(--u) * 40); color: #111; white-space: nowrap; transform-origin: top center; }
+.cartao-final .avatar { width: calc(var(--u) * 72); height: calc(var(--u) * 72); border-radius: 50%; background: linear-gradient(135deg, #ffb800, #ff4fa3); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: calc(var(--u) * 40); }
+.cartao-final .botao { background: #2f80ed; color: #fff; border-radius: 999px; padding: calc(var(--u) * 12) calc(var(--u) * 28); font-weight: 900; font-size: calc(var(--u) * 32); }
+.cartao-final.seguindo .botao { background: #2a2a2a; }
+.progresso { position: absolute; left: 6%; right: 6%; top: 3.2%; height: calc(var(--u) * 12); background: rgba(255,255,255,.35); border-radius: 99px; overflow: hidden; }
+.progresso i { display: block; height: 100%; background: #ffd60a; }
+.progresso s { position: absolute; top: 0; bottom: 0; width: calc(var(--u) * 6); background: #111; }
+
+/* ---------- efeitos ---------- */
+.holofote { position: absolute; inset: 0; display: none; }
+.confete { position: absolute; inset: 0; display: none; overflow: hidden; }
+.confete i { position: absolute; left: 0; top: 0; border-radius: 2px; }
+.explosoes { position: absolute; inset: 0; display: none; }
+.explosoes svg { position: absolute; transform: translate(-50%, -50%); overflow: visible; }
+.molduras { position: absolute; inset: 0; }
+/* V6 rebobinar: faixas de fita VHS e "◀◀" (posição, altura e opacidade vêm do efeitos.js a cada quadro) */
+.rebobinar { position: absolute; inset: 0; display: none; overflow: hidden; }
+.rebobinar i { position: absolute; left: 0; right: 0; top: 0; background: #fff; }
+.rebobinar svg { position: absolute; transform: translate(-50%, -50%); overflow: visible; }
+.moldura { position: absolute; display: none; box-sizing: border-box; border: calc(var(--u) * 10) solid #fff; border-radius: calc(var(--u) * 18); box-shadow: 0 0 0 calc(var(--u) * 5) #111, 0 calc(var(--u) * 14) calc(var(--u) * 24) rgba(0,0,0,.35); }
+.moldura.circulo { border-radius: 50%; border-width: calc(var(--u) * 14); }
+.moldura.metade { border: none; box-shadow: none; border-left: calc(var(--u) * 6) solid #fff; }
+.moldura span { position: absolute; left: 50%; bottom: calc(var(--u) * -70); transform: translateX(-50%); background: #111; color: #ffd60a; font-weight: 900; font-size: calc(var(--u) * 40); padding: calc(var(--u) * 6) calc(var(--u) * 24); border-radius: 999px; white-space: nowrap; }
+.moldura.metade span { bottom: auto; top: 18%; }
+
+/* ---------- legendas: estilos extras ---------- */
+.legenda.caixa span { background: rgba(0,0,0,.75); -webkit-text-stroke: 0; padding: 0 .25em; border-radius: .2em; }
+.legenda.karaoke span { color: #fff; }
+.legenda.karaoke span.ativa { color: var(--destaque, #ffd60a); }
+.legenda span.chave { color: var(--cor-chave, #ffd60a); }
+
+/* ---------- estúdio (só no modo visualização) ---------- */
+#cenas { display: flex; flex-wrap: wrap; gap: 4px; max-width: 46vw; }
+#cenas button { padding: 2px 7px; font-size: 12px; }
+#area-segura { position: absolute; inset: 0; pointer-events: none; z-index: 5;
+  background: linear-gradient(rgba(255,0,0,.25), rgba(255,0,0,.25)) top / 100% 8% no-repeat, linear-gradient(rgba(255,0,0,.25), rgba(255,0,0,.25)) bottom / 100% 20% no-repeat;
+  outline: calc(var(--u) * 4) dashed rgba(255,255,0,.6); outline-offset: calc(var(--u) * -4); }
+#area-segura[hidden] { display: none; }
+@media (max-width: 700px) { #controles { flex-wrap: wrap; } #cenas { max-width: 100%; } }
+
+/* V4: painel de desempenho e controles maiores no toque */
+#botao-desempenho { min-width: 40px; }
+#painel-desempenho { position: fixed; right: 8px; bottom: 56px; z-index: 50; background: rgba(20, 22, 26, 0.92); color: #eee; padding: 10px 12px; border-radius: 12px; font: 13px system-ui, sans-serif; max-width: min(92vw, 420px); }
+#painel-desempenho select, #painel-desempenho input { font: inherit; }
+#painel-desempenho pre { margin: 8px 0 0; white-space: pre-wrap; font: 12px ui-monospace, monospace; color: #cfe; }
+@media (pointer: coarse) {
+  #controles button { min-height: 44px; min-width: 44px; font-size: 16px; }
+  #controles input[type=range] { height: 36px; }
+  #cenas button { min-width: 40px; min-height: 40px; }
+}

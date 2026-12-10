@@ -1,0 +1,130 @@
+{
+ "versao": 4,
+ "ritmo": "continuo",
+ "narrador": "guia",
+ "titulo": "Por que o pão cresce?",
+ "mundo": {
+  "personagens": [
+   {
+    "id": "guia",
+    "preset": "mundinho",
+    "pos": [
+     -1.6,
+     0.6
+    ],
+    "giro": 20
+   }
+  ]
+ },
+ "desempenho": {
+  "perfil": "equilibrado"
+ },
+ "cenas": [
+  {
+   "frases": [
+    1
+   ],
+   "ambiente": {
+    "fundo": "cozinha"
+   },
+   "textos": [
+    {
+     "texto": "POR QUE O PÃO CRESCE?",
+     "de": "inicio",
+     "ate": "-0.3",
+     "estilo": "titulo"
+    }
+   ]
+  },
+  {
+   "frases": [
+    2
+   ],
+   "ambiente": {
+    "fundo": "cozinha"
+   }
+  },
+  {
+   "frases": [
+    3
+   ],
+   "ambiente": {
+    "fundo": "laboratorio"
+   }
+  },
+  {
+   "frases": [
+    4
+   ],
+   "ambiente": {
+    "fundo": "laboratorio"
+   },
+   "fluxos": [
+    {
+     "material": "bolha",
+     "origem": [
+      0.4,
+      0.3,
+      -1.2
+     ],
+     "taxa": 20
+    }
+   ]
+  },
+  {
+   "frases": [
+    5
+   ],
+   "ambiente": {
+    "fundo": "cozinha"
+   },
+   "textos": [
+    {
+     "texto": "ÁGUA QUENTE DEMAIS",
+     "estilo": "erro",
+     "de": "+0.4",
+     "ate": "-0.2"
+    }
+   ]
+  },
+  {
+   "frases": [
+    6
+   ]
+  },
+  {
+   "frases": [
+    7
+   ],
+   "ambiente": {
+    "fundo": "rua_comercial"
+   }
+  },
+  {
+   "frases": [
+    8
+   ],
+   "ambiente": {
+    "fundo": "cozinha"
+   }
+  },
+  {
+   "frases": [
+    9
+   ]
+  },
+  {
+   "frases": [
+    10
+   ],
+   "textos": [
+    {
+     "texto": "QUAL É O SEU PÃO FAVORITO?",
+     "estilo": "pergunta",
+     "de": "inicio",
+     "ate": "fim"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+[
+ {"n": 1, "texto": "À noite, o poste acende e joga um cone de luz na calçada.", "inicio": 0, "fim": 5},
+ {"n": 2, "texto": "O prédio de vidro reflete o céu: embaixo escuro, em cima claro.", "inicio": 5, "fim": 10},
+ {"n": 3, "texto": "O carro passa com os faróis acesos e ilumina a rua lá na frente.", "inicio": 10, "fim": 15},
+ {"n": 4, "texto": "E você, já reparou na luz da sua rua à noite?", "inicio": 15, "fim": 20}
+]

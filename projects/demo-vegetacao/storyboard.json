@@ -1,0 +1,30 @@
+{
+ "versao": 6,
+ "titulo": "demo-vegetacao — vento com rajadas, bosques e clareiras",
+ "narrador": "guia",
+ "ritmo": "continuo",
+ "musica": "curiosidade",
+ "ambiente": {"fundo": "floresta", "horario": "dia"},
+ "mundo": {"personagens": [{"id": "guia", "preset": "mundinho", "pos": [0, 0]}], "objetos": [{"id": "cata", "asset": "cata_vento", "pos": [-4.5, -7]}]},
+ "cenas": [
+  {"frases": [1], "nota": "Repare como o vento forte chega em ondas e sacode a floresta.", "ambiente": {"clima": "vento"},
+   "textos": [{"texto": "VENTO EM RAJADAS", "estilo": "titulo"}],
+   "personagens": [{"id": "guia", "acoes": [{"clip": "point"}]}],
+   "fluxos": [{"material": "folhas", "area": [-6, -4, 6, 4], "altura": 7, "taxa": 24}],
+   "camera": {"alvo": "guia", "plano": "geral", "angulo": 15, "elevacao": 10, "deriva": -12}},
+  {"frases": [2], "nota": "Lá de cima dá para ver os bosques e as clareiras entre eles.", "ambiente": {"clima": "vento"},
+   "textos": [{"texto": "BOSQUES E CLAREIRAS", "estilo": "dado", "de": "+1"}],
+   "personagens": [{"id": "guia", "acoes": [{"clip": "surprised"}]}],
+   "fluxos": [{"material": "folhas", "area": [-14, -12, 14, 10], "altura": 12, "taxa": 40}],
+   "camera": {"tipo": "drone", "alvo": "guia", "raio": 34, "altura": 26, "graus": 60}},
+  {"frases": [3], "nota": "Quando o vento acalma, os galhos quase param de balançar.", "ambiente": {"clima": "limpo"},
+   "textos": [{"texto": "VENTO CALMO", "estilo": "acerto", "de": "+1.5"}],
+   "personagens": [{"id": "guia", "acoes": [{"clip": "idle"}]}],
+   "fluxos": [{"material": "folhas", "area": [-5, -4, 5, 4], "altura": 6, "taxa": 4}],
+   "camera": {"alvo": "guia", "plano": "geral", "angulo": -20, "elevacao": 8, "deriva": 10}},
+  {"frases": [4], "nota": "E aí, você já viu uma rajada atravessar um campo inteiro?", "ambiente": {"clima": "limpo", "horario": "tarde"},
+   "textos": [{"texto": "JÁ VIU UMA RAJADA?", "estilo": "pergunta"}],
+   "personagens": [{"id": "guia", "acoes": [{"clip": "shrug"}]}],
+   "camera": {"alvo": "guia", "plano": "medio", "angulo": 10}}
+ ]
+}

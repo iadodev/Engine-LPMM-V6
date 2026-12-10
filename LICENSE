@@ -1,0 +1,36 @@
+Engine LPMM V6 (Engine Low Poly Mundo Modelado) - Source-Available License
+Copyright (c) 2026 MundoModelado. All rights reserved.
+
+O codigo-fonte e os arquivos deste repositorio sao PUBLICOS PARA LEITURA, mas
+NAO sao software livre/open source no sentido da OSI. Ao usar este repositorio
+voce concorda com os termos abaixo.
+
+1. PERMITIDO
+   a) Ler, estudar e avaliar o codigo-fonte.
+   b) Baixar e executar a engine, para uso pessoal, para criar videos. Os
+      videos que voce criar com a engine sao seus.
+   c) Fazer fork dentro do GitHub, como permitem os Termos de Servico do
+      GitHub, apenas para ler/estudar ou propor melhorias por pull request.
+      As contribuicoes enviadas passam a poder ser usadas pelo dono da engine.
+
+2. PROIBIDO, sem autorizacao previa e por escrito do titular
+   a) Copiar, redistribuir, revender, sublicenciar ou publicar a engine ou
+      partes dela (codigo, assets 3D, catalogo, receitas, texto), inclusive
+      modificadas, em outro repositorio, produto ou servico.
+   b) Criar e distribuir obras derivadas ou engines concorrentes baseadas
+      neste codigo ou nestes assets.
+   c) Fazer engenharia reversa, descompilar, desmontar ou tentar extrair a
+      logica dos binarios compilados (ex.: renderizador Rust), alem do que a
+      lei aplicavel permitir de forma imperativa.
+   d) Oferecer a engine como servico (SaaS/API) a terceiros.
+   e) Usar este conteudo para treinar modelos de IA ou compor datasets.
+   f) Remover avisos de autoria ou esta licenca.
+
+3. SEM GARANTIA
+   A engine e fornecida "como esta", sem garantia de qualquer tipo. O titular
+   nao responde por danos decorrentes do uso.
+
+4. ENCERRAMENTO
+   Qualquer violacao encerra automaticamente os direitos concedidos aqui.
+
+Autorizacoes comerciais ou especiais: contate o titular pelo perfil do GitHub.

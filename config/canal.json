@@ -1,0 +1,20 @@
+{
+  "nomeCanal": "MundoModelado",
+  "nome": "MundoModelado",
+  "handle": "@MundoModeladoofc",
+  "idioma": "pt-BR",
+  "nicho": "como as coisas funcionam, ciência do dia a dia e curiosidades para aprender brincando",
+  "tom": "curioso, direto e amigável; frases curtas; fala com o espectador na segunda pessoa (\"você\")",
+  "estiloNarracao": "narrador único, ritmo rápido, sem cumprimentos",
+  "elenco": { "principal": "mundinho", "especialista": "cientista", "curiosos": ["aluno", "aluna", "homem", "mulher", "velhinho"] },
+  "protagonista": "mundinho",
+  "fundo": "campo",
+  "musica": "alegre",
+  "estrutura": "tentativa_e_erro",
+  "mecanismoUnico": "você tenta, erra, vê a consequência e tenta de novo até acertar (erros até a perfeição)",
+  "abertura": "a tentativa errada que quase todo mundo faz, mostrada na tela no instante 0",
+  "fechamento": "resultado perfeito + parabéns + UMA pergunta fácil de comentar + cartão Seguir @MundoModeladoofc",
+  "capa": "mascote mundinho em close com expressão exagerada e o objeto do tema; até 6 palavras",
+  "postagem": { "hashtagsFixas": ["#shorts", "#MundoModelado"], "videoRelacionado": "", "linkFixo": "" },
+  "duracaoPadraoSegundos": 60
+}

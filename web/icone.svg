@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MundoModelado">
+  <rect width="64" height="64" rx="16" fill="#1b1d21"/>
+  <path d="M32 10 51 21v22L32 54 13 43V21z" fill="#ff8a1f"/>
+  <path d="M32 10 51 21 32 32 13 21z" fill="#ffc53d"/>
+  <path d="M32 32v22l19-11V21z" fill="#e0620d"/>
+  <circle cx="27" cy="23" r="2.6" fill="#1b1d21"/><circle cx="37" cy="23" r="2.6" fill="#1b1d21"/>
+  <path d="M27.5 27.5q4.5 3.2 9 0" stroke="#1b1d21" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

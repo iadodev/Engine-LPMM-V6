@@ -1,0 +1,292 @@
+{
+ "versao": 5,
+ "titulo": "demo-horizonte — céu, nuvens e horizonte",
+ "narrador": "guia",
+ "ritmo": "continuo",
+ "musica": "curiosidade",
+ "ambiente": {
+  "fundo": "campo"
+ },
+ "mundo": {
+  "personagens": [
+   {
+    "id": "guia",
+    "preset": "mundinho",
+    "pos": [
+     1.6,
+     1
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "id": "casa",
+    "asset": "casa_simples",
+    "pos": [
+     -4,
+     -4
+    ]
+   },
+   {
+    "id": "arv",
+    "asset": "arvore_redonda",
+    "pos": [
+     5,
+     -6
+    ]
+   }
+  ]
+ },
+ "cenas": [
+  {
+   "frases": [
+    1
+   ],
+   "nota": "Olha só como o céu muda do amanhecer até a noite.",
+   "ambiente": {
+    "horario": "amanhecer"
+   },
+   "textos": [
+    {
+     "texto": "O CÉU MUDA",
+     "estilo": "titulo"
+    }
+   ],
+   "camera": {
+    "alvo": "guia",
+    "plano": "geral",
+    "elevacao": 3,
+    "fov": 55
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "wave"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "arv",
+     "anim": {
+      "balanca": {
+       "amp": 3,
+       "freq": 0.5
+      }
+     }
+    },
+    {
+     "id": "cao",
+     "asset": "cachorro",
+     "pos": [
+      -2,
+      3
+     ],
+     "movimentos": [
+      {
+       "para": [
+        3,
+        4
+       ],
+       "de": "+0.5",
+       "ate": "+4.5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "frases": [
+    2
+   ],
+   "nota": "De dia o sol brilha forte e as nuvens passam devagar.",
+   "ambiente": {
+    "horario": "dia",
+    "sol": true
+   },
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     2,
+     2.2,
+     14
+    ],
+    "olha": [
+     -6,
+     7,
+     -40
+    ]
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "point"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "arv",
+     "anim": {
+      "balanca": {
+       "amp": 3,
+       "freq": 0.5
+      }
+     }
+    },
+    {
+     "id": "cao",
+     "asset": "cachorro",
+     "pos": [
+      -2,
+      3
+     ],
+     "movimentos": [
+      {
+       "para": [
+        3,
+        4
+       ],
+       "de": "+0.5",
+       "ate": "+4.5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "frases": [
+    3
+   ],
+   "nota": "No fim da tarde o céu fica laranja perto das montanhas.",
+   "ambiente": {
+    "horario": "tarde"
+   },
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     -1,
+     1.8,
+     10
+    ],
+    "olha": [
+     4,
+     6,
+     -40
+    ]
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "present"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "arv",
+     "anim": {
+      "balanca": {
+       "amp": 3,
+       "freq": 0.5
+      }
+     }
+    },
+    {
+     "id": "cao",
+     "asset": "cachorro",
+     "pos": [
+      -2,
+      3
+     ],
+     "movimentos": [
+      {
+       "para": [
+        3,
+        4
+       ],
+       "de": "+0.5",
+       "ate": "+4.5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "frases": [
+    4
+   ],
+   "nota": "E de noite aparecem a lua e as estrelas lá no alto.",
+   "ambiente": {
+    "horario": "noite"
+   },
+   "textos": [
+    {
+     "texto": "E DE NOITE?",
+     "estilo": "pergunta"
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     0,
+     1.6,
+     9
+    ],
+    "olha": [
+     0,
+     9,
+     -40
+    ]
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "look_around"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "arv",
+     "anim": {
+      "balanca": {
+       "amp": 3,
+       "freq": 0.5
+      }
+     }
+    },
+    {
+     "id": "cao",
+     "asset": "cachorro",
+     "pos": [
+      -2,
+      3
+     ],
+     "movimentos": [
+      {
+       "para": [
+        3,
+        4
+       ],
+       "de": "+0.5",
+       "ate": "+4.5"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

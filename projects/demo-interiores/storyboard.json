@@ -1,0 +1,190 @@
+{
+ "versao": 6,
+ "titulo": "demo-interiores — cômodos em corte",
+ "narrador": "guia",
+ "ritmo": "continuo",
+ "musica": "curiosidade",
+ "vida": {
+  "populacao": 0.7
+ },
+ "mundo": {
+  "personagens": [
+   {
+    "id": "guia",
+    "preset": "mundinho",
+    "pos": [
+     0,
+     1.5
+    ]
+   }
+  ]
+ },
+ "cenas": [
+  {
+   "frases": [
+    1
+   ],
+   "nota": "Cada cômodo conta uma história diferente, olha a sala.",
+   "ambiente": {
+    "fundo": "sala_de_estar"
+   },
+   "camera": "geral:guia",
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "present"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "texto": "POR DENTRO",
+     "estilo": "titulo"
+    }
+   ],
+   "receitas": [
+    {
+     "receita": "explicar",
+     "quem": "guia"
+    }
+   ]
+  },
+  {
+   "frases": [
+    2
+   ],
+   "nota": "Na padaria o pão sai quentinho do forno.",
+   "ambiente": {
+    "fundo": "padaria"
+   },
+   "camera": "geral:guia",
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "point"
+      }
+     ]
+    }
+   ],
+   "receitas": [
+    {
+     "receita": "misturar",
+     "quem": "guia"
+    }
+   ]
+  },
+  {
+   "frases": [
+    3
+   ],
+   "nota": "Na oficina o mecânico conserta o carro.",
+   "ambiente": {
+    "fundo": "oficina"
+   },
+   "camera": "medio:guia",
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "talk",
+       "emocao": "feliz"
+      }
+     ]
+    }
+   ],
+   "receitas": [
+    {
+     "receita": "engrenagens"
+    }
+   ],
+   "objetos": [
+    {
+     "id": "carro_oficina",
+     "asset": "carro_sedan",
+     "pos": [
+      -7,
+      -3
+     ],
+     "movimentos": [
+      {
+       "para": [
+        -1.5,
+        -3
+       ],
+       "de": "+0.3",
+       "ate": "+3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "frases": [
+    4
+   ],
+   "nota": "Qual desses lugares você visitaria primeiro?",
+   "ambiente": {
+    "fundo": "museu"
+   },
+   "camera": "geral:guia",
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "look_around"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "texto": "QUAL PRIMEIRO?",
+     "estilo": "pergunta"
+    }
+   ],
+   "receitas": [
+    {
+     "receita": "vista_explodida"
+    }
+   ],
+   "objetos": [
+    {
+     "id": "bola_museu",
+     "asset": "forma",
+     "params": {
+      "tipo": "esfera",
+      "tamanho": [
+       0.4,
+       0.4,
+       0.4
+      ],
+      "cor": "#ffb300"
+     },
+     "pos": [
+      -1.5,
+      1.2,
+      0
+     ],
+     "movimentos": [
+      {
+       "para": [
+        1.5,
+        1.2,
+        0
+       ],
+       "de": "+0.5",
+       "ate": "+4"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

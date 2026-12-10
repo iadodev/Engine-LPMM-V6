@@ -1,0 +1,42 @@
+{
+ "versao": 5,
+ "titulo": "demo-fisica — cair, rolar, bater e quicar",
+ "narrador": "guia",
+ "ritmo": "continuo",
+ "musica": "curiosidade",
+ "ambiente": {"fundo": "campo"},
+ "mundo": {"personagens": [{"id": "guia", "preset": "mundinho", "pos": [1.4, -0.6]}], "objetos": [{"id": "mesa", "asset": "mesa", "pos": [0, -1.5], "fisica": "fixo"}]},
+ "cenas": [
+  {"frases": [1], "nota": "Empurre a caixa e a bola da mesa e veja o que acontece.", "textos": [{"texto": "FÍSICA DE VERDADE", "estilo": "titulo"}],
+   "personagens": [{"id": "guia", "acoes": [{"clip": "point"}]}],
+   "objetos": [
+    {"id": "caixa", "asset": "caixa_madeira", "escala": 0.35, "pos": [-0.5, 0.76, -1.3], "fisica": {"empurrao": [["+1.2", [0, 0, 2.2]]]}},
+    {"id": "bola", "asset": "forma", "params": {"tipo": "esfera", "tamanho": [0.3, 0.3, 0.3], "cor": "#e53935"}, "pos": [0.45, 0.76, -1.3], "fisica": {"empurrao": [["+1", [0, 0, 2]]], "quique": 0.6}},
+    {"id": "caixa2", "asset": "caixa_madeira", "escala": 0.3, "pos": [0, 2.2, -1.7], "giro": 30, "fisica": {"de": "+0.4"}}
+   ],
+   "camera": {"alvos": ["mesa", "guia"], "plano": "geral"}},
+  {"frases": [2], "nota": "A bola rola, bate na outra e passa o empurrão para frente.",
+   "personagens": [{"id": "guia", "acoes": [{"clip": "surprised"}]}],
+   "objetos": [
+    {"id": "azul", "asset": "forma", "params": {"tipo": "esfera", "tamanho": [0.35, 0.35, 0.35], "cor": "#1e88e5"}, "pos": [-1.1, 0.3], "fisica": {"de": "+0.6", "vel": [5, 0, 0]}},
+    {"id": "laranja", "asset": "laranja", "pos": [0, 0.3], "fisica": true},
+    {"id": "caixote", "asset": "caixa_madeira", "escala": 0.3, "pos": [0.7, 0.3], "fisica": {"atrito": 0.3}}
+   ],
+   "camera": {"alvos": ["azul", "caixote", "guia"], "plano": "geral", "angulo": -15}},
+  {"frases": [3], "nota": "Cada coisa quica de um jeito, a bola vermelha sobe mais alto.",
+   "personagens": [{"id": "guia", "acoes": [{"clip": "clap"}]}],
+   "objetos": [
+    {"id": "vermelha", "asset": "forma", "params": {"tipo": "esfera", "tamanho": [0.3, 0.3, 0.3], "cor": "#e53935"}, "pos": [-1, 2.6, 0.2], "fisica": {"de": "+0.3", "quique": 0.85}},
+    {"id": "laranja", "asset": "laranja", "pos": [0, 2.6, 0.2], "fisica": {"de": "+0.3", "quique": 0.4}},
+    {"id": "caixa", "asset": "caixa_madeira", "escala": 0.35, "pos": [0.9, 2.6, 0.2], "giro": 25, "anim": {"giro": [[0, -25]], "eixo": "x"}, "fisica": {"de": "+0.3", "quique": 0.3, "giro": [0, 45, 0]}}
+   ],
+   "camera": {"alvos": ["vermelha", "caixa", "guia"], "plano": "geral", "angulo": 12}},
+  {"frases": [4], "nota": "E aí, você acha que a caixa ou a bola chega primeiro no chão?", "textos": [{"texto": "CAIXA OU BOLA?", "estilo": "pergunta"}],
+   "personagens": [{"id": "guia", "acoes": [{"clip": "shrug"}]}],
+   "objetos": [
+    {"id": "caixa", "asset": "caixa_madeira", "escala": 0.35, "pos": [-0.5, 2.4, 0.2], "fisica": {"de": "+1.5"}},
+    {"id": "bola", "asset": "forma", "params": {"tipo": "esfera", "tamanho": [0.3, 0.3, 0.3], "cor": "#43a047"}, "pos": [0.5, 2.4, 0.2], "fisica": {"de": "+1.5"}}
+   ],
+   "camera": {"alvos": ["caixa", "bola", "guia"], "plano": "geral", "angulo": -8}}
+ ]
+}

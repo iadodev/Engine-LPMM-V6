@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estúdio de vídeos</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; font: 15px system-ui, sans-serif; background: #14161a; color: #eee; }
+  header { padding: 14px 16px; background: #1d2026; display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+  header b { margin-right: auto; }
+  a { color: #ffd60a; text-decoration: none; }
+  main { padding: 16px; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+  .proj { background: #1d2026; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .proj img { width: 100%; border-radius: 8px; background: #000; }
+  .proj h3 { margin: 0; font-size: 16px; word-break: break-word; }
+  .proj div { display: flex; gap: 12px; flex-wrap: wrap; }
+  p.vazio { padding: 16px; color: #aaa; }
+</style>
+</head>
+<body>
+<header><b>Estúdio</b><a href="/preview/index.html">Personagens</a><a href="/preview/cenario.html">Cenário</a><a href="/catalog/galeria.html">Galeria</a></header>
+<main id="lista"></main>
+<script>
+fetch('/api/projetos').then((r) => r.json()).then((ps) => {
+  const el = document.getElementById('lista');
+  if (!ps.length) { el.outerHTML = '<p class="vazio">Nenhum projeto ainda. Crie um com: npm run novo -- "Título"</p>'; return; }
+  el.innerHTML = ps.map((p) => `<section class="proj">
+    ${p.folha ? `<a href="${p.folha}"><img loading="lazy" src="${p.folha}" alt="folha de ${p.nome}"></a>` : ''}
+    <h3>${p.nome}</h3>
+    <div><a href="/engine/player.html?projeto=projects/${encodeURIComponent(p.nome)}">Abrir no player</a>${p.video ? `<a href="${p.video}">Vídeo final</a>` : ''}</div>
+  </section>`).join('');
+});
+</script>
+</body>
+</html>

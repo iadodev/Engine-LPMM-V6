@@ -1,0 +1,39 @@
+{
+ "versao": 6,
+ "titulo": "demo-personagens — pés no chão, rua cheia e arquibancada lotada",
+ "narrador": "guia",
+ "ritmo": "continuo",
+ "musica": "curiosidade",
+ "ambiente": {"fundo": "cidade"},
+ "mundo": {"personagens": [{"id": "guia", "preset": "mundinho", "pos": [2.2, 1.5]}]},
+ "cenas": [
+  {"frases": [1], "nota": "Repare nos pés, andando ou acelerando o pé de apoio não escorrega mais.", "textos": [{"texto": "PÉS NO CHÃO", "estilo": "titulo"}],
+   "vida": {"populacao": 0.3},
+   "personagens": [
+    {"id": "guia", "acoes": [{"clip": "point"}]},
+    {"id": "corredor", "preset": "pessoa", "profissao": "atleta", "pos": [-4, 0], "giro": 90,
+     "movimentos": [{"para": [-0.5, 0], "de": "+0", "ate": "+2.6", "curva": "suave"}, {"para": [5, 0.5], "de": "+2.6", "ate": "+4.4", "clip": "run"}]}
+   ],
+   "camera": {"alvos": ["corredor", "guia"], "plano": "medio", "angulo": 20}},
+  {"frases": [2], "nota": "Na rua cheia, cada pedestre desvia do outro sem atravessar ninguém.",
+   "vida": {"populacao": 1.5, "detalhe": "alto"},
+   "personagens": [
+    {"id": "guia", "acoes": [{"clip": "wave"}]},
+    {"id": "passante", "preset": "pessoa", "pos": [-3, -1], "movimentos": [{"caminho": [[-1, 0.2], [1, -0.6], [3, 0]], "de": "+0", "ate": "+4.5"}]}
+   ],
+   "camera": {"alvos": ["passante", "guia"], "plano": "geral", "angulo": -20}},
+  {"frases": [3], "nota": "No estádio, duas torcidas lotam a arquibancada e pulam sem parar.",
+   "ambiente": {"fundo": "campo"},
+   "objetos": [{"id": "torcida", "asset": "arquibancada", "pos": [0, -16], "params": {"torcedores": 2000, "fileiras": 28, "animacao": "pula"}}],
+   "personagens": [
+    {"id": "guia", "acoes": [{"clip": "cheer"}]},
+    {"id": "jogador", "preset": "pessoa", "profissao": "atleta", "pos": [-5, -3], "movimentos": [{"para": [4, -4], "de": "+0.3", "ate": "+3.3", "clip": "run"}]}
+   ],
+   "camera": {"alvos": ["torcida", "guia"], "plano": "geral", "angulo": 10}},
+  {"frases": [4], "nota": "E você, de que lado da arquibancada ficaria?", "textos": [{"texto": "VERMELHO OU AZUL?", "estilo": "pergunta"}],
+   "ambiente": {"fundo": "campo"},
+   "objetos": [{"id": "torcida", "asset": "arquibancada", "pos": [0, -16], "params": {"torcedores": 2000, "fileiras": 28, "animacao": "ola"}}],
+   "personagens": [{"id": "guia", "acoes": [{"clip": "shrug"}]}],
+   "camera": {"alvos": ["torcida", "guia"], "plano": "geral", "angulo": -10}}
+ ]
+}

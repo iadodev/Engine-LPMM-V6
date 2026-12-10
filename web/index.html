@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111214">
+  <meta name="color-scheme" content="dark">
+  <title>MundoModelado Render Studio</title>
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">
+      <img src="icone.svg" alt="" width="40" height="40">
+      <div>
+        <h1>MundoModelado Render Studio</h1>
+        <p>Painel de preparação e renderização de vídeos 3D.</p>
+      </div>
+    </div>
+    <div class="topo-status">
+      <span id="chip-conexao" class="chip chip-neutro" title="Conexão com o servidor">conectando…</span>
+      <span id="chip-sistema" class="chip chip-neutro">verificando…</span>
+    </div>
+  </header>
+
+  <!-- pareamento (só no modo rede, em aparelhos que não são o computador) -->
+  <section id="pareamento" class="pareamento" hidden>
+    <div class="cartao">
+      <h2>Parear este aparelho</h2>
+      <p>Digite o código mostrado no terminal do computador que roda o Render Studio.</p>
+      <form id="form-parear" class="linha">
+        <input id="codigo-pareamento" autocomplete="one-time-code" inputmode="text" maxlength="12" placeholder="Ex.: K7Q2XM" aria-label="Código de pareamento" required>
+        <button class="btn btn-primario" type="submit">Parear</button>
+      </form>
+      <p id="pareamento-erro" class="msg msg-erro" hidden></p>
+    </div>
+  </section>
+
+  <main id="app" class="grade" hidden>
+    <div class="coluna">
+      <!-- A. PROJETO -->
+      <section class="cartao" id="sec-projeto" aria-labelledby="t-projeto">
+        <div class="cartao-cab"><span class="passo">A</span><h2 id="t-projeto">Projeto</h2></div>
+
+        <label class="campo">
+          <span>Projeto existente</span>
+          <select id="sel-projeto" aria-describedby="dica-dir"></select>
+        </label>
+        <p class="dica" id="dica-dir">Pasta de trabalho: <code id="dir-trabalho">—</code></p>
+
+        <details class="novo" id="novo-projeto">
+          <summary>Novo vídeo</summary>
+          <form id="form-novo" class="linha">
+            <input id="novo-titulo" maxlength="120" placeholder="Título do novo vídeo" aria-label="Título do novo vídeo" required>
+            <button class="btn" type="submit">Criar projeto</button>
+          </form>
+          <p class="dica">Cria <code>projects/&lt;nome&gt;</code> com <code>ideia.md</code> e <code>narracao.txt</code> (o mesmo que <code>npm run novo</code>).</p>
+        </details>
+
+        <div class="campo">
+          <div class="campo-topo">
+            <label for="roteiro">Roteiro (texto da narração — <code>narracao.txt</code>)</label>
+            <span id="roteiro-contagem" class="dica"></span>
+          </div>
+          <textarea id="roteiro" rows="9" spellcheck="true" placeholder="Escreva o roteiro aqui. Frases curtas (até ~15 palavras), números por extenso."></textarea>
+          <div class="linha linha-quebra">
+            <button id="btn-salvar-roteiro" class="btn" type="button">Salvar roteiro</button>
+            <label class="btn btn-fantasma arquivo-btn">Abrir .txt<input id="arq-roteiro" type="file" accept=".txt,text/plain" hidden></label>
+            <select id="sel-roteiro-outro" aria-label="Usar o roteiro de outro projeto"><option value="">Usar roteiro de outro projeto…</option></select>
+            <span id="roteiro-estado" class="dica"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- B. NARRAÇÃO -->
+      <section class="cartao" id="sec-narracao" aria-labelledby="t-narracao">
+        <div class="cartao-cab"><span class="passo">B</span><h2 id="t-narracao">Narração</h2></div>
+        <div id="provedores" class="provedores" role="radiogroup" aria-label="Provedor de voz"></div>
+        <div class="grade-2">
+          <label class="campo"><span>Voz</span><select id="sel-voz"></select></label>
+          <label class="campo"><span>Velocidade <output id="vel-valor">1,00×</output></span><input id="vel" type="range" min="0.8" max="1.2" step="0.05" value="1"></label>
+        </div>
+        <div id="eleven-extra" class="linha linha-quebra" hidden>
+          <button id="btn-eleven-listar" class="btn btn-fantasma" type="button">Listar vozes da conta</button>
+          <label class="check"><input id="eleven-ok" type="checkbox"> Concordo em enviar o texto ao ElevenLabs (serviço externo, consome créditos)</label>
+        </div>
+        <p id="provedor-motivo" class="msg msg-aviso" hidden></p>
+        <div class="linha linha-quebra">
+          <button id="btn-gerar-voz" class="btn btn-primario" type="button">Gerar narração</button>
+          <button id="btn-instalar-voz" class="btn btn-fantasma" type="button" hidden>Instalar voz grátis…</button>
+        </div>
+
+        <div class="audio-bloco" id="audio-bloco" hidden>
+          <audio id="player-audio" controls preload="metadata"></audio>
+          <dl class="dados" id="audio-dados"></dl>
+        </div>
+        <details class="falado" id="falado-bloco" hidden>
+          <summary>Texto completo como foi falado (<code>narracao.falado.txt</code>)</summary>
+          <p id="falado-texto"></p>
+        </details>
+
+        <div class="importar">
+          <h3>Importar um áudio já gravado</h3>
+          <p class="dica">O roteiro acima precisa ser o texto exato do áudio. Os tempos das palavras usam o Whisper se a voz grátis estiver instalada; senão, são estimados pelas pausas (o painel avisa).</p>
+          <div class="linha linha-quebra">
+            <label class="btn btn-fantasma arquivo-btn">Escolher áudio<input id="arq-audio" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg,.opus,.flac,.aac,.webm" hidden></label>
+            <span id="arq-audio-nome" class="dica">nenhum arquivo</span>
+            <button id="btn-importar" class="btn" type="button" disabled>Importar áudio</button>
+          </div>
+          <div id="envio" class="barra barra-fina" hidden><div></div></div>
+        </div>
+      </section>
+
+      <!-- C. PREPARAÇÃO -->
+      <section class="cartao" id="sec-preparacao" aria-labelledby="t-prep">
+        <div class="cartao-cab"><span class="passo">C</span><h2 id="t-prep">Preparação</h2></div>
+        <ol class="arquivos" id="lista-arquivos" aria-label="Arquivos do projeto"></ol>
+
+        <div id="sb-existente" class="msg msg-info" hidden></div>
+        <fieldset id="opcoes-esboco" class="opcoes">
+          <legend>Esboço do storyboard (<code>tools/esboco.mjs</code>)</legend>
+          <p class="dica">Uma cena por frase, com o narrador e o cenário. Com “Automático (V3)”, a engine escolhe o cenário lendo a fala de cada cena. O painel não edita cenas: para cenas detalhadas, edite <code>storyboard.json</code> (ou peça ao agente).</p>
+          <div class="grade-2">
+            <label class="campo"><span>Cenário</span><select id="op-fundo"></select></label>
+            <label class="campo"><span>Narrador</span><select id="op-narrador"></select></label>
+            <label class="campo"><span>Música</span><select id="op-musica"></select></label>
+            <label class="campo"><span>Estrutura</span><select id="op-estrutura"><option value="tentativa_e_erro">Erros até a perfeição</option><option value="">Livre</option></select></label>
+          </div>
+          <label class="campo"><span>Título na tela (1ª cena)</span><input id="op-titulo" maxlength="80" placeholder="Ex.: POR QUE A CASA NÃO AFUNDA?"></label>
+          <label class="campo"><span>Pergunta final (última cena)</span><input id="op-pergunta" maxlength="120" placeholder="Ex.: VOCÊ JÁ SABIA DISSO?"></label>
+          <label class="check"><input id="op-v3" type="checkbox" checked> Mundos vivos V3 (<code>"versao": 3</code>)</label>
+        </fieldset>
+        <label class="check" id="recriar-bloco" hidden><input id="op-recriar" type="checkbox"> Recriar o esboço (o storyboard atual é guardado em <code>storyboard.anterior.json</code>)</label>
+
+        <div class="linha linha-quebra">
+          <button id="btn-preparar" class="btn btn-primario" type="button">Preparar e validar</button>
+          <button id="btn-validar" class="btn btn-fantasma" type="button">Só validar</button>
+        </div>
+        <ul class="checagens" id="checagens" aria-live="polite"></ul>
+        <div id="validacao" class="validacao" hidden></div>
+      </section>
+    </div>
+
+    <div class="coluna coluna-lateral">
+      <!-- D. RENDERIZAÇÃO -->
+      <section class="cartao" id="sec-render" aria-labelledby="t-render">
+        <div class="cartao-cab"><span class="passo">D</span><h2 id="t-render">Renderização</h2></div>
+        <div class="grade-2">
+          <button id="btn-previa" class="btn btn-grande" type="button"><strong>Gerar prévia</strong><small>540 × 960 · rápida</small></button>
+          <button id="btn-final" class="btn btn-grande btn-primario" type="button"><strong>Renderização final</strong><small>1080 × 1920 · MP4 + capa + legendas</small></button>
+        </div>
+        <label class="campo campo-linha"><span>Qualidade</span>
+          <select id="sel-qualidade"><option value="">Do projeto (padrão)</option><option value="basica">Básica</option><option value="media">Média (~40% mais rápida)</option><option value="alta">Alta</option><option value="maxima">Máxima</option></select>
+        </label>
+
+        <div id="tarefa" class="tarefa" aria-live="polite">
+          <div class="tarefa-vazia">Nenhuma tarefa em andamento.</div>
+        </div>
+      </section>
+
+      <!-- E. RESULTADOS -->
+      <section class="cartao" id="sec-resultados" aria-labelledby="t-res">
+        <div class="cartao-cab"><span class="passo">E</span><h2 id="t-res">Resultados</h2></div>
+        <div id="resultados"><p class="dica">Os vídeos aparecem aqui quando ficarem prontos. Eles ficam salvos em <code>render/</code> dentro do projeto.</p></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="avisos" class="avisos" aria-live="assertive"></div>
+  <div id="mini-tarefa" class="mini-tarefa" hidden></div>
+
+  <dialog id="dlg-confirmar" class="dialogo">
+    <form method="dialog">
+      <h2 id="dlg-titulo">Confirmar</h2>
+      <p id="dlg-texto"></p>
+      <div class="linha linha-fim">
+        <button class="btn btn-fantasma" value="nao">Cancelar</button>
+        <button class="btn btn-primario" value="sim" id="dlg-sim">Confirmar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <noscript><p class="msg msg-erro">O Render Studio precisa de JavaScript ligado.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

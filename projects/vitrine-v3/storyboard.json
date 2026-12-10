@@ -1,0 +1,608 @@
+{
+ "versao": 3,
+ "titulo": "Vitrine V3 — MundoModelado",
+ "musica": {
+  "estilo": "aventura"
+ },
+ "progresso": true,
+ "capa": 1.2,
+ "vida": {
+  "populacao": 0.8,
+  "detalhe": "alto"
+ },
+ "cenas": [
+  {
+   "dur": 4.2,
+   "ambiente": {
+    "fundo": "cidade"
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "preset": "mundinho",
+     "pos": [
+      0,
+      1.5
+     ],
+     "acoes": [
+      {
+       "clip": "wave"
+      }
+     ],
+     "viraPara": [
+      {
+       "em": 0,
+       "alvo": "camera"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "texto": "MUNDOS VIVOS",
+     "estilo": "titulo",
+     "animacao": "palavras"
+    }
+   ],
+   "camera": {
+    "tipo": "travelling",
+    "de": {
+     "pos": [
+      11,
+      6.5,
+      17
+     ],
+     "olha": [
+      0,
+      2.2,
+      -6
+     ]
+    },
+    "para": {
+     "pos": [
+      1.8,
+      2.4,
+      8.2
+     ],
+     "olha": [
+      0,
+      1.5,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "dur": 3.8,
+   "ambiente": {
+    "fundo": "parque"
+   },
+   "personagens": [
+    {
+     "id": "dona",
+     "preset": "idosa_jardineira",
+     "pos": [
+      -5,
+      2.5
+     ],
+     "giro": 90,
+     "movimentos": [
+      {
+       "para": [
+        4,
+        2.5
+       ]
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "walk_dog"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "dog",
+     "asset": "cachorro_raca",
+     "params": {
+      "raca": "dalmata"
+     },
+     "pos": [
+      -4.1,
+      3.1
+     ],
+     "giro": 90,
+     "movimentos": [
+      {
+       "para": [
+        4.9,
+        3.1
+       ]
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "texto": "passeio com o cachorro",
+     "estilo": "rodape",
+     "de": "+0.4"
+    }
+   ],
+   "camera": {
+    "tipo": "segue",
+    "alvo": "dona",
+    "angulo": 205,
+    "altura": 2.6,
+    "distancia": 7
+   }
+  },
+  {
+   "dur": 3.8,
+   "ambiente": {
+    "fundo": "fazenda",
+    "horario": "amanhecer"
+   },
+   "personagens": [
+    {
+     "id": "agr",
+     "preset": "agricultor",
+     "pos": [
+      1.2,
+      0.5
+     ],
+     "giro": -20,
+     "acoes": [
+      {
+       "clip": "dig"
+      }
+     ],
+     "overrides": {
+      "held": {
+       "R": "shovel"
+      }
+     }
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     3,
+     4.2,
+     12
+    ],
+    "olha": [
+     -2,
+     1.2,
+     -10
+    ]
+   }
+  },
+  {
+   "dur": 3.8,
+   "ambiente": {
+    "fundo": "apartamento"
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "preset": "mundinho",
+     "pos": [
+      0.8,
+      -1.4
+     ],
+     "acoes": [
+      {
+       "clip": "dance"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "texto": "interiores completos",
+     "estilo": "dado",
+     "de": "+0.4"
+    }
+   ],
+   "camera": {
+    "tipo": "drone",
+    "alvo": "guia",
+    "raio": 10.5,
+    "altura": 7.5,
+    "angulo": -40,
+    "graus": 70
+   },
+   "fluxos": [
+    {
+     "material": "estrelas",
+     "origem": {
+      "ancora": "guia",
+      "desloca": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "taxa": 5
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "ambiente": {
+    "fundo": "laboratorio"
+   },
+   "personagens": [
+    {
+     "id": "cien",
+     "preset": "cientista",
+     "pos": [
+      0.4,
+      0.5
+     ],
+     "acoes": [
+      {
+       "clip": "present"
+      }
+     ],
+     "viraPara": [
+      {
+       "em": 0,
+       "alvo": "camera"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     0.5,
+     3.6,
+     9.5
+    ],
+    "olha": [
+     0,
+     1.3,
+     -3
+    ]
+   }
+  },
+  {
+   "dur": 4,
+   "ambiente": {
+    "fundo": "laboratorio"
+   },
+   "vida": false,
+   "objetos": [
+    {
+     "id": "cor",
+     "asset": "coracao",
+     "params": {
+      "tamanho": 2.2,
+      "bpm": 66
+     },
+     "pos": [
+      0,
+      0
+     ],
+     "corte": {
+      "eixo": "z",
+      "de": "+2",
+      "ate": "+3"
+     }
+    }
+   ],
+   "textos": [
+    {
+     "texto": "CORAÇÃO DE VERDADE",
+     "estilo": "destaque",
+     "de": "+0.3"
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "aorta",
+     "ancora": "cor",
+     "alturaRel": 0.95,
+     "dx": 0.18,
+     "de": "+0.8",
+     "ate": "+2"
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "cor",
+    "plano": "geral",
+    "angulo": 8,
+    "elevacao": 6,
+    "aproxima": 1.15,
+    "deriva": -6
+   }
+  },
+  {
+   "dur": 3.8,
+   "ambiente": {
+    "fundo": "floresta"
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "preset": "mundinho",
+     "pos": [
+      -2.5,
+      1.2
+     ],
+     "giro": 90,
+     "movimentos": [
+      {
+       "para": [
+        2.5,
+        0.6
+       ]
+      }
+     ],
+     "acoes": [
+      {
+       "clip": "walk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "travelling",
+    "de": {
+     "pos": [
+      -6,
+      2.2,
+      10
+     ],
+     "olha": [
+      0,
+      1.6,
+      -4
+     ]
+    },
+    "para": {
+     "pos": [
+      5,
+      3.0,
+      9
+     ],
+     "olha": [
+      0,
+      1.4,
+      -4
+     ]
+    }
+   },
+   "fluxos": [
+    {
+     "material": "folhas",
+     "area": [
+      -6,
+      -6,
+      6,
+      4
+     ],
+     "altura": 7,
+     "taxa": 10
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "ambiente": {
+    "fundo": "espaco"
+   },
+   "objetos": [
+    {
+     "id": "terra",
+     "asset": "planeta",
+     "params": {
+      "nome": "terra",
+      "tamanho": 5,
+      "altura": 4
+     }
+    },
+    {
+     "id": "lua",
+     "asset": "planeta",
+     "params": {
+      "nome": "lua",
+      "tamanho": 1.2,
+      "altura": 6
+     },
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "id": "com",
+     "asset": "cometa",
+     "params": {
+      "tamanho": 0.9,
+      "altura": 16
+     },
+     "pos": [
+      -30,
+      -45
+     ],
+     "movimentos": [
+      {
+       "para": [
+        30,
+        -48
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "drone",
+    "alvo": "terra",
+    "raio": 16,
+    "altura": 3,
+    "angulo": 20,
+    "graus": 40
+   }
+  },
+  {
+   "dur": 3.8,
+   "ambiente": {
+    "fundo": "sala_de_aula"
+   },
+   "textos": [
+    {
+     "texto": "escola com alunos",
+     "estilo": "rodape",
+     "de": "+0.3"
+    }
+   ],
+   "receitas": [
+    {
+     "receita": "escrever_lousa",
+     "texto": "MUNDOS VIVOS",
+     "preset": "professor"
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     0.3,
+     3.4,
+     7.8
+    ],
+    "olha": [
+     0.2,
+     1.2,
+     -3.6
+    ]
+   }
+  },
+  {
+   "dur": 3.8,
+   "ambiente": {
+    "fundo": "obra"
+   },
+   "personagens": [
+    {
+     "id": "eng",
+     "preset": "engenheira",
+     "pos": [
+      2.5,
+      3
+     ],
+     "giro": -30,
+     "acoes": [
+      {
+       "clip": "point"
+      },
+      {
+       "clip": "talk",
+       "de": "+2"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     5,
+     6.5,
+     16
+    ],
+    "olha": [
+     -3,
+     3,
+     -14
+    ]
+   },
+   "fluxos": [
+    {
+     "material": "poeira",
+     "origem": [
+      -18,
+      0.3,
+      -6
+     ],
+     "taxa": 8,
+     "dispersao": 2
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "ambiente": {
+    "fundo": "cidade",
+    "horario": [
+     [
+      "inicio",
+      "tarde"
+     ],
+     [
+      "+3.4",
+      "noite"
+     ]
+    ]
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "preset": "mundinho",
+     "pos": [
+      0,
+      1.5
+     ],
+     "acoes": [
+      {
+       "clip": "cheer"
+      }
+     ],
+     "viraPara": [
+      {
+       "em": 0,
+       "alvo": "camera"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "texto": "DIA E NOITE",
+     "estilo": "tempo",
+     "de": "+0.3",
+     "ate": "+2.8"
+    },
+    {
+     "texto": "QUAL MUNDO VOCÊ QUER VER?",
+     "estilo": "pergunta",
+     "de": "+3"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "de": "+3.4",
+     "ate": "fim"
+    }
+   ],
+   "camera": {
+    "tipo": "fixa",
+    "pos": [
+     -6,
+     4.8,
+     13
+    ],
+    "olha": [
+     1,
+     3,
+     -8
+    ]
+   }
+  }
+ ]
+}

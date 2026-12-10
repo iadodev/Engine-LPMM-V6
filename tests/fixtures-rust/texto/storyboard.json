@@ -1,0 +1,130 @@
+{
+  "versao": 5,
+  "titulo": "FIXTURE RUST - TEXTOS E PLACAS",
+  "duracao": 3,
+  "ritmo": "continuo",
+  "musica": "alegre",
+  "ambiente": {
+    "fundo": "campo"
+  },
+  "horario": [
+    [
+      "inicio",
+      "dia"
+    ]
+  ],
+  "vida": false,
+  "diretor": false,
+  "mundo": {
+    "objetos": [
+      {
+        "id": "chao",
+        "asset": "chao",
+        "pos": [
+          0,
+          -2
+        ],
+        "escala": 2
+      },
+      {
+        "id": "casa",
+        "asset": "casa_simples",
+        "pos": [
+          2.9,
+          -4.5
+        ],
+        "escala": 0.8
+      },
+      {
+        "id": "ponto",
+        "asset": "ponto_onibus",
+        "pos": [
+          -2.1,
+          -1.2
+        ],
+        "params": {
+          "linha": "42"
+        }
+      },
+      {
+        "id": "pare",
+        "asset": "placa_transito",
+        "pos": [
+          1.7,
+          0.6
+        ],
+        "params": {
+          "tipo": "pare"
+        }
+      },
+      {
+        "id": "lousa",
+        "asset": "lousa",
+        "pos": [
+          0.1,
+          -3.2
+        ],
+        "params": {
+          "texto": "ÁGUA\nVIVA",
+          "largura": 3.2
+        }
+      }
+    ],
+    "escritas": [
+      {
+        "texto": "CUIDADO",
+        "pos": [
+          -1.6,
+          3.5,
+          0.8
+        ],
+        "largura": 3.2,
+        "estilo": "placa",
+        "animacao": "aparece"
+      },
+      {
+        "texto": "escrevendo",
+        "pos": [
+          0.8,
+          4.5,
+          0.4
+        ],
+        "largura": 4.4,
+        "estilo": "giz",
+        "animacao": "escrevendo",
+        "de": 0.2,
+        "ate": 3
+      },
+      {
+        "texto": "ABERTO",
+        "pos": [
+          1.9,
+          1.3,
+          1.6
+        ],
+        "largura": 2.8,
+        "estilo": "neon",
+        "animacao": "pisca"
+      }
+    ]
+  },
+  "cenas": [
+    {
+      "duracao": 3,
+      "detalhe": false,
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          0,
+          3.4,
+          15.5
+        ],
+        "olha": [
+          0,
+          1.7,
+          -1
+        ]
+      }
+    }
+  ]
+}

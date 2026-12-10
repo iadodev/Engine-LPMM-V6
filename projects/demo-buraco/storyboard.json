@@ -1,0 +1,118 @@
+{
+ "versao": 6,
+ "titulo": "demo-buraco — buraco fundo na cidade (V6.1)",
+ "narrador": "guia",
+ "ritmo": "continuo",
+ "musica": "curiosidade",
+ "ambiente": {
+  "fundo": "cidade",
+  "horario": "dia",
+  "buraco": {
+   "x": 0,
+   "z": -3,
+   "largura": 8,
+   "comprimento": 6,
+   "profundidade": 15
+  }
+ },
+ "mundo": {
+  "personagens": [
+   {
+    "id": "guia",
+    "preset": "mundinho",
+    "pos": [
+     5.5,
+     1.5
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "id": "cone1",
+    "asset": "placa_transito",
+    "pos": [
+     -4.6,
+     0.6
+    ]
+   },
+   {
+    "id": "cone2",
+    "asset": "placa_transito",
+    "pos": [
+     4.6,
+     0.6
+    ]
+   },
+   {
+    "id": "escavadeira",
+    "asset": "escavadeira",
+    "pos": [
+     -1.5,
+     -15,
+     -3.5
+    ],
+    "escala": 0.8
+   }
+  ]
+ },
+ "cenas": [
+  {
+   "frases": [
+    1
+   ],
+   "nota": "Olha esse buraco de quinze metros no meio da cidade.",
+   "textos": [
+    {
+     "texto": "15 METROS",
+     "estilo": "dado"
+    }
+   ],
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "point"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "alvo": "escavadeira",
+    "plano": "geral",
+    "elevacao": 50,
+    "fov": 60,
+    "deriva": 10
+   }
+  },
+  {
+   "frases": [
+    2
+   ],
+   "nota": "Se um carro cair aí, vai parar lá no fundo, na rocha.",
+   "objetos": [
+    {
+     "id": "carro",
+     "asset": "carro_sedan",
+     "pos": [
+      1.5,
+      4,
+      -2.5
+     ],
+     "giro": 20,
+     "fisica": {
+      "de": "+0.5",
+      "quique": 0.2
+     }
+    }
+   ],
+   "camera": {
+    "alvo": "escavadeira",
+    "plano": "geral",
+    "elevacao": 58,
+    "angulo": 20,
+    "fov": 60
+   }
+  }
+ ]
+}

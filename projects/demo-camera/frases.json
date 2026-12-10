@@ -1,0 +1,6 @@
+[
+ {"n": 1, "texto": "A câmera pode voar alto e mostrar o bairro inteiro.", "inicio": 0, "fim": 5},
+ {"n": 2, "texto": "Ela também sobe devagar e revela a casa.", "inicio": 5, "fim": 10},
+ {"n": 3, "texto": "Ou corre atrás do carro pela rua.", "inicio": 10, "fim": 15},
+ {"n": 4, "texto": "Qual movimento de câmera você achou mais bonito?", "inicio": 15, "fim": 20}
+]

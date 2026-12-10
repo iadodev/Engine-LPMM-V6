@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "texto": "Olha só como o céu muda do amanhecer até a noite.",
+  "inicio": 0,
+  "fim": 5
+ },
+ {
+  "n": 2,
+  "texto": "De dia o sol brilha forte e as nuvens passam devagar.",
+  "inicio": 5,
+  "fim": 10
+ },
+ {
+  "n": 3,
+  "texto": "No fim da tarde o céu fica laranja perto das montanhas.",
+  "inicio": 10,
+  "fim": 15
+ },
+ {
+  "n": 4,
+  "texto": "E de noite aparecem a lua e as estrelas lá no alto.",
+  "inicio": 15,
+  "fim": 20
+ }
+]

@@ -1,0 +1,43 @@
+{
+ "versao": 6,
+ "titulo": "demo-rebobinar — erro, rebobinar e nova tentativa",
+ "narrador": "guia",
+ "diretor": false,
+ "musica": "curiosidade",
+ "ambiente": {"fundo": "campo"},
+ "mundo": {"personagens": [{"id": "guia", "preset": "mundinho", "pos": [2.3, 0.8]}]},
+ "cenas": [
+  {"frases": [1, 2], "nota": "Erro: caixas jogadas fora do centro desabam; no fim a cena volta no tempo (rebobinar).",
+   "textos": [{"texto": "PILHA NA PRESSA", "estilo": "titulo"}, {"texto": "DESABOU!", "estilo": "erro", "de": "+5.2", "ate": "+7.6"}],
+   "personagens": [{"id": "guia", "movimentos": [{"de": "+0.3", "ate": "+2.3", "para": [1.6, 0.8]}], "acoes": [{"clip": "point", "de": "+2.4", "ate": "+4.8"}, {"clip": "surprised", "de": "+5", "ate": "+7.6"}]}],
+   "objetos": [
+    {"id": "cx1", "asset": "caixa_madeira", "escala": 0.8, "pos": [-0.3, 0, 0], "fisica": true},
+    {"id": "cx2", "asset": "caixa_madeira", "escala": 0.7, "pos": [0.05, 1.6, 0.1], "giro": 20, "fisica": {"de": "+1"}},
+    {"id": "cx3", "asset": "caixa_madeira", "escala": 0.6, "pos": [0.4, 2.6, -0.1], "giro": 45, "fisica": {"de": "+1.8"}},
+    {"id": "cx4", "asset": "caixa_madeira", "escala": 0.5, "pos": [-0.65, 3.4, 0.2], "giro": 10, "fisica": {"de": "+2.6"}}
+   ],
+   "efeitos": [{"tipo": "rebobinar", "de": "-2.2", "ate": "fim", "velocidade": 4}],
+   "camera": {"alvos": ["cx1", "guia"], "plano": "geral"}},
+  {"frases": [3], "nota": "Nova tentativa: a maior embaixo e cada caixa no centro da outra.",
+   "textos": [{"texto": "NO CENTRO", "estilo": "acerto", "de": "+3.4", "ate": "fim"}],
+   "personagens": [{"id": "guia", "pos": [1.6, 0.8], "acoes": [{"clip": "point", "de": "+0.4", "ate": "+3.4"}]}],
+   "objetos": [
+    {"id": "cx1", "asset": "caixa_madeira", "escala": 0.8, "pos": [-0.3, 0, 0]},
+    {"id": "cx2", "asset": "caixa_madeira", "escala": 0.7, "pos": [-0.3, 0.64, 0], "aparece": "+0.6", "entrada": "cai_do_ceu"},
+    {"id": "cx3", "asset": "caixa_madeira", "escala": 0.6, "pos": [-0.3, 1.2, 0], "aparece": "+1.6", "entrada": "cai_do_ceu"},
+    {"id": "cx4", "asset": "caixa_madeira", "escala": 0.5, "pos": [-0.3, 1.68, 0], "aparece": "+2.6", "entrada": "cai_do_ceu"}
+   ],
+   "camera": {"alvos": ["cx1", "guia"], "plano": "geral"}},
+  {"frases": [4], "nota": "A pilha fica de pé; pergunta final.",
+   "textos": [{"texto": "E VOCÊ, EMPILHA CERTO?", "estilo": "pergunta", "de": "+1.4"}],
+   "personagens": [{"id": "guia", "pos": [1.6, 0.8], "acoes": [{"clip": "clap", "de": "+0.2", "ate": "+1.4"}]}],
+   "objetos": [
+    {"id": "cx1", "asset": "caixa_madeira", "escala": 0.8, "pos": [-0.3, 0, 0]},
+    {"id": "cx2", "asset": "caixa_madeira", "escala": 0.7, "pos": [-0.3, 0.64, 0]},
+    {"id": "cx3", "asset": "caixa_madeira", "escala": 0.6, "pos": [-0.3, 1.2, 0]},
+    {"id": "cx4", "asset": "caixa_madeira", "escala": 0.5, "pos": [-0.3, 1.68, 0]}
+   ],
+   "efeitos": [{"tipo": "confete", "de": "+0.2", "ate": "+2.4"}],
+   "camera": {"alvos": ["cx4", "guia"], "plano": "medio", "angulo": 20}}
+ ]
+}

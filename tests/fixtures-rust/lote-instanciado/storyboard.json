@@ -1,0 +1,86 @@
+{
+    "ambiente": {
+        "fundo": "campo"
+    },
+    "cenas": [
+        {
+            "camera": {
+                "olha": [
+                    0,
+                    1.5,
+                    -1
+                ],
+                "pos": [
+                    0,
+                    6.5,
+                    21
+                ],
+                "tipo": "fixa"
+            },
+            "duracao": 1
+        }
+    ],
+    "diretor": false,
+    "duracao": 1,
+    "formato": {
+        "altura": 960,
+        "fps": 10,
+        "largura": 540
+    },
+    "horario": [
+        [
+            "inicio",
+            "dia"
+        ]
+    ],
+    "mundo": {
+        "objetos": [
+            {
+                "asset": "chao",
+                "escala": 2,
+                "id": "chao",
+                "pos": [
+                    0,
+                    -2
+                ]
+            },
+            {
+                "asset": "casa_moderna",
+                "id": "casa1",
+                "pos": [
+                    -9,
+                    -5
+                ]
+            },
+            {
+                "asset": "casa_moderna",
+                "id": "casa2",
+                "pos": [
+                    -3,
+                    -5
+                ]
+            },
+            {
+                "asset": "casa_moderna",
+                "id": "casa3",
+                "pos": [
+                    3,
+                    -5
+                ]
+            },
+            {
+                "asset": "casa_moderna",
+                "id": "casa4",
+                "pos": [
+                    9,
+                    -5
+                ]
+            }
+        ]
+    },
+    "musica": "alegre",
+    "ritmo": "continuo",
+    "titulo": "FIXTURE RUST - LOTE INSTANCIADO (CASAS IGUAIS)",
+    "versao": 4,
+    "vida": false
+}

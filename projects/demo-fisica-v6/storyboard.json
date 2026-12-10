@@ -1,0 +1,50 @@
+{
+ "versao": 6,
+ "titulo": "demo-fisica-v6 — pilha de pé, empurrão, quebra e física entre cenas",
+ "narrador": "guia",
+ "ritmo": "continuo",
+ "musica": "curiosidade",
+ "ambiente": {"fundo": "campo"},
+ "mundo": {"personagens": [{"id": "guia", "preset": "mundinho", "pos": [2.4, 0.8]}]},
+ "cenas": [
+  {"frases": [1], "nota": "Cinco caixas empilhadas ficam de pé, paradas, sem tremer nem um pouco.", "textos": [{"texto": "FÍSICA DE VERDADE", "estilo": "titulo"}],
+   "personagens": [{"id": "guia", "acoes": [{"clip": "point"}]}],
+   "objetos": [
+    {"id": "p1", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.6, 0, -1], "fisica": true},
+    {"id": "p2", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.59, 0.335, -1], "giro": 4, "fisica": true},
+    {"id": "p3", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.6, 0.67, -1.01], "fisica": true},
+    {"id": "p4", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.61, 1.005, -1], "giro": -5, "fisica": true},
+    {"id": "p5", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.6, 1.34, -0.99], "fisica": true},
+    {"id": "solta", "asset": "caixa_madeira", "escala": 0.35, "pos": [0.5, 2.4, -0.8], "giro": 30, "fisica": {"de": "+2", "giro": [40, 0, 90]}}
+   ],
+   "camera": {"alvos": ["p1", "p5", "solta", "guia"], "plano": "geral"}},
+  {"frases": [2], "nota": "Quando alguém anda contra a caixa, ela é empurrada pelo chão.",
+   "personagens": [
+    {"id": "guia", "acoes": [{"clip": "surprised"}]},
+    {"id": "carregador", "preset": "homem", "pos": [-2.8, -1], "giro": 90, "movimentos": [{"para": [0.4, -1], "de": "+0.5", "ate": "+4", "clip": "push"}]}
+   ],
+   "objetos": [{"id": "caixote", "asset": "caixa_madeira", "escala": 0.6, "pos": [-0.8, -1], "fisica": true, "permanece": true}],
+   "camera": {"alvos": ["caixote", "carregador", "guia"], "plano": "geral", "angulo": -12}},
+  {"frases": [3], "nota": "Um muro velho racha e vira um monte de blocos que caem e se espalham.",
+   "personagens": [{"id": "guia", "acoes": [{"clip": "surprised"}]}],
+   "receitas": [{"receita": "desmoronar", "id": "muro", "asset": "muro", "pos": [-1.2, -3.2], "em": 0.3, "pedacos": 16, "forca": 1.5}],
+   "camera": {"alvos": ["muro", "caixote", "guia"], "plano": "geral", "angulo": 10}},
+  {"frases": [4], "nota": "Na cena seguinte a caixa continua exatamente onde parou.",
+   "personagens": [
+    {"id": "guia", "acoes": [{"clip": "point"}]},
+    {"id": "carregador", "preset": "homem", "pos": [3.6, -1], "giro": -90, "movimentos": [{"para": [0.9, -1], "de": "+1", "ate": "+4", "clip": "push"}]}
+   ],
+   "camera": {"alvos": ["caixote", "carregador", "guia"], "plano": "geral", "angulo": 14}},
+  {"frases": [5], "nota": "E aí, você empilharia uma caixa a mais nessa pilha?", "textos": [{"texto": "MAIS UMA?", "estilo": "pergunta"}],
+   "personagens": [{"id": "guia", "acoes": [{"clip": "shrug"}]}],
+   "objetos": [
+    {"id": "q1", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.6, 0, -1], "fisica": true},
+    {"id": "q2", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.6, 0.335, -1], "fisica": true},
+    {"id": "q3", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.6, 0.67, -1], "fisica": true},
+    {"id": "q4", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.6, 1.005, -1], "fisica": true},
+    {"id": "q5", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.6, 1.34, -1], "fisica": true},
+    {"id": "mais", "asset": "caixa_madeira", "escala": 0.4, "pos": [-0.52, 2.6, -1], "giro": 20, "fisica": {"de": "+1.5"}}
+   ],
+   "camera": {"alvos": ["q1", "mais", "guia"], "plano": "geral", "angulo": -8}}
+ ]
+}

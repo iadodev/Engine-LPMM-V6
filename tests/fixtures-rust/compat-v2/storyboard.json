@@ -1,0 +1,68 @@
+{
+  "versao": 2,
+  "titulo": "FIXTURE RUST - COMPAT V2 EXPLICITA",
+  "duracao": 2,
+  "legendas": {
+    "ativo": true
+  },
+  "ambiente": {
+    "fundo": "fazenda"
+  },
+  "mundo": {
+    "objetos": [
+      {
+        "asset": "horta",
+        "id": "horta",
+        "pos": [
+          0,
+          0
+        ]
+      }
+    ],
+    "personagens": [
+      {
+        "id": "guia",
+        "pos": [
+          1.5,
+          1.7
+        ],
+        "preset": "mundinho"
+      }
+    ]
+  },
+  "cenas": [
+    {
+      "camera": {
+        "alvo": "horta",
+        "angulo": 20,
+        "elevacao": 16,
+        "plano": "geral",
+        "tipo": "enquadrar"
+      },
+      "dur": 2,
+      "personagens": [
+        {
+          "acoes": [
+            {
+              "clip": "wave"
+            }
+          ],
+          "id": "guia",
+          "viraPara": [
+            {
+              "alvo": "camera",
+              "em": 0
+            }
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "animacao": "palavras",
+          "estilo": "titulo",
+          "texto": "VERSAO 2"
+        }
+      ]
+    }
+  ]
+}

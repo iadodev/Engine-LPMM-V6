@@ -1,0 +1,667 @@
+{
+ "titulo": "Vitrine da engine MundoModelado",
+ "estrutura": "tentativa_e_erro",
+ "ritmo": "continuo",
+ "musica": {
+  "estilo": "alegre"
+ },
+ "progresso": true,
+ "capa": 1.4,
+ "ambiente": {
+  "fundo": "fazenda"
+ },
+ "mundo": {
+  "personagens": [
+   {
+    "id": "guia",
+    "preset": "mundinho",
+    "pos": [
+     1.5,
+     1.7
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "id": "horta",
+    "asset": "horta",
+    "pos": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": "vaca",
+    "asset": "vaca",
+    "pos": [
+     -6,
+     -5
+    ],
+    "giro": 40
+   }
+  ]
+ },
+ "cenas": [
+  {
+   "dur": 3.6,
+   "textos": [
+    {
+     "texto": "VOCÊ FAZ ISSO ERRADO?",
+     "estilo": "titulo",
+     "animacao": "palavras"
+    }
+   ],
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "wave"
+      }
+     ],
+     "viraPara": [
+      {
+       "em": 0,
+       "alvo": "camera"
+      }
+     ]
+    }
+   ],
+   "receitas": [
+    {
+     "receita": "cai_do_ceu",
+     "asset": "monte",
+     "params": {
+      "material": "esterco",
+      "raio": 0.45
+     },
+     "n": 4,
+     "pos": [
+      0,
+      0.3
+     ],
+     "raio": 1.3,
+     "rosto": true,
+     "id": "esterco",
+     "permanece": true
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "horta",
+    "plano": "geral",
+    "angulo": 20,
+    "elevacao": 16,
+    "deriva": -10,
+    "aproxima": 0.85
+   }
+  },
+  {
+   "dur": 3.4,
+   "receitas": [
+    {
+     "receita": "tempo_passa",
+     "texto": "3 DIAS DEPOIS"
+    }
+   ],
+   "objetos": [
+    {
+     "id": "horta",
+     "murchar": [
+      [
+       "+0.4",
+       0
+      ],
+      [
+       "+2.6",
+       1
+      ]
+     ]
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "cheiro",
+     "origem": [
+      0,
+      0.6,
+      0.3
+     ],
+     "taxa": 4
+    }
+   ],
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "shake_head",
+       "expressao": "nojo"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "horta",
+    "plano": "geral",
+    "angulo": 28,
+    "elevacao": 12,
+    "deriva": 10
+   }
+  },
+  {
+   "dur": 3.4,
+   "receitas": [
+    {
+     "receita": "erro",
+     "texto": "QUEIMOU!",
+     "alvo": "horta"
+    }
+   ],
+   "objetos": [
+    {
+     "id": "horta",
+     "murchar": [
+      [
+       "inicio",
+       1
+      ],
+      [
+       "fim",
+       1
+      ]
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "facepalm"
+      }
+     ]
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "janela",
+     "de": "+0.6",
+     "ate": "fim",
+     "rotulo": "RAIZ",
+     "camera": {
+      "alvo": "horta",
+      "plano": "close",
+      "elevacao": -3
+     }
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "guia",
+    "plano": "medio",
+    "angulo": 12
+   }
+  },
+  {
+   "dur": 3.8,
+   "capitulo": true,
+   "transicao": "circulo",
+   "oculta": [
+    "vaca"
+   ],
+   "receitas": [
+    {
+     "receita": "composteira",
+     "pos": [
+      -3.6,
+      0.6
+     ]
+    }
+   ],
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "present",
+       "params": {
+        "side": "L"
+       }
+      }
+     ],
+     "olhaPara": [
+      {
+       "em": "+0.2",
+       "alvo": "composteira_pilha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "objetos": [
+    {
+     "id": "horta",
+     "etapa": [
+      [
+       "inicio",
+       0.3
+      ],
+      [
+       "+2.6",
+       1
+      ]
+     ]
+    }
+   ],
+   "receitas": [
+    {
+     "receita": "parabens",
+     "quem": "guia"
+    },
+    {
+     "receita": "acerto",
+     "texto": "AGORA SIM!",
+     "alvo": "horta"
+    }
+   ],
+   "oculta": [
+    "esterco_0",
+    "esterco_1",
+    "esterco_2",
+    "esterco_3"
+   ]
+  },
+  {
+   "dur": 3.2,
+   "capitulo": true,
+   "transicao": "flash",
+   "mundo": false,
+   "ambiente": {
+    "fundo": "interior"
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "preset": "mundinho",
+     "pos": [
+      0,
+      -1.2
+     ],
+     "acoes": [
+      {
+       "clip": "dance"
+      }
+     ],
+     "viraPara": [
+      {
+       "em": "inicio",
+       "alvo": "camera"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "texto": "CASA POR DENTRO",
+     "estilo": "dado",
+     "de": "+0.3"
+    }
+   ],
+   "camera": {
+    "tipo": "drone",
+    "alvo": "guia",
+    "raio": 9,
+    "altura": 6,
+    "angulo": -35,
+    "graus": 80
+   },
+   "fluxos": [
+    {
+     "material": "estrelas",
+     "origem": {
+      "ancora": "guia",
+      "desloca": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "taxa": 5
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "capitulo": false,
+   "transicao": "zoom",
+   "mundo": false,
+   "receitas": [
+    {
+     "receita": "escrever_lousa",
+     "texto": "H₂O = ÁGUA",
+     "preset": "professora"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "transicao": "zoom",
+   "mundo": false,
+   "receitas": [
+    {
+     "receita": "coracao_batendo",
+     "bpm": 90
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "batendo de verdade",
+     "pos": [
+      0.5,
+      0.22
+     ],
+     "ponto": "#e53935"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "transicao": "deslize",
+   "mundo": false,
+   "receitas": [
+    {
+     "receita": "sistema_solar",
+     "velocidade": 3
+    }
+   ],
+   "textos": [
+    {
+     "texto": "ESPAÇO",
+     "estilo": "dado"
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "transicao": "corte",
+   "mundo": false,
+   "ambiente": {
+    "fundo": "deserto"
+   },
+   "receitas": [
+    {
+     "receita": "foguete_decola"
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "transicao": "desfoque",
+   "mundo": false,
+   "receitas": [
+    {
+     "receita": "cardume",
+     "n": 6
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "rotulo": "profundidade",
+     "valorAte": 3800,
+     "unidade": "m",
+     "pos": [
+      0.5,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "transicao": "giro",
+   "mundo": false,
+   "ambiente": {
+    "fundo": "selva"
+   },
+   "objetos": [
+    {
+     "id": "rex",
+     "asset": "dinossauro_rex",
+     "pos": [
+      -6,
+      2
+     ],
+     "movimentos": [
+      {
+       "caminho": [
+        [
+         -2,
+         0.5
+        ],
+        [
+         2,
+         -0.5
+        ],
+        [
+         6,
+         0.5
+        ]
+       ]
+      }
+     ],
+     "variante": "laranja"
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "poeira",
+     "origem": {
+      "ancora": "rex",
+      "desloca": [
+       0,
+       0.2,
+       -0.5
+      ]
+     },
+     "taxa": 10
+    }
+   ],
+   "camera": {
+    "tipo": "segue",
+    "alvo": "rex",
+    "angulo": 135,
+    "altura": 3.5
+   }
+  },
+  {
+   "dur": 3.4,
+   "transicao": "fade",
+   "mundo": false,
+   "ambiente": {
+    "fundo": "cidade",
+    "horario": "noite",
+    "chao": "asfalto"
+   },
+   "objetos": [
+    {
+     "id": "loja",
+     "asset": "loja",
+     "pos": [
+      0,
+      -2
+     ]
+    },
+    {
+     "id": "carro",
+     "asset": "carro_hatch",
+     "pos": [
+      -9,
+      3.5
+     ],
+     "giro": 90,
+     "movimentos": [
+      {
+       "para": [
+        9,
+        3.5
+       ]
+      }
+     ]
+    },
+    {
+     "id": "poste",
+     "asset": "poste_luz",
+     "pos": [
+      4,
+      2.5
+     ]
+    }
+   ],
+   "escritas": [
+    {
+     "texto": "ABERTO",
+     "ancora": "loja",
+     "face": "frente",
+     "altura": 3.6,
+     "estilo": "neon",
+     "animacao": "pisca"
+    }
+   ],
+   "luzes": [
+    {
+     "pos": [
+      4,
+      5.8,
+      2.5
+     ],
+     "cor": "#ffd27a",
+     "intensidade": 4
+    },
+    {
+     "pos": [
+      0,
+      2.5,
+      1
+     ],
+     "cor": "#7ff6ff",
+     "intensidade": 2
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "loja",
+    "plano": "geral",
+    "angulo": 10,
+    "elevacao": 8,
+    "deriva": -12
+   }
+  },
+  {
+   "dur": 3.6,
+   "transicao": "flash",
+   "mundo": false,
+   "receitas": [
+    {
+     "receita": "vento_energia"
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "grafico",
+     "forma": "barras",
+     "titulo": "Energia limpa",
+     "dados": [
+      {
+       "rotulo": "vento",
+       "valor": 6
+      },
+      {
+       "rotulo": "sol",
+       "valor": 4
+      },
+      {
+       "rotulo": "água",
+       "valor": 8
+      }
+     ],
+     "pos": [
+      0.5,
+      0.7
+     ],
+     "largura": 0.46
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "transicao": "circulo",
+   "ambiente": {
+    "fundo": "campo"
+   },
+   "oculta": [
+    "horta",
+    "vaca"
+   ],
+   "personagens": [
+    {
+     "id": "guia",
+     "pos": [
+      0,
+      2
+     ],
+     "acoes": [
+      {
+       "clip": "cheer"
+      }
+     ],
+     "viraPara": [
+      {
+       "em": "inicio",
+       "alvo": "camera"
+      }
+     ]
+    }
+   ],
+   "multidoes": [
+    {
+     "n": 14,
+     "area": [
+      -5,
+      -4,
+      5,
+      -0.5
+     ],
+     "acao": "mix"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "de": "inicio",
+     "ate": "fim"
+    }
+   ],
+   "textos": [
+    {
+     "texto": "QUAL TEMA VOCÊ QUER VER?",
+     "estilo": "pergunta",
+     "de": "+0.2"
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "guia",
+    "plano": "geral",
+    "angulo": 0,
+    "elevacao": 10,
+    "aproxima": 0.9
+   }
+  }
+ ]
+}

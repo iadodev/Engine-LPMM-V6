@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "texto": "A cidade nunca para, tem gente andando e carro passando.",
+  "inicio": 0,
+  "fim": 5
+ },
+ {
+  "n": 2,
+  "texto": "Lá no fundo dá para ver os prédios e as montanhas.",
+  "inicio": 5,
+  "fim": 10
+ },
+ {
+  "n": 3,
+  "texto": "No fim da tarde as luzes começam a acender.",
+  "inicio": 10,
+  "fim": 15
+ },
+ {
+  "n": 4,
+  "texto": "Você mora numa cidade grande ou pequena?",
+  "inicio": 15,
+  "fim": 20
+ }
+]
