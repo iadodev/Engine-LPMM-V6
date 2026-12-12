@@ -1,0 +1,270 @@
+{
+ "versao": 7,
+ "titulo": "demo-v7-deformar — torcer, esticar, quebrar e rachadura em PNG",
+ "narrador": "guia",
+ "musica": "curiosidade",
+ "ambiente": {
+  "fundo": "campo",
+  "horario": "tarde"
+ },
+ "mundo": {
+  "personagens": [
+   {
+    "id": "guia",
+    "preset": "mundinho",
+    "pos": [
+     1.3,
+     0.8
+    ]
+   }
+  ]
+ },
+ "cenas": [
+  {
+   "frases": [
+    1
+   ],
+   "nota": "torcer",
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "point",
+       "ate": "+1.4"
+      },
+      {
+       "clip": "surprised",
+       "de": "+1.4"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "coluna",
+     "asset": "pilar",
+     "escala": 0.8,
+     "pos": [
+      -0.3,
+      0
+     ],
+     "deformar": [
+      {
+       "tipo": "torcer",
+       "de": "+0.6",
+       "ate": "+2.6",
+       "graus": 180
+      }
+     ]
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "rotulo",
+     "texto": "TORCER",
+     "ancora": "coluna",
+     "de": "+0.4"
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "coluna",
+    "plano": "medio",
+    "angulo": 20,
+    "elevacao": 12
+   }
+  },
+  {
+   "frases": [
+    2
+   ],
+   "nota": "esticar",
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "point"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "mola",
+     "asset": "mola",
+     "escala": 2.5,
+     "pos": [
+      -0.3,
+      0
+     ],
+     "deformar": [
+      {
+       "tipo": "esticar",
+       "de": "+0.6",
+       "ate": "+2.4",
+       "fator": 2.2
+      }
+     ]
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "rotulo",
+     "texto": "ESTICAR",
+     "ancora": "mola",
+     "de": "+0.4"
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "mola",
+    "plano": "medio",
+    "angulo": 20,
+    "elevacao": 12
+   }
+  },
+  {
+   "frases": [
+    3
+   ],
+   "nota": "quebrar",
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "point",
+       "ate": "+1.1"
+      },
+      {
+       "reacao": "cair",
+       "em": "+1.3"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "cadeira",
+     "asset": "cadeira_madeira",
+     "escala": 1.6,
+     "pos": [
+      -0.4,
+      0
+     ],
+     "giro": 25,
+     "deformar": [
+      {
+       "tipo": "quebrar",
+       "em": "+1.2",
+       "pedacos": 6,
+       "forca": 1.2
+      }
+     ]
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "rotulo",
+     "texto": "QUEBRAR",
+     "ancora": "cadeira",
+     "de": "+0.3"
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "cadeira",
+    "plano": "medio",
+    "angulo": 20,
+    "elevacao": 18
+   }
+  },
+  {
+   "frases": [
+    4
+   ],
+   "nota": "rachadura em PNG na parede e no vidro",
+   "personagens": [
+    {
+     "id": "guia",
+     "pos": [
+      0.6,
+      1.6
+     ],
+     "acoes": [
+      {
+       "clip": "point"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "muro",
+     "asset": "muro",
+     "pos": [
+      -1.1,
+      -0.6
+     ],
+     "rachadura": [
+      {
+       "imagem": "rachadura",
+       "lado": "frente",
+       "ponto": [
+        -0.3,
+        -0.25
+       ],
+       "tamanho": 1.8,
+       "de": "+0.5",
+       "ate": "+2.2"
+      }
+     ]
+    },
+    {
+     "id": "janela",
+     "asset": "vidro_trincado",
+     "variante": "janela",
+     "pos": [
+      1.4,
+      -0.4
+     ],
+     "etapa": [
+      [
+       "+1.6",
+       0
+      ],
+      [
+       "+3.4",
+       1
+      ]
+     ],
+     "params": {
+      "impacto": [
+       0.15,
+       0.1
+      ]
+     }
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "rotulo",
+     "texto": "RACHADURA PNG",
+     "ancora": "muro",
+     "de": "+0.3"
+    }
+   ],
+   "camera": {
+    "alvos": [
+     "muro",
+     "janela"
+    ],
+    "plano": "geral",
+    "angulo": 8,
+    "elevacao": 8
+   }
+  }
+ ]
+}

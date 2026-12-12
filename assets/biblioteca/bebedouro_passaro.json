@@ -1,0 +1,100 @@
+{
+ "id": "bebedouro_passaro",
+ "nome": "Bebedouro de passarinho",
+ "categoria": "animais",
+ "descricao": "Bebedouro de jardim com água e um passarinho na borda",
+ "cores": {
+  "principal": "#bdbdbd"
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.18,
+   "altura": 0.05,
+   "cor": "$principal",
+   "lados": 16
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.04,
+   "altura": 0.85,
+   "pos": [
+    0,
+    0.05,
+    0
+   ],
+   "cor": "$principal",
+   "raioTopo": 0.03
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.12,
+   "altura": 0.08,
+   "pos": [
+    0,
+    0.9,
+    0
+   ],
+   "cor": "$principal",
+   "raioTopo": 0.25,
+   "lados": 16
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.23,
+   "altura": 0.005,
+   "pos": [
+    0,
+    0.97,
+    0
+   ],
+   "cor": "#4fc3f7",
+   "opacidade": 0.75,
+   "lados": 16,
+   "nome": "agua"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.04,
+   "pos": [
+    0.2,
+    1.02,
+    0
+   ],
+   "cor": "#e53935",
+   "achatar": [
+    1.3,
+    1,
+    1
+   ],
+   "nome": "passaro"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.026,
+   "pos": [
+    0.24,
+    1.07,
+    0
+   ],
+   "cor": "#e53935",
+   "nome": "passaro"
+  },
+  {
+   "forma": "cone",
+   "raio": 0.01,
+   "altura": 0.03,
+   "pos": [
+    0.262,
+    1.07,
+    0
+   ],
+   "cor": "#ffb300",
+   "giro": [
+    0,
+    0,
+    -90
+   ]
+  }
+ ]
+}

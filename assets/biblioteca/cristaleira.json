@@ -1,0 +1,222 @@
+{
+ "id": "cristaleira",
+ "nome": "Cristaleira",
+ "categoria": "interior",
+ "descricao": "Cristaleira de madeira com portas de vidro, pratos, copos e jarra",
+ "cores": {
+  "principal": "#6d4c41"
+ },
+ "variantes": {
+  "branca": {
+   "principal": "#eceff1"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    1.2,
+    0.75,
+    0.45
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    1.2,
+    1.15,
+    0.04
+   ],
+   "pos": [
+    0,
+    0.75,
+    -0.205
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.04,
+    1.15,
+    0.45
+   ],
+   "pos": [
+    -0.58,
+    0.75,
+    0
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     1.16,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    1.26,
+    0.05,
+    0.48
+   ],
+   "pos": [
+    0,
+    1.9,
+    0
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    1.12,
+    0.025,
+    0.4
+   ],
+   "pos": [
+    0,
+    1.25,
+    0
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0,
+     0.33,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.1,
+   "altura": 0.012,
+   "pos": [
+    -0.4,
+    0.86,
+    -0.15
+   ],
+   "cor": "#fafafa",
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "lados": 16,
+   "repetir": {
+    "n": 4,
+    "passo": [
+     0.27,
+     0,
+     0
+    ]
+   },
+   "nome": "pratos"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.035,
+   "altura": 0.1,
+   "pos": [
+    -0.45,
+    1.275,
+    0
+   ],
+   "cor": "#e1f5fe",
+   "opacidade": 0.6,
+   "repetir": {
+    "n": 6,
+    "passo": [
+     0.18,
+     0,
+     0
+    ]
+   },
+   "nome": "copos"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.06,
+   "altura": 0.18,
+   "pos": [
+    0,
+    1.605,
+    0
+   ],
+   "cor": "#ffb74d",
+   "raioTopo": 0.04
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.56,
+    1.12,
+    0.012
+   ],
+   "pos": [
+    -0.29,
+    0.76,
+    0.218
+   ],
+   "cor": "#b3e5fc",
+   "opacidade": 0.3,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.58,
+     0,
+     0
+    ]
+   },
+   "nome": "portas"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.02,
+    0.12,
+    0.02
+   ],
+   "pos": [
+    -0.05,
+    0.4,
+    0.235
+   ],
+   "cor": "#bdbdbd",
+   "metal": 0.7,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.01,
+    0.68,
+    0.005
+   ],
+   "pos": [
+    0,
+    0.04,
+    0.226
+   ],
+   "cor": "#3e2723"
+  }
+ ]
+}

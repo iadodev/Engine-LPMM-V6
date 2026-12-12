@@ -1,0 +1,60 @@
+{
+ "id": "papel_higienico",
+ "nome": "Rolos de papel higiênico",
+ "categoria": "interior",
+ "descricao": "Pilha de rolos de papel higiênico",
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.055,
+   "altura": 0.1,
+   "lados": 14,
+   "pos": [
+    -0.115,
+    0,
+    0
+   ],
+   "cor": "#fafafa",
+   "repetir": {
+    "n": 3,
+    "passo": [
+     0.115,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.055,
+   "altura": 0.1,
+   "lados": 14,
+   "pos": [
+    -0.058,
+    0.1,
+    0
+   ],
+   "cor": "#fafafa",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.115,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.02,
+   "altura": 0.003,
+   "lados": 10,
+   "pos": [
+    0,
+    0.2,
+    0
+   ],
+   "cor": "#8d6e63"
+  }
+ ]
+}

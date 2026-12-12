@@ -3,7 +3,8 @@
 // As que se mexem sozinhas têm update(t) (updateScenery); as que "enchem/crescem" têm setProgress.
 
 import * as THREE from 'three';
-import { register, PAL, bx, cyl, mesh, rbox, sphere, cylinder, ico } from './kit.js';
+import { register, PAL, bx, cyl, mesh, rbox, sphere, cylinder, ico, mat } from './kit.js';
+import { montarCano } from './cano_geo.js';
 
 const DEG = Math.PI / 180;
 const MATS = {
@@ -82,14 +83,18 @@ register('forma', {
 register('tubo', {
   category: 'formas',
   label: 'Tubo / cano',
-  description: 'Tubulação por pontos [x,y,z] (cano, fio, mangueira, veia). Use junto de um fluxo com "caminho" igual aos pontos para mostrar o que passa dentro, e "opacidade" 0.35 para enxergar o fluxo.',
+  description: 'Tubulação por pontos [x,y,z] (cano, fio, mangueira, veia). Use junto de um fluxo com "caminho" igual aos pontos para mostrar o que passa dentro, e "opacidade" 0.35 para enxergar o fluxo (na V7 o tubo vira um cano de verdade, contínuo, com curvas, luvas e porcas; "dentro": "id_do_tubo" no fluxo basta: a água corre dentro, seguindo as curvas, e o cano vira corte).',
   params: {
     pontos: [[[0, 0, 0], [0, 2, 0], [3, 2, 0]], 'lista de pontos [x,y,z] (relativos ao objeto)'],
     raio: [0.15, 'raio do tubo'],
     cor: ['#9aa7b5', 'cor'],
+    modelo: ['', '"cano" = cano contínuo com curvas, luvas e porcas (a V7 usa sozinha); vazio = trechos + esferas (V1–V6)'],
+    liquido: ['', 'cor do líquido dentro do cano (só com modelo "cano")'],
+    conexoes: [true, 'luvas nas curvas e porcas nas pontas (modelo "cano"); false = fio/mangueira lisa'],
   },
   variants: { vermelho: { cor: '#d9473a' }, azul: { cor: '#3d8ee0' }, cobre: { cor: '#c97b45' } },
   make(g, p) {
+    if (p.modelo === 'cano') { montarCano(g, p, mat); return; }
     const pts = p.pontos.map((q) => new THREE.Vector3(...q));
     const up = new THREE.Vector3(0, 1, 0);
     for (let i = 1; i < pts.length; i++) {

@@ -1,0 +1,163 @@
+{
+ "id": "kitnet",
+ "nome": "Kitnet",
+ "categoria": "casas",
+ "descricao": "Casinha moderna de laje com platibanda, caixa d'água, toldo e ar-condicionado",
+ "cores": {
+  "principal": "#b0bec5"
+ },
+ "variantes": {
+  "terracota": {
+   "principal": "#ffab91"
+  },
+  "branca": {
+   "principal": "#eceff1"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    4,
+    2.8,
+    4
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02,
+   "nome": "paredes"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    4.1,
+    0.3,
+    4.1
+   ],
+   "pos": [
+    0,
+    2.8,
+    0
+   ],
+   "cor": "#78909c",
+   "arredondar": 0.02
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.9,
+    2.1,
+    0.06
+   ],
+   "pos": [
+    -1.2,
+    0,
+    2
+   ],
+   "cor": "#37474f",
+   "arredondar": 0.02,
+   "nome": "porta"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    1.6,
+    1,
+    0.06
+   ],
+   "pos": [
+    0.7,
+    1,
+    2
+   ],
+   "cor": "#81d4fa",
+   "arredondar": 0.02,
+   "nome": "janela"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.5,
+   "altura": 0.8,
+   "pos": [
+    0.8,
+    3.1,
+    -0.8
+   ],
+   "cor": "#1565c0",
+   "lados": 16,
+   "nome": "caixa_dagua"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.52,
+   "altura": 0.06,
+   "pos": [
+    0.8,
+    3.9,
+    -0.8
+   ],
+   "cor": "#0d47a1",
+   "lados": 16
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.7,
+    0.45,
+    0.3
+   ],
+   "pos": [
+    0.7,
+    0,
+    2.2
+   ],
+   "cor": "#eceff1",
+   "arredondar": 0.02,
+   "nome": "ar_condicionado"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.14,
+   "altura": 0.02,
+   "pos": [
+    0.85,
+    0.22,
+    2.35
+   ],
+   "cor": "#90a4ae",
+   "giro": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    1.2,
+    0.06,
+    0.6
+   ],
+   "pos": [
+    -1.2,
+    2.2,
+    2.3
+   ],
+   "cor": "#e65100",
+   "arredondar": 0.02,
+   "nome": "toldo"
+  },
+  {
+   "forma": "placa",
+   "tam": [
+    0.25,
+    0.25
+   ],
+   "pos": [
+    -0.45,
+    1.75,
+    2.035
+   ],
+   "cor": "#fafafa"
+  }
+ ]
+}

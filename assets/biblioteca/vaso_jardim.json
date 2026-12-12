@@ -1,0 +1,98 @@
+{
+ "id": "vaso_jardim",
+ "nome": "Vaso de jardim",
+ "categoria": "vegetacao",
+ "descricao": "Vaso grande de barro com arbusto florido",
+ "cores": {
+  "principal": "#bf6a3d"
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.18,
+   "altura": 0.4,
+   "cor": "$principal",
+   "raioTopo": 0.25,
+   "lados": 16,
+   "nome": "vaso"
+  },
+  {
+   "forma": "toro",
+   "raio": 0.25,
+   "espessura": 0.025,
+   "pos": [
+    0,
+    0.4,
+    0
+   ],
+   "cor": "$principal",
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "lados": 16
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.23,
+   "altura": 0.01,
+   "pos": [
+    0,
+    0.37,
+    0
+   ],
+   "cor": "#4e342e",
+   "lados": 16
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.22,
+   "pos": [
+    0,
+    0.55,
+    0
+   ],
+   "cor": "#43a047",
+   "achatar": [
+    1,
+    0.8,
+    1
+   ],
+   "nome": "planta"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.04,
+   "pos": [
+    0.12,
+    0.65,
+    0.12
+   ],
+   "cor": "#ec407a",
+   "nome": "flores"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.04,
+   "pos": [
+    -0.14,
+    0.63,
+    0.06
+   ],
+   "cor": "#ec407a",
+   "nome": "flores"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.04,
+   "pos": [
+    0.02,
+    0.7,
+    -0.14
+   ],
+   "cor": "#f48fb1",
+   "nome": "flores"
+  }
+ ]
+}

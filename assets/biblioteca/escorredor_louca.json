@@ -1,0 +1,83 @@
+{
+ "id": "escorredor_louca",
+ "nome": "Escorredor de louça",
+ "categoria": "interior",
+ "descricao": "Escorredor de metal com pratos em pé e um copo",
+ "cores": {
+  "principal": "#cfd8dc"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.42,
+    0.03,
+    0.3
+   ],
+   "cor": "$principal",
+   "metal": 0.5
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.006,
+    0.12,
+    0.26
+   ],
+   "pos": [
+    -0.19,
+    0.03,
+    0
+   ],
+   "cor": "$principal",
+   "metal": 0.5,
+   "repetir": {
+    "n": 9,
+    "passo": [
+     0.0475,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.11,
+   "altura": 0.012,
+   "pos": [
+    -0.1,
+    0.145,
+    0
+   ],
+   "cor": "#fafafa",
+   "giro": [
+    0,
+    0,
+    90
+   ],
+   "lados": 16,
+   "repetir": {
+    "n": 4,
+    "passo": [
+     0.05,
+     0,
+     0
+    ]
+   },
+   "nome": "pratos"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.035,
+   "altura": 0.1,
+   "pos": [
+    0.15,
+    0.03,
+    0.07
+   ],
+   "cor": "#81d4fa",
+   "opacidade": 0.6,
+   "nome": "copo"
+  }
+ ]
+}

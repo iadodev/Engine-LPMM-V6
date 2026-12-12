@@ -1,0 +1,45 @@
+{
+ "id": "tapete_banheiro",
+ "nome": "Tapete de banheiro",
+ "categoria": "interior",
+ "descricao": "Tapete felpudo na frente do box ou da pia",
+ "cores": {
+  "principal": "#81c784"
+ },
+ "variantes": {
+  "azul": {
+   "principal": "#64b5f6"
+  },
+  "rosa": {
+   "principal": "#f48fb1"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.72,
+    0.018,
+    0.46
+   ],
+   "arredondar": 0.008,
+   "cor": "$principal"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.6,
+    0.004,
+    0.34
+   ],
+   "arredondar": 0.002,
+   "pos": [
+    0,
+    0.018,
+    0
+   ],
+   "cor": "#ffffff",
+   "opacidade": 0.35
+  }
+ ]
+}

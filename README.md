@@ -1,9 +1,36 @@
-# Engine LPMM V6
+# Engine LPMM V7
 
 **Engine Low Poly Mundo Modelado** — motor de vídeos 3D explicativos em estilo cartoon low-poly (render em Rust + JS, narração, música e legendas automáticas).
 
 > **Licença:** código **público para leitura**, mas **não é open source livre**. Veja o arquivo [LICENSE](LICENSE): uso pessoal para criar vídeos permitido; cópia, redistribuição, derivados, engenharia reversa e uso para treinar IA são proibidos sem autorização.
 > **Chaves/segredos:** nenhum vai no repositório. Para voz paga, copie `.env.example` para `.env` (ele é ignorado pelo Git) e coloque a sua chave.
+
+## Novidades da V7
+Ligue com `"versao": 7` (o esboço já sai assim; `--v6` gera V6). Projetos V1–V6 renderizam igual a antes.
+- **Motor Rust no Windows, Mac e Linux:** escolhe DX12, Metal ou Vulkan/GL pelo sistema e, sem placa de vídeo, cai no adaptador de software. No Linux/Mac compile com `sh COMPILAR-RUST.sh` (detalhes em `docs/ATIVACAO-RUST.md`).
+- **4 objetos novos para vídeos explicativos**, todos animados pela `etapa` e desenhados também no Rust:
+  `agua_subindo` (enchente, aquário, tanque, com bolhas e superfície balançando), `vidro_trincado` (janela, vitrine: a trinca corre do ponto do impacto até a moldura), `choque_eletrico` (faísca que pisca entre dois pontos) e `titulo_arco` (título 3D em arco, letra por letra).
+- **Sol da tarde mais quente:** raios de sol mais fortes e dourados com `"horario": "tarde"`.
+- **Arquibancada leve** no perfil `economico` (metade dos torcedores e da taxa de atualização).
+- **Verificação (`npm run check`) passa num clone do GitHub:** fixtures privadas que não vêm no repositório são puladas com aviso, em vez de quebrar.
+- **Estilo dos shorts explicativos de "corrente de erros":**
+  - câmera que mostra o narrador grande ao lado do objeto no 9:16, no ângulo que mostra os dois melhor;
+  - cada objeto no lugar real dele sozinho (água pequena no banheiro; choque e vidro trincado na sala), com tomada, interruptor e quadros presos na parede;
+  - cano de verdade, contínuo, com curvas, luvas e porcas (antes eram trechos com esferas nas juntas); água, gás ou sangue num cano correm dentro dele, seguindo as curvas, com o cano em corte transparente (`"dentro": "id_do_cano"` no fluxo);
+  - água sem tamanho enche o cômodo inteiro até o teto, e a câmera debaixo d'água fica submersa (tudo azul, ou marrom na enchente);
+  - reações do mascote à consequência numa linha (`{"reacao": "choque", "em": "+1"}`: choque, afundar, cair, lancado, soterrado, escorregar, nadar), com partículas, tremor e som;
+  - setas de força coloridas com número (`"tipo": "forca"`), pílulas com bolinha (`"tipo": "rotulo"`) e painel `COMENTE "X"` no topo (`"comente": "X"`);
+  - palavra-chave da legenda em amarelo pelo sentido ("Esse é o sifão");
+  - torcer, esticar e quebrar qualquer objeto (`"deformar": [{"tipo": "torcer", "graus": 180}]`), e rachaduras em PNG coladas na superfície (`"rachadura": {"lado": "frente"}`), inclusive com um PNG seu; demo `projects/demo-v7-deformar`;
+  - todo cenário detalhado (cada cômodo com os objetos dele) e, quando falta um objeto, a IA o cria em peças no próprio storyboard (`"objetosNovos"`) e o vídeo o guarda na biblioteca (`assets/biblioteca`) para os próximos; `npm run ajuda -- biblioteca`, demo `projects/demo-v7-biblioteca`;
+  - modelo de roteiro rápido com bordão e fecho fixo: `npm run esboco -- projects/<nome> --estrutura corrente_de_erros --comente PALAVRA` (docs/roteiro-viral.md).
+- **Rodada 8 — mais objetos, cômodos, animações e deformações:**
+  - biblioteca com 54 objetos prontos (cozinha, banheiro, sala, escritório, oficina, jardim, praia) e 4 casas (`casa_sobrado`, `casa_vila`, `kitnet`, `casas_geminadas`), muitos com variantes de cor e partes animáveis: `node tools/biblioteca.mjs lista`;
+  - 6 cômodos novos (só V7): `sala_de_jantar`, `home_office`, `consultorio_dentista`, `sala_de_jogos`, `quarto_casal`, `mercadinho` (`"ambiente": {"fundo": "sala_de_jogos"}`);
+  - 10 animações de situações do mascote (`{"clip": "desentupir"}`): desentupir, tampar_nariz, espiar_dentro, carregar_balde, segurar_vazamento, tropecar, pular_susto, escovar_dentes, tacada_sinuca, jogar_fliperama;
+  - derreter, inflar, amassar e entortar qualquer objeto (`"deformar": [{"tipo": "derreter", "quanto": 0.7}]`);
+  - cômodos e cenários abertos mais caprichados (nada em cima dos móveis, objetos altos na parede, objetos da biblioteca na praia, no campo, na cidade e na obra) e objetos da biblioteca montados com menos malhas.
+- Autoteste novo `tests/v7/`, demo `projects/demo-v7` (encanamento em corrente de erros), ajuda `npm run ajuda -- v7`. Relatório: `RELATORIO_V7.md`.
 
 ---
 

@@ -1,0 +1,156 @@
+{
+ "id": "quadro_avisos",
+ "nome": "Quadro de avisos",
+ "categoria": "escola",
+ "descricao": "Quadro de cortiça em pé, com papéis presos por tachinhas",
+ "cores": {
+  "principal": "#c8a165"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.04,
+    0.95,
+    0.04
+   ],
+   "pos": [
+    -0.47,
+    0,
+    0
+   ],
+   "cor": "#6d4c41",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.94,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.06,
+    0.03,
+    0.35
+   ],
+   "pos": [
+    -0.47,
+    0,
+    0
+   ],
+   "cor": "#6d4c41",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.94,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.96,
+    0.66,
+    0.025
+   ],
+   "pos": [
+    0,
+    0.87,
+    -0.012
+   ],
+   "cor": "#6d4c41"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.9,
+    0.6,
+    0.02
+   ],
+   "pos": [
+    0,
+    0.9,
+    0
+   ],
+   "cor": "$principal",
+   "nome": "cortica"
+  },
+  {
+   "forma": "placa",
+   "tam": [
+    0.15,
+    0.2
+   ],
+   "pos": [
+    -0.25,
+    1.1,
+    0.012
+   ],
+   "cor": "#fafafa",
+   "nome": "papeis"
+  },
+  {
+   "forma": "placa",
+   "tam": [
+    0.16,
+    0.16
+   ],
+   "pos": [
+    0.03,
+    0.98,
+    0.012
+   ],
+   "cor": "#fff176",
+   "nome": "papeis"
+  },
+  {
+   "forma": "placa",
+   "tam": [
+    0.14,
+    0.18
+   ],
+   "pos": [
+    0.27,
+    1.14,
+    0.012
+   ],
+   "cor": "#f8bbd0",
+   "nome": "papeis"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.012,
+   "pos": [
+    -0.25,
+    1.29,
+    0.016
+   ],
+   "cor": "#e53935"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.012,
+   "pos": [
+    0.03,
+    1.13,
+    0.016
+   ],
+   "cor": "#1e88e5"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.012,
+   "pos": [
+    0.27,
+    1.31,
+    0.016
+   ],
+   "cor": "#43a047"
+  }
+ ]
+}

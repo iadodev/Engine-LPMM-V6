@@ -1,0 +1,49 @@
+{
+ "id": "vassoura",
+ "nome": "Vassoura",
+ "categoria": "interior",
+ "descricao": "Vassoura de cerdas, em pé",
+ "cores": {
+  "principal": "#ef6c00"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.28,
+    0.11,
+    0.05
+   ],
+   "cor": "#fbc02d",
+   "arredondar": 0.006,
+   "nome": "cerdas"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.3,
+    0.045,
+    0.065
+   ],
+   "pos": [
+    0,
+    0.11,
+    0
+   ],
+   "cor": "$principal",
+   "nome": "base"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.012,
+   "altura": 1.15,
+   "pos": [
+    0,
+    0.15,
+    0
+   ],
+   "cor": "#a1887f",
+   "nome": "cabo"
+  }
+ ]
+}

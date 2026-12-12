@@ -1,0 +1,47 @@
+{
+ "id": "rodo",
+ "nome": "Rodo",
+ "categoria": "interior",
+ "descricao": "Rodo de puxar água, em pé",
+ "cores": {
+  "principal": "#43a047"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.42,
+    0.012,
+    0.012
+   ],
+   "cor": "#212121"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.42,
+    0.05,
+    0.04
+   ],
+   "pos": [
+    0,
+    0.012,
+    0
+   ],
+   "cor": "$principal",
+   "nome": "cabeca"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.012,
+   "altura": 1.2,
+   "pos": [
+    0,
+    0.06,
+    0
+   ],
+   "cor": "#b0bec5",
+   "nome": "cabo"
+  }
+ ]
+}

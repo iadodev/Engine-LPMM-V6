@@ -170,7 +170,8 @@ export function inspecionar({ cena, camera, scene, W, H, t }) {
     if (!especial && Math.max(s.x, s.y, s.z) > 0.4 && B.clone().expandByScalar(-0.03 * Math.max(s.x, s.y, s.z)).containsPoint(camera.position)) {
       P.push({ tipo: 'camera', msg: `câmera dentro de "${e.id}" → afaste: "camera": "geral:${idP || e.id}" ou mude "angulo".`, conserto: { tipo: 'camera_angulo', alvo: idP || e.id } });
     }
-    if (e.tipo !== 'objeto' || VOA.test(dd.asset) || t < (dd.aparece ?? -Infinity) + 1.2) continue;
+    // V7: "noAr": true no asset (ex.: titulo_arco) ou no objeto do storyboard = fica no alto de propósito
+    if (e.tipo !== 'objeto' || VOA.test(dd.asset) || SCENERY[dd.asset]?.noAr || dd.noAr || t < (dd.aparece ?? -Infinity) + 1.2) continue;
     if (cena.segurados?.some((sg) => sg.obj === e && sg.de <= t && t < sg.ate)) continue;
     if ((dd.movimentos || []).some((m) => m.de <= t && t < (m.ate ?? Infinity))) continue;
     if (B.min.y < pisoEm(B) - 0.35 && !SCENERY[dd.asset]?.enterrado && !dd.enterrado) P.push({ tipo: 'atravessa', msg: `"${e.id}" está enfiado ${(pisoEm(B) - B.min.y).toFixed(1)} m no chão → use "pos": [x, z].`, conserto: { tipo: 'chao', alvo: e.id } });

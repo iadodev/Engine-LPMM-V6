@@ -1,7 +1,9 @@
 // Renderizador wgpu headless (etapa 6: um quadro provado no PC do criador;
 // etapa 7: sequencia de quadros no mesmo processo + prova de determinismo
-// por hash dos pixels). Sem janela, backend DX12 explicito (provado na
-// UHD 620 do criador na etapa 2; Vulkan caiu ao abrir e nao e usado).
+// por hash dos pixels). Sem janela. Backend por sistema (V7): DX12 no
+// Windows (provado na UHD 620 do criador; Vulkan caiu ao abrir la), Metal
+// no Mac, Vulkan/GL no Linux; MM_RUST_BACKEND força um. Sem placa, cai no
+// adaptador de software (ex.: lavapipe no Linux).
 // Placa, texturas de alvo/leitura, pipelines e geometrias sao abertos uma
 // vez e reaproveitados entre quadros; por quadro so nascem buffers pequenos
 // dinamicos (uniformes/ossos/2D). Fatia velocidade: leitura de volta com 3
@@ -2831,24 +2833,54 @@ struct Renderizador {
     msaa_nota: Option<String>, // MSAA 4x da media declarado (palco pede 2x)
 }
 
+/// V7: escolhe o backend do wgpu pela plataforma (ou por MM_RUST_BACKEND).
+pub fn backends_da_plataforma() -> wgpu::Backends {
+    if let Ok(v) = std::env::var("MM_RUST_BACKEND") {
+        match v.trim().to_ascii_lowercase().as_str() {
+            "dx12" => return wgpu::Backends::DX12,
+            "vulkan" | "vk" => return wgpu::Backends::VULKAN,
+            "gl" | "opengl" => return wgpu::Backends::GL,
+            "metal" => return wgpu::Backends::METAL,
+            _ => {}
+        }
+    }
+    if cfg!(target_os = "windows") {
+        wgpu::Backends::DX12
+    } else if cfg!(target_os = "macos") {
+        wgpu::Backends::METAL
+    } else {
+        wgpu::Backends::VULKAN | wgpu::Backends::GL
+    }
+}
+
 impl Renderizador {
     async fn novo(largura: u32, altura: u32, config_pos: ConfigPos) -> Resultado<Self> {
+        // V7: backend por plataforma. Windows continua DX12 (provado na UHD 620);
+        // Linux usa Vulkan (com lavapipe, sem placa, tambem desenha) e GL de reserva;
+        // macOS usa Metal. MM_RUST_BACKEND=dx12|vulkan|gl|metal forca um.
+        let backends = backends_da_plataforma();
         let instance = wgpu::Instance::new(wgpu::InstanceDescriptor {
-            backends: wgpu::Backends::DX12,
+            backends,
             flags: wgpu::InstanceFlags::default(),
             memory_budget_thresholds: wgpu::MemoryBudgetThresholds::default(),
             backend_options: wgpu::BackendOptions::default(),
             display: None,
         });
-        let adapter = instance
-            .request_adapter(&wgpu::RequestAdapterOptions {
+        let pedir = |fallback: bool| {
+            instance.request_adapter(&wgpu::RequestAdapterOptions {
                 power_preference: wgpu::PowerPreference::HighPerformance,
                 compatible_surface: None,
-                force_fallback_adapter: false,
+                force_fallback_adapter: fallback,
                 ..Default::default()
             })
-            .await
-            .map_err(|e| format!("sem placa DX12 utilizavel: {e}"))?;
+        };
+        let adapter = match pedir(false).await {
+            Ok(a) => a,
+            // sem placa: tenta o adaptador de software (lavapipe/WARP)
+            Err(_) => pedir(true)
+                .await
+                .map_err(|e| format!("sem placa de video utilizavel ({backends:?}): {e}"))?,
+        };
         let info = adapter.get_info();
         // MSAA: a config so pede 1 ou 4 (garantidos p/ Rgba16Float sem
         // TEXTURE_ADAPTER_SPECIFIC_FORMAT_FEATURES no device). Conferir
@@ -2877,7 +2909,7 @@ impl Renderizador {
                 ..Default::default()
             })
             .await
-            .map_err(|e| format!("nao abriu o aparelho DX12: {e}"))?;
+            .map_err(|e| format!("nao abriu o aparelho de video: {e}"))?;
 
         let entrada_uniforme = |binding: u32, visibilidade: wgpu::ShaderStages, dinamico: bool, minimo: Option<u64>| {
             wgpu::BindGroupLayoutEntry {

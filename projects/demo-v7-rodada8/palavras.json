@@ -1,0 +1,267 @@
+[
+ {
+  "palavra": "A",
+  "inicio": 0.1,
+  "fim": 0.577
+ },
+ {
+  "palavra": "biblioteca",
+  "inicio": 0.577,
+  "fim": 1.054
+ },
+ {
+  "palavra": "ganhou",
+  "inicio": 1.054,
+  "fim": 1.531
+ },
+ {
+  "palavra": "casas",
+  "inicio": 1.531,
+  "fim": 2.009
+ },
+ {
+  "palavra": "novas:",
+  "inicio": 2.009,
+  "fim": 2.486
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.486,
+  "fim": 2.963
+ },
+ {
+  "palavra": "sobrado,",
+  "inicio": 2.963,
+  "fim": 3.44
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.44,
+  "fim": 3.917
+ },
+ {
+  "palavra": "casa",
+  "inicio": 3.917,
+  "fim": 4.394
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.394,
+  "fim": 4.871
+ },
+ {
+  "palavra": "vila",
+  "inicio": 4.871,
+  "fim": 5.349
+ },
+ {
+  "palavra": "e",
+  "inicio": 5.349,
+  "fim": 5.826
+ },
+ {
+  "palavra": "a",
+  "inicio": 5.826,
+  "fim": 6.303
+ },
+ {
+  "palavra": "kitnet.",
+  "inicio": 6.303,
+  "fim": 6.78
+ },
+ {
+  "palavra": "Também",
+  "inicio": 7.38,
+  "fim": 7.862
+ },
+ {
+  "palavra": "tem",
+  "inicio": 7.862,
+  "fim": 8.343
+ },
+ {
+  "palavra": "cômodos",
+  "inicio": 8.343,
+  "fim": 8.825
+ },
+ {
+  "palavra": "novos,",
+  "inicio": 8.825,
+  "fim": 9.306
+ },
+ {
+  "palavra": "como",
+  "inicio": 9.306,
+  "fim": 9.788
+ },
+ {
+  "palavra": "a",
+  "inicio": 9.788,
+  "fim": 10.269
+ },
+ {
+  "palavra": "sala",
+  "inicio": 10.269,
+  "fim": 10.751
+ },
+ {
+  "palavra": "de",
+  "inicio": 10.751,
+  "fim": 11.232
+ },
+ {
+  "palavra": "jogos",
+  "inicio": 11.232,
+  "fim": 11.714
+ },
+ {
+  "palavra": "com",
+  "inicio": 11.714,
+  "fim": 12.195
+ },
+ {
+  "palavra": "mesa",
+  "inicio": 12.195,
+  "fim": 12.677
+ },
+ {
+  "palavra": "de",
+  "inicio": 12.677,
+  "fim": 13.158
+ },
+ {
+  "palavra": "sinuca.",
+  "inicio": 13.158,
+  "fim": 13.64
+ },
+ {
+  "palavra": "No",
+  "inicio": 14.24,
+  "fim": 14.749
+ },
+ {
+  "palavra": "consultório",
+  "inicio": 14.749,
+  "fim": 15.258
+ },
+ {
+  "palavra": "do",
+  "inicio": 15.258,
+  "fim": 15.767
+ },
+ {
+  "palavra": "dentista,",
+  "inicio": 15.767,
+  "fim": 16.276
+ },
+ {
+  "palavra": "o",
+  "inicio": 16.276,
+  "fim": 16.784
+ },
+ {
+  "palavra": "mascote",
+  "inicio": 16.784,
+  "fim": 17.293
+ },
+ {
+  "palavra": "escova",
+  "inicio": 17.293,
+  "fim": 17.802
+ },
+ {
+  "palavra": "os",
+  "inicio": 17.802,
+  "fim": 18.311
+ },
+ {
+  "palavra": "dentes.",
+  "inicio": 18.311,
+  "fim": 18.82
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 19.42,
+  "fim": 19.94
+ },
+ {
+  "palavra": "dá",
+  "inicio": 19.94,
+  "fim": 20.46
+ },
+ {
+  "palavra": "para",
+  "inicio": 20.46,
+  "fim": 20.98
+ },
+ {
+  "palavra": "derreter",
+  "inicio": 20.98,
+  "fim": 21.5
+ },
+ {
+  "palavra": "e",
+  "inicio": 21.5,
+  "fim": 22.02
+ },
+ {
+  "palavra": "inflar",
+  "inicio": 22.02,
+  "fim": 22.54
+ },
+ {
+  "palavra": "qualquer",
+  "inicio": 22.54,
+  "fim": 23.06
+ },
+ {
+  "palavra": "objeto.",
+  "inicio": 23.06,
+  "fim": 23.58
+ },
+ {
+  "palavra": "E",
+  "inicio": 24.18,
+  "fim": 24.689
+ },
+ {
+  "palavra": "também",
+  "inicio": 24.689,
+  "fim": 25.198
+ },
+ {
+  "palavra": "amassar",
+  "inicio": 25.198,
+  "fim": 25.707
+ },
+ {
+  "palavra": "e",
+  "inicio": 25.707,
+  "fim": 26.216
+ },
+ {
+  "palavra": "entortar,",
+  "inicio": 26.216,
+  "fim": 26.724
+ },
+ {
+  "palavra": "levando",
+  "inicio": 26.724,
+  "fim": 27.233
+ },
+ {
+  "palavra": "um",
+  "inicio": 27.233,
+  "fim": 27.742
+ },
+ {
+  "palavra": "belo",
+  "inicio": 27.742,
+  "fim": 28.251
+ },
+ {
+  "palavra": "susto.",
+  "inicio": 28.251,
+  "fim": 28.76
+ }
+]

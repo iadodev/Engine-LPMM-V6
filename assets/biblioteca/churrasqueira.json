@@ -1,0 +1,155 @@
+{
+ "id": "churrasqueira",
+ "nome": "Churrasqueira",
+ "categoria": "objetos",
+ "descricao": "Churrasqueira de metal com carvão aceso e carne na grelha",
+ "cores": {
+  "principal": "#212121"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.04,
+    0.7,
+    0.04
+   ],
+   "pos": [
+    -0.36,
+    0,
+    0.19
+   ],
+   "cor": "#424242",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.72,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.04,
+    0.7,
+    0.04
+   ],
+   "pos": [
+    -0.36,
+    0,
+    -0.19
+   ],
+   "cor": "#424242",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.72,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.75,
+    0.02,
+    0.4
+   ],
+   "pos": [
+    0,
+    0.2,
+    0
+   ],
+   "cor": "#424242"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.8,
+    0.3,
+    0.45
+   ],
+   "pos": [
+    0,
+    0.7,
+    0
+   ],
+   "cor": "$principal",
+   "metal": 0.3,
+   "arredondar": 0.02,
+   "nome": "cuba"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.045,
+   "pos": [
+    -0.25,
+    0.96,
+    0
+   ],
+   "cor": "#ff6f00",
+   "brilho": 1.3,
+   "achatar": [
+    1,
+    0.6,
+    1
+   ],
+   "repetir": {
+    "n": 6,
+    "passo": [
+     0.1,
+     0,
+     0.012
+    ]
+   },
+   "nome": "carvao"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.02,
+    0.012,
+    0.43
+   ],
+   "pos": [
+    -0.36,
+    1,
+    0
+   ],
+   "cor": "#9e9e9e",
+   "metal": 0.7,
+   "repetir": {
+    "n": 10,
+    "passo": [
+     0.08,
+     0,
+     0
+    ]
+   },
+   "nome": "grelha"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.05,
+   "altura": 0.025,
+   "pos": [
+    -0.18,
+    1.012,
+    0.08
+   ],
+   "cor": "#8d4a2f",
+   "repetir": {
+    "n": 3,
+    "passo": [
+     0.16,
+     0,
+     -0.06
+    ]
+   },
+   "nome": "carne"
+  }
+ ]
+}

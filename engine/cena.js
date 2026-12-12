@@ -4,9 +4,10 @@
 import * as THREE from 'three';
 import { criarVida } from './vida.js';
 import {
-  makePreset, makeCharacter, pessoaAleatoria, gerarPessoa, makeScenery, animate, moveSpeed, setProgress, updateScenery, rollWheels, sceneryBox, PRESET_NAMES,
+  makePreset, makeCharacter, pessoaAleatoria, gerarPessoa, makeScenery, SCENERY, animate, moveSpeed, setProgress, updateScenery, rollWheels, sceneryBox, PRESET_NAMES,
 } from '../assets/index.js';
 import { criarFluxo, MATERIAIS } from './fluxos.js';
+import { prepararDeformacoesV7 } from './deformar.js';
 import { prepararDidaticos, entradaSaida, adicionarContorno } from './didaticos.js';
 import { prepararPorDentro } from './por_dentro.js';
 import { criarEscrita } from './escritas.js';
@@ -230,9 +231,19 @@ function aplicarToon(raiz) {
 // recursos didáticos que mexem nas peças/materiais do objeto (aí ele não pode ser fundido em lote)
 const MEXE_NAS_PECAS = ['montagem', 'explodir', 'corte', 'cor', 'matiz', 'brilho', 'piscar', 'contorno', 'raiox', 'rosto', 'murchar'];
 // V5: objetos com partes nomeadas (rótulos, camadas, ciclo) e opacidade animada também não
-const podeFundir = (o, obj, ctx) => ctx.lotes && !ctx.visual?.toon && !ctx.visual?.contorno && !(o.opacidade !== undefined && ((ctx.versao >= 5 && Array.isArray(o.opacidade)) || o.opacidade < 1)) && !obj.userData.partes
+const podeFundir = (o, obj, ctx) => ctx.lotes && !(ctx.versao >= 7 && (o.deformar || o.rachadura)) && !ctx.visual?.toon && !ctx.visual?.contorno && !(o.opacidade !== undefined && ((ctx.versao >= 5 && Array.isArray(o.opacidade)) || o.opacidade < 1)) && !obj.userData.partes
   && !MEXE_NAS_PECAS.some((k) => o[k] !== undefined && o[k] !== false) && !(o.etapa !== undefined && !obj.userData.setProgress)
   && assetParado(obj, { usaEtapa: o.etapa !== undefined, anda: (o.movimentos || []).length > 0 });
+
+// V7: perfil econômico deixa a arquibancada leve (metade dos torcedores e da taxa de atualização da torcida)
+export function paramsDoPerfil(o, ctx) {
+  const p = { ...(o.params || {}) };
+  if (ctx.versao >= 7 && o.asset === 'arquibancada' && ctx.perfil?.nome === 'economico') {
+    p.torcedores = Math.round((p.torcedores ?? 1500) * 0.5);
+    p.hz = Math.max(2, Math.round((p.hz ?? 10) / 2));
+  }
+  return p;
+}
 
 // ---------- construção ----------
 export function construirCena(def, ctx) {
@@ -265,12 +276,14 @@ export function construirCena(def, ctx) {
   };
 
   for (const o of def.objetos || []) {
-    const obj = makeScenery(o.asset, { ...(o.variante ? { variant: o.variante } : {}), ...(o.params || {}) });
+    // V7: objeto da biblioteca que se monta ou explode peça a peça fica com uma malha por peça (sem fundir por material)
+    const separar = (o.montagem || o.explodir || o.etapa) && SCENERY[o.asset]?.objetoNovo ? { pecasSeparadas: true } : {};
+    const obj = makeScenery(o.asset, { ...(o.variante ? { variant: o.variante } : {}), ...paramsDoPerfil(o, ctx), ...separar });
     if (ctx.versao >= 6) prepararObjetoV6(obj, ctx); // V6: vidro com céu e marcas dos cones de luz (antes de fundir)
     if (podeFundir(o, obj, ctx)) fundirEstatico(obj, { chave: `${o.asset}|${o.variante || ''}|${JSON.stringify(o.params || {})}` });
     if (o.opacidade !== undefined && o.opacidade < 1) {
       obj.traverse((m) => {
-        if (!m.isMesh) return;
+        if (!m.isMesh || m.userData.opacidadePropria) return; // V7: água dentro do cano guarda a opacidade dela
         m.material = m.material.clone();
         m.material.transparent = true;
         m.material.opacity = o.opacidade;
@@ -290,6 +303,7 @@ export function construirCena(def, ctx) {
     const ent = novaEnt(o.id, 'objeto', holder, o, [size.x, size.y, size.z], { obj, escala: s, baseY: Math.max(0, caixa.min.y * s), centro: caixa.getCenter(new THREE.Vector3()).multiplyScalar(s) });
     ent.didatico = prepararDidaticos(ent);
     ent.porDentro = prepararPorDentro(ent, ctx.versao);
+    if (ctx.versao >= 7) ent.deformarV7 = prepararDeformacoesV7(ent, o); // V7: torcer, esticar, quebrar, rachadura PNG
   }
 
   for (const c of def.personagens || []) {
@@ -457,6 +471,7 @@ export function atualizarCena(cena, t, palavras, soObjetos = false) {
       ent.holder.scale.setScalar(Math.max(0.0001, ent.escala * es.esc * escAnim));
       if (ent.didatico) ent.didatico(t);
       if (ent.porDentro) ent.porDentro(t);
+      if (ent.deformarV7) ent.deformarV7(t);
     } else {
       for (const camada of ent.camadas) {
         for (const seg of camada) {

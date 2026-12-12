@@ -1,0 +1,73 @@
+{
+ "id": "guarda_sol",
+ "nome": "Guarda-sol",
+ "categoria": "objetos",
+ "descricao": "Guarda-sol de praia listrado com base",
+ "cores": {
+  "principal": "#ef5350"
+ },
+ "variantes": {
+  "azul": {
+   "principal": "#42a5f5"
+  },
+  "amarelo": {
+   "principal": "#ffca28"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.2,
+   "altura": 0.06,
+   "cor": "#616161",
+   "lados": 16
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.02,
+   "altura": 2.15,
+   "pos": [
+    0,
+    0.06,
+    0
+   ],
+   "cor": "#eeeeee",
+   "metal": 0.4
+  },
+  {
+   "forma": "cone",
+   "raio": 1,
+   "altura": 0.35,
+   "pos": [
+    0,
+    1.85,
+    0
+   ],
+   "cor": "$principal",
+   "lados": 8,
+   "nome": "lona"
+  },
+  {
+   "forma": "cone",
+   "raio": 0.52,
+   "altura": 0.185,
+   "pos": [
+    0,
+    2.015,
+    0
+   ],
+   "cor": "#fafafa",
+   "lados": 8
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.035,
+   "pos": [
+    0,
+    2.21,
+    0
+   ],
+   "cor": "#eeeeee"
+  }
+ ]
+}

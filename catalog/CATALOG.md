@@ -497,6 +497,23 @@ Todas funcionam em QUALQUER personagem. "Loop" repete; os demais tocam uma vez e
 | `danca_leve` | Dancinha leve balançando os ombros (alegria, música). Repete enquanto durar. | sim | 0.8s | arms, head, torso, face | — |
 | `nao_sei` | Ombros e mãos para cima: "não sei". Repete enquanto durar. | sim | 1.6s | arms, head, torso, face | — |
 | `respirar_fundo` | Respirar fundo e soltar (calma, alívio). Repete enquanto durar. | sim | 3s | arms, head, torso, face | — |
+| `levar_choque` | Levar choque: corpo duro, braços e pernas abertos, tremendo, olhos arregalados e boca aberta. Repete enquanto durar (use com faíscas: "reacao": "choque"). | sim | 1s | torso, head, arms, legs, face | — |
+| `afundar` | Afundar na água: começa assustado, os braços sobem se debatendo e o corpo desce até sobrar a cabeça (cômodo alagado, enchente). Uma vez só. | não | 2.4s | torso, head, arms, legs, face | — |
+| `cair_de_costas` | Cair de costas, reto no chão, com braços e pernas para cima (escorregou, levou um tranco). Uma vez só. | não | 0.9s | torso, head, arms, legs, face | — |
+| `ser_lancado` | Ser lançado longe: sobe em arco girando, braços e pernas abertos, e cai sentado (explosão, mola, cano estourando). Uma vez só. | não | 1.6s | torso, head, arms, legs, face | `altura` (padrão undefined): undefined<br>`distancia` (padrão undefined): undefined |
+| `soterrado` | Ser coberto de terra ou entulho: agacha protegendo a cabeça com os braços, tremendo (desabamento, barranco). Repete enquanto durar (use com terra caindo: "reacao": "soterrado"). | sim | 1s | torso, head, arms, legs, face | — |
+| `escorregar` | Escorregar: os pés vão para a frente, os braços giram tentando se equilibrar e o corpo cai sentado (chão molhado, óleo). Uma vez só. | não | 1.1s | torso, head, arms, legs, face | — |
+| `tonto` | Ficar tonto depois do tombo: cabeça girando em círculos, corpo balançando, olhos meio fechados. Repete enquanto durar. | sim | 1.2s | torso, head, arms, face | — |
+| `desentupir` | Desentupir com o desentupidor: as duas mãos no cabo, empurrando para baixo e puxando, corpo acompanhando. Repete (segure "desentupidor"). | sim | 0.8s | torso, head, arms, legs, face | — |
+| `tampar_nariz` | Tampar o nariz com uma mão e abanar o cheiro com a outra, com cara de nojo (vazamento de esgoto, lixo). Repete. | sim | 1.2s | torso, head, arms, legs, face | — |
+| `espiar_dentro` | Debruçar e espiar dentro de algo (vaso, buraco, caixa, panela), mãos nos joelhos, olhando de um lado para o outro. Repete. | sim | 2s | torso, head, arms, legs, face | — |
+| `carregar_balde` | Carregar algo pesado numa mão só (balde, galão, mala): braço esticado para baixo, o outro aberto para equilibrar, corpo inclinado. Repete. | sim | 1s | torso, head, arms, face | — |
+| `segurar_vazamento` | Segurar um vazamento com as duas mãos, empurrando com força e tremendo de esforço (cano furado, porta forçada). Repete. | sim | 0.5s | torso, head, arms, legs, face | — |
+| `tropecar` | Tropeçar: o pé engancha, o corpo vai para a frente com os braços abertos e se equilibra de novo, aliviado. Uma vez só. | não | 1.2s | torso, head, arms, legs, face | — |
+| `pular_susto` | Pular de susto: dá um pulo com os braços para cima e cai de volta, de olhos arregalados (barulho, bicho, estouro). Uma vez só. | não | 0.9s | torso, head, arms, legs, face | — |
+| `escovar_dentes` | Escovar os dentes: mão na boca indo de um lado para o outro, boca aberta em sorriso. Repete (segure "escova"). | sim | 0.4s | torso, head, arms, face | — |
+| `tacada_sinuca` | Tacada de sinuca: debruçado na mesa, mira indo e voltando com o taco e dá a tacada no fim. Uma vez só (segure "taco"). | não | 2s | torso, head, arms, legs, face | — |
+| `jogar_fliperama` | Jogar fliperama ou videogame em pé: uma mão mexe o joystick, a outra aperta os botões sem parar, corpo balançando. Repete. | sim | 0.5s | torso, head, arms, legs, face | — |
 
 Regras da linha do tempo (`animate`):
 - Cada **camada** é uma lista de segmentos `{ clip, start, end?, speed?, params?, fade?, mask?, expression? }` em ordem de início.
@@ -602,6 +619,10 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `casa_muro_laranja` | Casa com muro baixo e portão, laranja. Família "casa": casa_<estilo>_<cor> · estilos terrea, varanda, sobrado, laje, garagem, muro · cores azul, verde, amarela, rosa, branca, laranja, lilas, bege. | 7.5 × 9.9 × 4.7 m | `cor` ("#f7c08a"): cor principal<br>`escala` (1): tamanho | — | — |
 | `casa_muro_lilas` | Casa com muro baixo e portão, lilás. Família "casa": casa_<estilo>_<cor> · estilos terrea, varanda, sobrado, laje, garagem, muro · cores azul, verde, amarela, rosa, branca, laranja, lilas, bege. | 7.5 × 9.9 × 4.7 m | `cor` ("#cdbfe6"): cor principal<br>`escala` (1): tamanho | — | — |
 | `casa_muro_bege` | Casa com muro baixo e portão, bege. Família "casa": casa_<estilo>_<cor> · estilos terrea, varanda, sobrado, laje, garagem, muro · cores azul, verde, amarela, rosa, branca, laranja, lilas, bege. | 7.5 × 9.9 × 4.7 m | `cor` ("#ead9b8"): cor principal<br>`escala` (1): tamanho | — | — |
+| `casa_sobrado` | Casa de dois andares com varanda, telhado de quatro águas e chaminé (objeto criado para um vídeo, guardado na biblioteca) | 13 × 13 × 7.4 m | `principal` ("#ffe0b2"): cor principal | `azul`, `verde` | — |
+| `casa_vila` | Casa térrea com alpendre de colunas, janelas com venezianas e floreiras (objeto criado para um vídeo, guardado na biblioteca) | 7.4 × 7.1 × 6.2 m | `principal` ("#fff59d"): cor principal | `rosa`, `azul` | — |
+| `casas_geminadas` | Duas casas térreas coladas, de cores diferentes, com muro baixo entre os quintais (objeto criado para um vídeo, guardado na biblioteca) | 10.4 × 7.8 × 6 m | `principal` ("#ffccbc"): cor principal | `amarela` | — |
+| `kitnet` | Casinha moderna de laje com platibanda, caixa d'água, toldo e ar-condicionado (objeto criado para um vídeo, guardado na biblioteca) | 4.1 × 4.6 × 4 m | `principal` ("#b0bec5"): cor principal | `terracota`, `branca` | — |
 
 ### Prédios e pontes
 
@@ -828,6 +849,7 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `carro_conversivel_branco` | Carro conversível sem capota, branco. Rodas giram ao andar. Família "carro": carro_<tipo>_<cor> · tipos compacto, sedan, suv, picape, perua, minivan, jipe, conversivel · cores vermelho, azul, preto, branco, prata, verde. | 2.1 × 4.4 × 1.3 m | `cor` ("#f2f2f2"): cor principal<br>`escala` (1): tamanho | — | rodas (`rollWheels`) |
 | `carro_conversivel_prata` | Carro conversível sem capota, prata. Rodas giram ao andar. Família "carro": carro_<tipo>_<cor> · tipos compacto, sedan, suv, picape, perua, minivan, jipe, conversivel · cores vermelho, azul, preto, branco, prata, verde. | 2.1 × 4.4 × 1.3 m | `cor` ("#b8bec6"): cor principal<br>`escala` (1): tamanho | — | rodas (`rollWheels`) |
 | `carro_conversivel_verde` | Carro conversível sem capota, verde. Rodas giram ao andar. Família "carro": carro_<tipo>_<cor> · tipos compacto, sedan, suv, picape, perua, minivan, jipe, conversivel · cores vermelho, azul, preto, branco, prata, verde. | 2.1 × 4.4 × 1.3 m | `cor` ("#2e8b57"): cor principal<br>`escala` (1): tamanho | — | rodas (`rollWheels`) |
+| `pneu` | Pneu em pé com aro de metal (objeto criado para um vídeo, guardado na biblioteca) | 0.7 × 0.2 × 0.7 m | `principal` ("#212121"): cor principal | — | — |
 
 ### Objetos de rua e obra
 
@@ -860,13 +882,18 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `fonte` | Fonte de praça com jato d’água subindo e caindo. | 5.2 × 5.2 × 3.2 m | `raio` (2.5): raio da bacia | — | tempo (`updateScenery`) |
 | `pallet` | Pallet de madeira com caixas de papelão empilhadas e filme plástico. | 1.2 × 1 × 1 m | `pilhas` (2): camadas de caixas | — | — |
 | `prateleira_industrial` | Estante industrial alta (porta-pallets) com caixas em 3 níveis. | 5.1 × 1.1 × 4 m | `comprimento` (5): comprimento | — | — |
+| `vidro_trincado` | Painel de vidro com moldura que trinca a partir do ponto de impacto: etapa 0 = inteiro, 1 = todo trincado (teia de raios e anéis em PNG que cresce em 4 estágios). Bom para "a janela não aguentou", impacto e pressão. | 1.7 × 0.1 × 2.2 m | `largura` (1.6): largura do vidro (m)<br>`altura` (1.2): altura do vidro (m)<br>`progress` (0): trinca 0..1 (anime com "etapa")<br>`impacto` ([0.15,0.1]): ponto do impacto [x, y] a partir do centro do vidro (m)<br>`moldura` ("#eceff1"): cor da moldura<br>`elevacao` (0.9): altura da base do vidro (m)<br>`raios` (9): quantas trincas saem do impacto<br>`semente` (5): formato das trincas | `janela`, `vitrine` | etapas (`setProgress`) |
+| `titulo_arco` | Título 3D amarelo com contorno, curvado em arco, que entra letra por letra com um pulinho (etapa 0 = vazio, 1 = todas as letras) e balança de leve. Use acima do que está sendo explicado ("ENCANAMENTO", "FUNDAÇÃO"). Frente para +Z. | 3 × 0 × 0.9 m | `texto` ("TÍTULO"): texto (curto, uma linha)<br>`altura` (0.7): altura das letras (m)<br>`curva` (25): abertura do arco em graus (0 = reto)<br>`cor` ("#ffd60a"): cor das letras<br>`contorno` ("#3b2a00"): cor do contorno<br>`elevacao` (2.2): altura do título (m)<br>`progress` (1): letras que já entraram 0..1 | `verde`, `vermelho`, `reto` | etapas (`setProgress`), tempo (`updateScenery`) |
+| `cadeira_praia` | Cadeira de praia listrada com armação de alumínio (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.7 × 0.8 m | `principal` ("#29b6f6"): cor principal | `vermelha` | — |
+| `churrasqueira` | Churrasqueira de metal com carvão aceso e carne na grelha (objeto criado para um vídeo, guardado na biblioteca) | 0.8 × 0.4 × 1 m | `principal` ("#212121"): cor principal | — | — |
+| `guarda_sol` | Guarda-sol de praia listrado com base (objeto criado para um vídeo, guardado na biblioteca) | 2 × 2 × 2.2 m | `principal` ("#ef5350"): cor principal | `azul`, `amarelo` | — |
 
 ### Formas e peças livres (para montar qualquer coisa)
 
 | id | o que é | tamanho (x × z × altura) | parâmetros | variantes | animação |
 |---|---|---|---|---|---|
 | `forma` | Peça básica para montar qualquer coisa (tanque, bloco, pilar, bola, lâmpada, quadro...). Empilhe várias para criar máquinas, diagramas e cenários novos. Combine com "anim", "opacidade" e "fluxos". | 1 × 1 × 1 m | `tipo` ("caixa"): 'caixa' | 'cilindro' | 'esfera' | 'cone' | 'toro' | 'capsula'<br>`tamanho` ([1,1,1]): [largura, altura, profundidade] em metros<br>`cor` ("#8a95a3"): cor<br>`brilho` (false): superfície metálica/brilhante<br>`emissivo` (false): brilha sozinha (lâmpada, brasa, tela)<br>`apoiada` (true): true: a base fica no chão (y=0); false: centrada em y=0 | `tanque`, `bola`, `lampada` | — |
-| `tubo` | Tubulação por pontos [x,y,z] (cano, fio, mangueira, veia). Use junto de um fluxo com "caminho" igual aos pontos para mostrar o que passa dentro, e "opacidade" 0.35 para enxergar o fluxo. | 3.3 × 0.3 × 2.3 m | `pontos` ([[0,0,0],[0,2,0],[3,2,0]]): lista de pontos [x,y,z] (relativos ao objeto)<br>`raio` (0.15): raio do tubo<br>`cor` ("#9aa7b5"): cor | `vermelho`, `azul`, `cobre` | — |
+| `tubo` | Tubulação por pontos [x,y,z] (cano, fio, mangueira, veia). Use junto de um fluxo com "caminho" igual aos pontos para mostrar o que passa dentro, e "opacidade" 0.35 para enxergar o fluxo (na V7 o tubo vira um cano de verdade, contínuo, com curvas, luvas e porcas; "dentro": "id_do_tubo" no fluxo basta: a água corre dentro, seguindo as curvas, e o cano vira corte). | 3.3 × 0.3 × 2.3 m | `pontos` ([[0,0,0],[0,2,0],[3,2,0]]): lista de pontos [x,y,z] (relativos ao objeto)<br>`raio` (0.15): raio do tubo<br>`cor` ("#9aa7b5"): cor<br>`modelo` (""): "cano" = cano contínuo com curvas, luvas e porcas (a V7 usa sozinha); vazio = trechos + esferas (V1–V6)<br>`liquido` (""): cor do líquido dentro do cano (só com modelo "cano")<br>`conexoes` (true): luvas nas curvas e porcas nas pontas (modelo "cano"); false = fio/mangueira lisa | `vermelho`, `azul`, `cobre` | — |
 
 ### Máquinas e processos animados
 
@@ -996,6 +1023,8 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `porco_espinho` | Porco-espinho. Anda sozinho ao se mover (patas), mexe a cabeça e o rabo. | 0.4 × 0.8 × 0.6 m | `escala` (1): tamanho<br>`fase` (0): desencontra o balanço de vários animais iguais<br>`comportamento` ("normal"): normal | pastar (come no chão) | descansar (deitado) | `filhote`, `grande`, `pastando`, `deitado` | tempo (`updateScenery`) |
 | `touro` | Touro. Anda sozinho ao se mover (patas), mexe a cabeça e o rabo. | 1.3 × 2.6 × 2.1 m | `escala` (1): tamanho<br>`fase` (0): desencontra o balanço de vários animais iguais<br>`comportamento` ("normal"): normal | pastar (come no chão) | descansar (deitado) | `filhote`, `grande`, `pastando`, `deitado` | tempo (`updateScenery`) |
 | `jaguatirica` | Jaguatirica (felino brasileiro). Anda sozinho ao se mover (patas), mexe a cabeça e o rabo. | 0.3 × 1.2 × 0.9 m | `escala` (1): tamanho<br>`fase` (0): desencontra o balanço de vários animais iguais<br>`comportamento` ("normal"): normal | pastar (come no chão) | descansar (deitado) | `filhote`, `grande`, `pastando`, `deitado` | tempo (`updateScenery`) |
+| `bebedouro_passaro` | Bebedouro de jardim com água e um passarinho na borda (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.5 × 1.1 m | `principal` ("#bdbdbd"): cor principal | — | — |
+| `casinha_cachorro` | Casinha de madeira com telhado, porta em arco, plaquinha e tigela (objeto criado para um vídeo, guardado na biblioteca) | 2.1 × 2.1 × 1.1 m | `principal` ("#a1887f"): cor principal | `vermelha`, `azul` | — |
 
 ### Natureza e terreno
 
@@ -1089,6 +1118,7 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `rocha_pilha_marmore` | Rocha pilha de marmore. Família "rocha": rocha_<forma>_<tipo> · formas redonda, alta, chata, pontuda, rachada, pilha · tipos granito, arenito, basalto, calcario, marmore, ardosia, laterita. | 2 × 1.8 × 2.2 m | `cor` ("#f3f3f1"): cor principal<br>`escala` (1): tamanho | — | — |
 | `rocha_pilha_ardosia` | Rocha pilha de ardosia. Família "rocha": rocha_<forma>_<tipo> · formas redonda, alta, chata, pontuda, rachada, pilha · tipos granito, arenito, basalto, calcario, marmore, ardosia, laterita. | 2.2 × 1.9 × 2.2 m | `cor` ("#5d6f7a"): cor principal<br>`escala` (1): tamanho | — | — |
 | `rocha_pilha_laterita` | Rocha pilha de laterita. Família "rocha": rocha_<forma>_<tipo> · formas redonda, alta, chata, pontuda, rachada, pilha · tipos granito, arenito, basalto, calcario, marmore, ardosia, laterita. | 2.2 × 2.1 × 2.2 m | `cor` ("#b45a34"): cor principal<br>`escala` (1): tamanho | — | — |
+| `agua_subindo` | Volume de água que sobe com a etapa (0 = seco, 1 = cheio até "altura"): enchente, cômodo alagando, caixa ou tanque enchendo. Superfície facetada que balança, bolhas subindo e brilhos. Ponha no lugar do cômodo/tanque; "paredes": true mostra um aquário de vidro em volta. | 6 × 6 × 0.8 m | `largura` (6): largura (m, eixo X)<br>`comprimento` (6): comprimento (m, eixo Z)<br>`altura` (1.5): altura da água cheia (m)<br>`progress` (0.5): nível 0..1 (anime com "etapa")<br>`cor` ("#1e88e5"): cor da água<br>`opacidade` (0.62): transparência (0..1)<br>`bolhas` (true): bolhas subindo<br>`paredes` (false): aquário de vidro em volta<br>`barrenta` (false): água de enchente (marrom) | `comodo`, `enchente`, `aquario`, `tanque` | etapas (`setProgress`), tempo (`updateScenery`) |
 
 ### Escola
 
@@ -1108,6 +1138,8 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `regua` | Régua de 30 cm com marcações. | 0.3 × 0 × 0 m | `cor` ("#fff59d"): cor<br>`escala` (1): tamanho | — | — |
 | `caderno` | Caderno espiral (aberto=true mostra as linhas). | 0.2 × 0.3 × 0 m | `cor` ("#e53935"): capa<br>`aberto` (false): aberto<br>`escala` (1): tamanho | — | — |
 | `calculadora` | Calculadora com visor (texto = número no visor). | 0.1 × 0.2 × 0 m | `texto` ("3,14"): número no visor<br>`escala` (1): tamanho | — | — |
+| `grampeador` | Grampeador de mesa (objeto criado para um vídeo, guardado na biblioteca) | 0.1 × 0.2 × 0.1 m | `principal` ("#c62828"): cor principal | — | — |
+| `quadro_avisos` | Quadro de cortiça em pé, com papéis presos por tachinhas (objeto criado para um vídeo, guardado na biblioteca) | 1 × 0.3 × 1.5 m | `principal` ("#c8a165"): cor principal | — | — |
 
 ### Ciência e laboratório
 
@@ -1203,7 +1235,7 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `tomada` | Tomada de parede (padrão brasileiro de 3 pinos), grande para ver de perto. | 0.3 × 0.1 × 0.4 m | `tamanho` (0.3): largura<br>`altura` (0.4): altura na parede | `grande` | — |
 | `interruptor` | Interruptor de luz; etapa 0 desligado → 1 ligado (tecla vira). | 0.1 × 0 × 0.2 m | `altura` (1.1): altura na parede<br>`progress` (1): ligado 0..1 | `desligado` | etapas (`setProgress`) |
 | `quadro_luz` | Quadro de disjuntores aberto (energia da casa); etapa desarma (0) / arma (1) os disjuntores. | 0.5 × 0.1 × 0.7 m | `altura` (1.5): altura na parede<br>`progress` (1): ligados 0..1 | `desarmado` | etapas (`setProgress`) |
-| `casa_corte` | Casa aberta na frente com 4 cômodos (sala, cozinha, quarto, banheiro), escada, canos azuis e fios amarelos à mostra. Ótima para "por dentro da casa". | 8.6 × 5.4 × 8.4 m | `canos` (true): mostra canos de água<br>`fios` (true): mostra fios elétricos | `limpa` | — |
+| `casa_corte` | Casa aberta na frente com 4 cômodos (sala, cozinha, quarto, banheiro), escada, canos azuis e fios amarelos à mostra. Ótima para "por dentro da casa". | 8.6 × 5.4 × 8.4 m | `canos` (true): mostra canos de água<br>`fios` (true): mostra fios elétricos<br>`canoReal` (false): canos e fios contínuos com curvas (a V7 liga sozinha) | `limpa` | — |
 | `telefone` | Telefone de mesa com fone e teclado. | 0.2 × 0.2 × 0.1 m | `cor` ("#eceff1"): cor | — | — |
 | `aspirador` | Aspirador de pó vertical (limpeza da casa). | 0.3 × 0.3 × 1.1 m | `cor` ("#7e57c2"): cor | — | — |
 | `ferro_passar` | Ferro de passar roupa com vapor (ligado=true solta vapor). | 0.3 × 0.1 × 0.2 m | `cor` ("#26c6da"): cor | — | — |
@@ -1317,6 +1349,35 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `banqueta_madeira` | Banqueta alta de balcão (madeira). Família "movel": <movel>_<estilo> · móveis mesa, cadeira, banco, estante, armario, comoda, criado_mudo, escrivaninha, rack, sofa, poltrona, cama, aparador, sapateira, banqueta · estilos madeira, branco, preto. | 0.4 × 0.4 × 0.8 m | `cor` ("#a8743f"): cor principal<br>`escala` (1): tamanho | — | — |
 | `banqueta_branco` | Banqueta alta de balcão (branco). Família "movel": <movel>_<estilo> · móveis mesa, cadeira, banco, estante, armario, comoda, criado_mudo, escrivaninha, rack, sofa, poltrona, cama, aparador, sapateira, banqueta · estilos madeira, branco, preto. | 0.4 × 0.4 × 0.8 m | `cor` ("#f3f3f0"): cor principal<br>`escala` (1): tamanho | — | — |
 | `banqueta_preto` | Banqueta alta de balcão (preto). Família "movel": <movel>_<estilo> · móveis mesa, cadeira, banco, estante, armario, comoda, criado_mudo, escrivaninha, rack, sofa, poltrona, cama, aparador, sapateira, banqueta · estilos madeira, branco, preto. | 0.4 × 0.4 × 0.8 m | `cor` ("#3d4248"): cor principal<br>`escala` (1): tamanho | — | — |
+| `almofada` | Almofada fofa com faixa, para sofá ou cama (objeto criado para um vídeo, guardado na biblioteca) | 0.4 × 0.2 × 0.4 m | `principal` ("#ffb74d"): cor principal | `azul`, `verde` | — |
+| `arquivo_aco` | Arquivo de aço com quatro gavetas, puxadores e etiquetas (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.6 × 1.3 m | `principal` ("#90a4ae"): cor principal | `bege` | — |
+| `balde` | Balde de plástico com alça, para limpeza (objeto criado para um vídeo, guardado na biblioteca) | 0.3 × 0.3 × 0.4 m | `principal` ("#1e88e5"): cor principal | `vermelho`, `amarelo` | — |
+| `cabideiro` | Cabideiro de pé com ganchos e um casaco pendurado (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.4 × 1.8 m | `principal` ("#5d4037"): cor principal | — | — |
+| `cadeira_dentista` | Cadeira de dentista reclinada, com refletor e bandeja (objeto criado para um vídeo, guardado na biblioteca) | 1.3 × 2.1 × 1.5 m | `principal` ("#26a69a"): cor principal | `azul` | — |
+| `caixa_papelao` | Caixa de papelão fechada com fita (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.4 × 0.4 m | `principal` ("#90a4ae"): cor principal | — | — |
+| `cesto_lixo_banheiro` | Lixeira de inox com pedal e tampa (objeto criado para um vídeo, guardado na biblioteca) | 0.3 × 0.3 × 0.3 m | `principal` ("#eceff1"): cor principal | — | — |
+| `cesto_roupa` | Cesto de roupa suja de vime, com roupa aparecendo (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.5 × 0.6 m | `principal` ("#d7b98e"): cor principal | `branco` | — |
+| `cristaleira` | Cristaleira de madeira com portas de vidro, pratos, copos e jarra (objeto criado para um vídeo, guardado na biblioteca) | 1.3 × 0.5 × 2 m | `principal` ("#6d4c41"): cor principal | `branca` | — |
+| `desentupidor` | Desentupidor de pia e vaso: ventosa de borracha e cabo de madeira (objeto criado para um vídeo, guardado na biblioteca) | 0.1 × 0.2 × 0.6 m | `principal` ("#c62828"): cor principal | `preto` | — |
+| `escada_dobravel` | Escada de alumínio dobrável, de quatro degraus (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.6 × 1.2 m | `principal` ("#b0bec5"): cor principal | `amarela` | — |
+| `escorredor_louca` | Escorredor de metal com pratos em pé e um copo (objeto criado para um vídeo, guardado na biblioteca) | 0.4 × 0.3 × 0.3 m | `principal` ("#cfd8dc"): cor principal | — | — |
+| `fruteira` | Fruteira de madeira com laranja, maçã, pera e banana (objeto criado para um vídeo, guardado na biblioteca) | 0.3 × 0.3 × 0.2 m | `principal` ("#8d6e63"): cor principal | `branca` | — |
+| `luminaria_chao` | Luminária de pé com cúpula e lâmpada acesa (objeto criado para um vídeo, guardado na biblioteca) | 0.4 × 0.4 × 1.6 m | `principal` ("#fff3e0"): cor principal | — | — |
+| `mesa_sinuca` | Mesa de sinuca com feltro verde, caçapas, bolas e taco (objeto criado para um vídeo, guardado na biblioteca) | 2.5 × 1.7 × 0.9 m | `principal` ("#2e7d32"): cor principal | `azul`, `vermelha` | — |
+| `microondas` | Forno de micro-ondas com porta, visor aceso e botões (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.4 × 0.3 m | `principal` ("#eceff1"): cor principal | `preto`, `inox` | — |
+| `papel_higienico` | Pilha de rolos de papel higiênico (objeto criado para um vídeo, guardado na biblioteca) | 0.3 × 0.1 × 0.2 m | `principal` ("#90a4ae"): cor principal | — | — |
+| `penteadeira` | Penteadeira com gavetas, espelho redondo e perfumes (objeto criado para um vídeo, guardado na biblioteca) | 1.1 × 0.5 × 1.7 m | `principal` ("#f5f5f5"): cor principal | `madeira`, `rosa` | — |
+| `pilha_toalhas` | Toalhas de banho dobradas e empilhadas (objeto criado para um vídeo, guardado na biblioteca) | 0.4 × 0.3 × 0.2 m | `principal` ("#90a4ae"): cor principal | — | — |
+| `porta_escova` | Copo de banheiro com duas escovas de dente (objeto criado para um vídeo, guardado na biblioteca) | 0.1 × 0.1 × 0.2 m | `principal` ("#4dd0e1"): cor principal | — | — |
+| `pufe` | Pufe redondo estofado com costura (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.5 × 0.4 m | `principal` ("#ab47bc"): cor principal | `cinza`, `mostarda` | — |
+| `rack` | Rack baixo de madeira para TV, com três nichos (objeto criado para um vídeo, guardado na biblioteca) | 1.6 × 0.4 × 0.7 m | `principal` ("#6d4c41"): cor principal | `branco`, `carvalho` | — |
+| `revisteiro` | Cesto de revistas com três revistas (objeto criado para um vídeo, guardado na biblioteca) | 0.4 × 0.2 × 0.4 m | `principal` ("#8d6e63"): cor principal | — | — |
+| `rodo` | Rodo de puxar água, em pé (objeto criado para um vídeo, guardado na biblioteca) | 0.4 × 0 × 1.3 m | `principal` ("#43a047"): cor principal | — | — |
+| `sabonete_liquido` | Frasco de sabonete líquido com válvula de apertar (objeto criado para um vídeo, guardado na biblioteca) | 0.1 × 0.1 × 0.2 m | `principal` ("#f48fb1"): cor principal | `verde` | — |
+| `secador_cabelo` | Secador de cabelo com cabo e bocal (objeto criado para um vídeo, guardado na biblioteca) | 0.1 × 0.2 × 0.3 m | `principal` ("#7e57c2"): cor principal | — | — |
+| `tapete_banheiro` | Tapete felpudo na frente do box ou da pia (objeto criado para um vídeo, guardado na biblioteca) | 0.7 × 0.5 × 0 m | `principal` ("#81c784"): cor principal | `azul`, `rosa` | — |
+| `vaso_ceramica` | Vaso bojudo de cerâmica com três flores (objeto criado para um vídeo, guardado na biblioteca) | 0.2 × 0.2 × 0.6 m | `principal` ("#ff7043"): cor principal | `azul` | — |
+| `vassoura` | Vassoura de cerdas, em pé (objeto criado para um vídeo, guardado na biblioteca) | 0.3 × 0.1 × 1.3 m | `principal` ("#ef6c00"): cor principal | — | — |
 
 ### Transporte
 
@@ -1408,6 +1469,9 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `monitor` | Monitor de computador com teclado e mouse. | 0.6 × 0.3 × 0.5 m | — | — | — |
 | `fone_ouvido` | Fone de ouvido grande (som, música). | 0.2 × 0.1 × 0.2 m | `cor` ("#e53935"): cor | — | — |
 | `lampada_led` | Lâmpada LED acesa (economia de energia). | 0.3 × 0.3 × 0.6 m | `escala` (4): tamanho | — | — |
+| `caixa_registradora` | Caixa registradora com teclado, visor aceso e gaveta (objeto criado para um vídeo, guardado na biblioteca) | 0.4 × 0.4 × 0.3 m | `principal` ("#eceff1"): cor principal | — | — |
+| `fliperama` | Máquina de fliperama com tela acesa, joystick, botões e letreiro (objeto criado para um vídeo, guardado na biblioteca) | 0.7 × 1 × 1.8 m | `principal` ("#3949ab"): cor principal | `vermelho`, `preto` | — |
+| `triturador_papel` | Fragmentadora com folha entrando na fenda e cesto com visor (objeto criado para um vídeo, guardado na biblioteca) | 0.4 × 0.3 × 0.7 m | `principal` ("#37474f"): cor principal | — | — |
 
 ### Energia
 
@@ -1421,6 +1485,7 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `transformador` | Transformador de poste (cilindro cinza com isoladores). | 1.6 × 0.9 × 7 m | `altura` (7): altura do poste | — | — |
 | `carro_eletrico` | Carro elétrico com cabo ligado ao carregador (luz de carga pisca). Rodas giram ao mover. | 3.3 × 4.2 × 1.7 m | `cor` ("#00acc1"): cor<br>`carregando` (true): cabo ligado ao carregador | `branco` | tempo (`updateScenery`), rodas (`rollWheels`) |
 | `posto_combustivel` | Posto com cobertura, duas bombas e placa de preço. | 11.3 × 5.1 × 5.1 m | `preco` ("R$ 6,19"): texto da placa | — | — |
+| `choque_eletrico` | Faísca/raio elétrico azul entre a origem do objeto e um ponto a "comprimento" metros no eixo X, piscando (forma muda 12 vezes por segundo) com brilho nas pontas. Etapa 0 desliga, 1 = forte. Gire o objeto para apontar; use "escala" para mudar o tamanho. | 1.6 × 0.4 × 0.5 m | `comprimento` (1.5): distância entre as pontas (m, eixo X)<br>`progress` (1): intensidade 0..1 (anime com "etapa")<br>`cor` ("#8fe3ff"): cor do raio<br>`raios` (3): quantos raios juntos<br>`hz` (12): trocas de forma por segundo<br>`semente` (11): formato | `amarelo`, `fraco` | etapas (`setProgress`), tempo (`updateScenery`) |
 
 ### Vegetação (espécies, com crescimento)
 
@@ -1500,6 +1565,8 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `trevo` | Trevos rasteiros. Cresce com "etapa" (0 = muda, 1 = adulta; frutos/flores no fim) e balança com o vento. | 1 × 0.9 × 0 m | `estagio` (1): crescimento 0 (muda) … 1 (adulta)<br>`variacao` (0): forma 0, 1 ou 2<br>`escala` (1): tamanho<br>`vento` (true): balança com o vento | `muda`, `jovem`, `grande` | etapas (`setProgress`), tempo (`updateScenery`) |
 | `musgo` | Musgo. Cresce com "etapa" (0 = muda, 1 = adulta; frutos/flores no fim) e balança com o vento. | 0.8 × 1.1 × 0.2 m | `estagio` (1): crescimento 0 (muda) … 1 (adulta)<br>`variacao` (0): forma 0, 1 ou 2<br>`escala` (1): tamanho<br>`vento` (true): balança com o vento | `muda`, `jovem`, `grande` | etapas (`setProgress`), tempo (`updateScenery`) |
 | `folhagem` | Folhagem de sombra. Cresce com "etapa" (0 = muda, 1 = adulta; frutos/flores no fim) e balança com o vento. | 0.8 × 0.7 × 0.2 m | `estagio` (1): crescimento 0 (muda) … 1 (adulta)<br>`variacao` (0): forma 0, 1 ou 2<br>`escala` (1): tamanho<br>`vento` (true): balança com o vento | `muda`, `jovem`, `grande` | etapas (`setProgress`), tempo (`updateScenery`) |
+| `regador` | Regador de jardim com bico comprido e alça (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.2 × 0.3 m | `principal` ("#43a047"): cor principal | `amarelo`, `metal` | — |
+| `vaso_jardim` | Vaso grande de barro com arbusto florido (objeto criado para um vídeo, guardado na biblioteca) | 0.6 × 0.6 × 0.7 m | `principal` ("#bf6a3d"): cor principal | — | — |
 
 ### Alimentos e bebidas
 
@@ -1570,6 +1637,9 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `saco_arroz` | Saco de arroz (5 kg). | 0.3 × 0.2 × 0.5 m | `escala` (1.5): tamanho (1 = real; padrão 1.5× para a câmera enquadrar) | `real`, `gigante` | — |
 | `pacote_macarrao` | Pacote de macarrão. | 0.2 × 0.1 × 0.5 m | `escala` (2): tamanho (1 = real; padrão 2× para a câmera enquadrar) | `real`, `gigante` | — |
 | `garrafa_termica` | Garrafa térmica. | 0.2 × 0.2 × 0.5 m | `escala` (1.5): tamanho (1 = real; padrão 1.5× para a câmera enquadrar)<br>`cor` ("#e53935"): cor da embalagem | `real`, `gigante` | — |
+| `garrafa_cafe` | Garrafa térmica com tampa de pressão e alça (objeto criado para um vídeo, guardado na biblioteca) | 0.2 × 0.1 × 0.3 m | `principal` ("#c62828"): cor principal | `azul`, `preta` | — |
+| `porta_temperos` | Suporte de madeira com seis vidrinhos de tempero (objeto criado para um vídeo, guardado na biblioteca) | 0.3 × 0.1 × 0.1 m | `principal` ("#a1887f"): cor principal | — | — |
+| `pote_biscoito` | Pote de vidro com tampa e biscoitos dentro (objeto criado para um vídeo, guardado na biblioteca) | 0.2 × 0.2 × 0.2 m | `principal` ("#d84315"): cor principal | — | — |
 
 ### Ferramentas e segurança
 
@@ -1597,6 +1667,10 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `placa_seguranca` | Placa "atenção" amarela em losango. (1 = tamanho real) | 0.6 × 0 × 1.7 m | `escala` (1): tamanho (padrão 1× para a câmera enquadrar) | `real`, `grande` | — |
 | `kit_primeiros_socorros` | Maleta de primeiros socorros (saúde, segurança). (1 = tamanho real) | 0.5 × 0.2 × 0.4 m | `escala` (1.5): tamanho (padrão 1.5× para a câmera enquadrar) | `real`, `grande` | — |
 | `caixa_ferramentas_aberta` | Caixa de ferramentas aberta com martelo e chaves. (1 = tamanho real) | 0.5 × 0.4 × 0.4 m | `escala` (1): tamanho (padrão 1× para a câmera enquadrar) | `real`, `grande` | — |
+| `bancada_trabalho` | Bancada de oficina com painel de ferramentas, prateleira e morsa (objeto criado para um vídeo, guardado na biblioteca) | 1.6 × 0.7 × 1.6 m | `principal` ("#a1887f"): cor principal | — | — |
+| `cavalete` | Cavalete de madeira com travessa e quatro pernas abertas (objeto criado para um vídeo, guardado na biblioteca) | 1 × 0.4 × 0.8 m | `principal` ("#a1887f"): cor principal | — | — |
+| `galao_combustivel` | Galão plástico com alça, bico e rótulo (objeto criado para um vídeo, guardado na biblioteca) | 0.3 × 0.2 × 0.5 m | `principal` ("#d32f2f"): cor principal | `verde` | — |
+| `maleta_ferramentas` | Caixa de ferramentas com alça e fechos (objeto criado para um vídeo, guardado na biblioteca) | 0.5 × 0.2 × 0.3 m | `principal` ("#e53935"): cor principal | `azul` | — |
 
 ### Cidade e urbanismo (V4)
 
@@ -1622,6 +1696,7 @@ updateScenery(betoneira, t);                                  // tambor da beton
 | `container_lixo` | Contêiner de lixo com rodinhas (coleta). | 1.5 × 1 × 1.3 m | — | — | — |
 | `bebedouro_publico` | Bebedouro de praça/parque. | 0.6 × 0.6 × 1.1 m | — | — | — |
 | `arquibancada` | Arquibancada de estádio em degraus com até 2 mil torcedores (2 cores de time + variação) pulando, balançando ou fazendo ola. Só 3 desenhos. Frente (campo) para +Z. | 44.9 × 19.8 × 13 m | `torcedores` (1500): quantos torcedores (até 2000; limitado pelos lugares)<br>`fileiras` (24): número de degraus<br>`largura` (44): comprimento da arquibancada (m)<br>`corA` ("#d32f2f"): camisa do time A (lado esquerdo)<br>`corB` ("#1565c0"): camisa do time B (lado direito)<br>`mistura` (0): 0 = cada time de um lado; 1 = times misturados<br>`ocupacao` (0.92): fração dos lugares ocupados<br>`animacao` ("pula"): pula | balanca | ola | parada<br>`comemora` ("ambos"): quem anima: A | B | ambos (o outro time fica parado e não pesa no pacote)<br>`bracos` ("cima"): cima | baixo<br>`hz` (10): atualizações por segundo da torcida (menos = pacote menor)<br>`semente` (7): sorteio dos lugares e das cores | — | tempo (`updateScenery`) |
+| `lixeira_coleta` | Quatro lixeiras coloridas: papel, plástico, metal e vidro (objeto criado para um vídeo, guardado na biblioteca) | 1.7 × 0.4 × 0.9 m | `principal` ("#90a4ae"): cor principal | — | — |
 
 ### Por dentro (partes com nome, ciclo e receita)
 

@@ -1,0 +1,71 @@
+{
+ "id": "garrafa_cafe",
+ "nome": "Garrafa térmica de café",
+ "categoria": "alimentos",
+ "descricao": "Garrafa térmica com tampa de pressão e alça",
+ "cores": {
+  "principal": "#c62828"
+ },
+ "variantes": {
+  "azul": {
+   "principal": "#1565c0"
+  },
+  "preta": {
+   "principal": "#263238"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.055,
+   "altura": 0.24,
+   "cor": "$principal",
+   "lados": 16,
+   "nome": "corpo"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.045,
+   "altura": 0.05,
+   "pos": [
+    0,
+    0.24,
+    0
+   ],
+   "cor": "#212121",
+   "raioTopo": 0.03,
+   "nome": "tampa"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.03,
+    0.015,
+    0.05
+   ],
+   "pos": [
+    0,
+    0.255,
+    0.04
+   ],
+   "cor": "#212121"
+  },
+  {
+   "forma": "toro",
+   "raio": 0.06,
+   "espessura": 0.01,
+   "pos": [
+    0.055,
+    0.13,
+    0
+   ],
+   "cor": "#212121",
+   "arco": 180,
+   "giro": [
+    0,
+    0,
+    -90
+   ]
+  }
+ ]
+}

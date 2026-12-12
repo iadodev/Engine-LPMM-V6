@@ -4727,6 +4727,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -4750,6 +4751,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -4773,6 +4775,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -4800,6 +4803,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -4830,6 +4834,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -4863,6 +4868,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -4892,6 +4898,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -4920,6 +4927,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -4943,6 +4951,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -4966,6 +4975,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -4990,6 +5000,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5013,6 +5024,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5036,6 +5048,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5058,6 +5071,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5079,6 +5093,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5100,6 +5115,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5123,6 +5139,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5146,6 +5163,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5178,6 +5196,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5201,6 +5220,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5224,6 +5244,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5248,6 +5269,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5269,6 +5291,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5292,6 +5315,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5315,6 +5339,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5343,6 +5368,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5366,6 +5392,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5389,6 +5416,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5417,6 +5445,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5440,6 +5469,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5462,6 +5492,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5486,6 +5517,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5508,6 +5540,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5532,6 +5565,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5555,6 +5589,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5578,6 +5613,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5601,6 +5637,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5624,6 +5661,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5647,6 +5685,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5670,6 +5709,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5699,6 +5739,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5723,6 +5764,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5752,6 +5794,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5775,6 +5818,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5798,6 +5842,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5822,6 +5867,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5845,6 +5891,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5868,6 +5915,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5891,6 +5939,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5914,6 +5963,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5942,6 +5992,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5969,6 +6020,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -5991,6 +6043,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -6013,6 +6066,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -6035,6 +6089,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -6057,6 +6112,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -6079,6 +6135,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -6107,6 +6164,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -6136,6 +6194,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -6165,6 +6224,7 @@
       },
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -6189,6 +6249,7 @@
       "params": {},
       "v4": false,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "v3",
       "custo": {
@@ -6212,6 +6273,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6235,6 +6297,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6258,6 +6321,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6281,6 +6345,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6304,6 +6369,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6327,6 +6393,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6350,6 +6417,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6373,6 +6441,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6396,6 +6465,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6419,6 +6489,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6442,6 +6513,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "locomocao",
       "custo": {
@@ -6465,6 +6537,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6487,6 +6560,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6515,6 +6589,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6538,6 +6613,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6566,6 +6642,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6589,6 +6666,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6611,6 +6689,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6633,6 +6712,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6655,6 +6735,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6677,6 +6758,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6699,6 +6781,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6722,6 +6805,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6744,6 +6828,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "basicos",
       "custo": {
@@ -6771,6 +6856,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -6793,6 +6879,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -6816,6 +6903,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -6839,6 +6927,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -6861,6 +6950,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -6884,6 +6974,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -6911,6 +7002,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -6937,6 +7029,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -6964,6 +7057,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -6986,6 +7080,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7013,6 +7108,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7040,6 +7136,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7067,6 +7164,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7094,6 +7192,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7122,6 +7221,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7144,6 +7244,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7166,6 +7267,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7193,6 +7295,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7215,6 +7318,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7237,6 +7341,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7265,6 +7370,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7293,6 +7399,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7316,6 +7423,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7339,6 +7447,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7361,6 +7470,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7383,6 +7493,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "interacoes",
       "custo": {
@@ -7406,6 +7517,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7429,6 +7541,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7452,6 +7565,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7475,6 +7589,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7497,6 +7612,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7520,6 +7636,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7543,6 +7660,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7566,6 +7684,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7588,6 +7707,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7610,6 +7730,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7633,6 +7754,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7656,6 +7778,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7678,6 +7801,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7701,6 +7825,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7723,6 +7848,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "profissoes",
       "custo": {
@@ -7750,6 +7876,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -7772,6 +7899,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -7801,6 +7929,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -7830,6 +7959,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -7852,6 +7982,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -7881,6 +8012,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -7910,6 +8042,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -7933,6 +8066,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -7955,6 +8089,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -7978,6 +8113,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -8001,6 +8137,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -8030,6 +8167,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "cotidiano",
       "custo": {
@@ -8066,6 +8204,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": null,
       "grupo": "emocao",
       "custo": {
@@ -8089,6 +8228,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "walk",
         "sobre": [
@@ -8117,6 +8257,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "walk",
         "sobre": [
@@ -8145,6 +8286,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "walk_slow",
         "sobre": [
@@ -8173,6 +8315,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "stroll",
         "sobre": [
@@ -8201,6 +8344,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "walk",
         "sobre": [
@@ -8229,6 +8373,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "run",
         "sobre": [
@@ -8262,6 +8407,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "carry",
         "sobre": [
@@ -8290,6 +8436,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "push_cart",
         "sobre": [
@@ -8318,6 +8465,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "walk_dog",
         "sobre": [
@@ -8352,6 +8500,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "sit_phone",
         "sobre": [
@@ -8386,6 +8535,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "sit_eat",
         "sobre": [
@@ -8413,6 +8563,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "arms_crossed",
         "sobre": [
@@ -8440,6 +8591,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "hands_hips",
         "sobre": [
@@ -8475,6 +8627,7 @@
       },
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "point",
         "sobre": [
@@ -8503,6 +8656,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "crouch",
         "sobre": [
@@ -8530,6 +8684,7 @@
       "params": {},
       "v4": true,
       "v5": false,
+      "v7": false,
       "combo": {
         "base": "listen",
         "sobre": [
@@ -8558,6 +8713,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8581,6 +8737,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8604,6 +8761,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8627,6 +8785,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8650,6 +8809,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8673,6 +8833,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8696,6 +8857,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8719,6 +8881,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8742,6 +8905,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8765,6 +8929,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8788,6 +8953,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apontar",
       "custo": {
@@ -8811,6 +8977,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -8834,6 +9001,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -8857,6 +9025,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -8880,6 +9049,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -8903,6 +9073,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -8926,6 +9097,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -8949,6 +9121,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -8972,6 +9145,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -8995,6 +9169,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9018,6 +9193,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9041,6 +9217,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9064,6 +9241,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9087,6 +9265,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9110,6 +9289,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9133,6 +9313,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9156,6 +9337,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9179,6 +9361,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9202,6 +9385,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9225,6 +9409,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9248,6 +9433,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9271,6 +9457,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "mexer",
       "custo": {
@@ -9294,6 +9481,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9317,6 +9505,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9340,6 +9529,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9363,6 +9553,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9386,6 +9577,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9409,6 +9601,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9432,6 +9625,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9455,6 +9649,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9478,6 +9673,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9501,6 +9697,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9524,6 +9721,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9547,6 +9745,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9570,6 +9769,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9593,6 +9793,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9616,6 +9817,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9639,6 +9841,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9662,6 +9865,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9685,6 +9889,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9708,6 +9913,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9731,6 +9937,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9754,6 +9961,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9777,6 +9985,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9800,6 +10009,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "apresentador",
       "custo": {
@@ -9823,6 +10033,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -9846,6 +10057,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -9869,6 +10081,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -9892,6 +10105,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -9915,6 +10129,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -9938,6 +10153,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -9961,6 +10177,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -9984,6 +10201,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -10007,6 +10225,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -10030,6 +10249,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -10053,6 +10273,7 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
       "custo": {
@@ -10076,8 +10297,434 @@
       "params": {},
       "v4": false,
       "v5": true,
+      "v7": false,
       "combo": null,
       "grupo": "corpo",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "levar_choque",
+      "description": "Levar choque: corpo duro, braços e pernas abertos, tremendo, olhos arregalados e boca aberta. Repete enquanto durar (use com faíscas: \"reacao\": \"choque\").",
+      "loop": true,
+      "durationS": 1,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "reacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "afundar",
+      "description": "Afundar na água: começa assustado, os braços sobem se debatendo e o corpo desce até sobrar a cabeça (cômodo alagado, enchente). Uma vez só.",
+      "loop": false,
+      "durationS": 2.4,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": false,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "reacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "cair_de_costas",
+      "description": "Cair de costas, reto no chão, com braços e pernas para cima (escorregou, levou um tranco). Uma vez só.",
+      "loop": false,
+      "durationS": 0.9,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": false,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "reacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "ser_lancado",
+      "description": "Ser lançado longe: sobe em arco girando, braços e pernas abertos, e cai sentado (explosão, mola, cano estourando). Uma vez só.",
+      "loop": false,
+      "durationS": 1.6,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": false,
+      "metersPerSecond": null,
+      "params": {
+        "altura": {},
+        "distancia": {}
+      },
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "reacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "soterrado",
+      "description": "Ser coberto de terra ou entulho: agacha protegendo a cabeça com os braços, tremendo (desabamento, barranco). Repete enquanto durar (use com terra caindo: \"reacao\": \"soterrado\").",
+      "loop": true,
+      "durationS": 1,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "reacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "escorregar",
+      "description": "Escorregar: os pés vão para a frente, os braços giram tentando se equilibrar e o corpo cai sentado (chão molhado, óleo). Uma vez só.",
+      "loop": false,
+      "durationS": 1.1,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": false,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "reacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "tonto",
+      "description": "Ficar tonto depois do tombo: cabeça girando em círculos, corpo balançando, olhos meio fechados. Repete enquanto durar.",
+      "loop": true,
+      "durationS": 1.2,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "reacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "desentupir",
+      "description": "Desentupir com o desentupidor: as duas mãos no cabo, empurrando para baixo e puxando, corpo acompanhando. Repete (segure \"desentupidor\").",
+      "loop": true,
+      "durationS": 0.8,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "situacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "tampar_nariz",
+      "description": "Tampar o nariz com uma mão e abanar o cheiro com a outra, com cara de nojo (vazamento de esgoto, lixo). Repete.",
+      "loop": true,
+      "durationS": 1.2,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "situacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "espiar_dentro",
+      "description": "Debruçar e espiar dentro de algo (vaso, buraco, caixa, panela), mãos nos joelhos, olhando de um lado para o outro. Repete.",
+      "loop": true,
+      "durationS": 2,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "situacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "carregar_balde",
+      "description": "Carregar algo pesado numa mão só (balde, galão, mala): braço esticado para baixo, o outro aberto para equilibrar, corpo inclinado. Repete.",
+      "loop": true,
+      "durationS": 1,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "situacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "segurar_vazamento",
+      "description": "Segurar um vazamento com as duas mãos, empurrando com força e tremendo de esforço (cano furado, porta forçada). Repete.",
+      "loop": true,
+      "durationS": 0.5,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "situacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "tropecar",
+      "description": "Tropeçar: o pé engancha, o corpo vai para a frente com os braços abertos e se equilibra de novo, aliviado. Uma vez só.",
+      "loop": false,
+      "durationS": 1.2,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "situacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "pular_susto",
+      "description": "Pular de susto: dá um pulo com os braços para cima e cai de volta, de olhos arregalados (barulho, bicho, estouro). Uma vez só.",
+      "loop": false,
+      "durationS": 0.9,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": false,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "situacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "escovar_dentes",
+      "description": "Escovar os dentes: mão na boca indo de um lado para o outro, boca aberta em sorriso. Repete (segure \"escova\").",
+      "loop": true,
+      "durationS": 0.4,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "situacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "tacada_sinuca",
+      "description": "Tacada de sinuca: debruçado na mesa, mira indo e voltando com o taco e dá a tacada no fim. Uma vez só (segure \"taco\").",
+      "loop": false,
+      "durationS": 2,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "situacoes",
+      "custo": {
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "jogar_fliperama",
+      "description": "Jogar fliperama ou videogame em pé: uma mão mexe o joystick, a outra aperta os botões sem parar, corpo balançando. Repete.",
+      "loop": true,
+      "durationS": 0.5,
+      "affects": [
+        "torso",
+        "head",
+        "arms",
+        "legs",
+        "face"
+      ],
+      "grounded": true,
+      "metersPerSecond": null,
+      "params": {},
+      "v4": false,
+      "v5": false,
+      "v7": true,
+      "combo": null,
+      "grupo": "situacoes",
       "custo": {
         "nivel": "baixo",
         "compat": "pc e celular"
@@ -12121,7 +12768,7 @@
       "id": "tubo",
       "category": "formas",
       "label": "Tubo / cano",
-      "description": "Tubulação por pontos [x,y,z] (cano, fio, mangueira, veia). Use junto de um fluxo com \"caminho\" igual aos pontos para mostrar o que passa dentro, e \"opacidade\" 0.35 para enxergar o fluxo.",
+      "description": "Tubulação por pontos [x,y,z] (cano, fio, mangueira, veia). Use junto de um fluxo com \"caminho\" igual aos pontos para mostrar o que passa dentro, e \"opacidade\" 0.35 para enxergar o fluxo (na V7 o tubo vira um cano de verdade, contínuo, com curvas, luvas e porcas; \"dentro\": \"id_do_tubo\" no fluxo basta: a água corre dentro, seguindo as curvas, e o cano vira corte).",
       "sizeM": {
         "x": 3.3,
         "y": 2.3,
@@ -12156,6 +12803,18 @@
         "cor": {
           "default": "#9aa7b5",
           "description": "cor"
+        },
+        "modelo": {
+          "default": "",
+          "description": "\"cano\" = cano contínuo com curvas, luvas e porcas (a V7 usa sozinha); vazio = trechos + esferas (V1–V6)"
+        },
+        "liquido": {
+          "default": "",
+          "description": "cor do líquido dentro do cano (só com modelo \"cano\")"
+        },
+        "conexoes": {
+          "default": true,
+          "description": "luvas nas curvas e porcas nas pontas (modelo \"cano\"); false = fio/mangueira lisa"
         }
       },
       "variants": [
@@ -17406,6 +18065,10 @@
         "fios": {
           "default": true,
           "description": "mostra fios elétricos"
+        },
+        "canoReal": {
+          "default": false,
+          "description": "canos e fios contínuos com curvas (a V7 liga sozinha)"
         }
       },
       "variants": [
@@ -49588,6 +50251,2174 @@
         "nivel": "alto",
         "compat": "pc; no celular use poucas cópias"
       }
+    },
+    {
+      "id": "agua_subindo",
+      "category": "natureza",
+      "label": "Água subindo (V7)",
+      "description": "Volume de água que sobe com a etapa (0 = seco, 1 = cheio até \"altura\"): enchente, cômodo alagando, caixa ou tanque enchendo. Superfície facetada que balança, bolhas subindo e brilhos. Ponha no lugar do cômodo/tanque; \"paredes\": true mostra um aquário de vidro em volta.",
+      "sizeM": {
+        "x": 6,
+        "y": 0.8,
+        "z": 6
+      },
+      "meshes": 4,
+      "params": {
+        "largura": {
+          "default": 6,
+          "description": "largura (m, eixo X)"
+        },
+        "comprimento": {
+          "default": 6,
+          "description": "comprimento (m, eixo Z)"
+        },
+        "altura": {
+          "default": 1.5,
+          "description": "altura da água cheia (m)"
+        },
+        "progress": {
+          "default": 0.5,
+          "description": "nível 0..1 (anime com \"etapa\")"
+        },
+        "cor": {
+          "default": "#1e88e5",
+          "description": "cor da água"
+        },
+        "opacidade": {
+          "default": 0.62,
+          "description": "transparência (0..1)"
+        },
+        "bolhas": {
+          "default": true,
+          "description": "bolhas subindo"
+        },
+        "paredes": {
+          "default": false,
+          "description": "aquário de vidro em volta"
+        },
+        "barrenta": {
+          "default": false,
+          "description": "água de enchente (marrom)"
+        }
+      },
+      "variants": [
+        "comodo",
+        "enchente",
+        "aquario",
+        "tanque"
+      ],
+      "setProgress": true,
+      "update": true,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 4,
+        "triangulos": 836,
+        "desenhos": 4,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "vidro_trincado",
+      "category": "objetos",
+      "label": "Vidro trincando (V7)",
+      "description": "Painel de vidro com moldura que trinca a partir do ponto de impacto: etapa 0 = inteiro, 1 = todo trincado (teia de raios e anéis em PNG que cresce em 4 estágios). Bom para \"a janela não aguentou\", impacto e pressão.",
+      "sizeM": {
+        "x": 1.7,
+        "y": 2.2,
+        "z": 0.1
+      },
+      "meshes": 9,
+      "params": {
+        "largura": {
+          "default": 1.6,
+          "description": "largura do vidro (m)"
+        },
+        "altura": {
+          "default": 1.2,
+          "description": "altura do vidro (m)"
+        },
+        "progress": {
+          "default": 0,
+          "description": "trinca 0..1 (anime com \"etapa\")"
+        },
+        "impacto": {
+          "default": [
+            0.15,
+            0.1
+          ],
+          "description": "ponto do impacto [x, y] a partir do centro do vidro (m)"
+        },
+        "moldura": {
+          "default": "#eceff1",
+          "description": "cor da moldura"
+        },
+        "elevacao": {
+          "default": 0.9,
+          "description": "altura da base do vidro (m)"
+        },
+        "raios": {
+          "default": 9,
+          "description": "quantas trincas saem do impacto"
+        },
+        "semente": {
+          "default": 5,
+          "description": "formato das trincas"
+        }
+      },
+      "variants": [
+        "janela",
+        "vitrine"
+      ],
+      "setProgress": true,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 7,
+        "triangulos": 84,
+        "desenhos": 7,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "choque_eletrico",
+      "category": "energia",
+      "label": "Choque elétrico (V7)",
+      "description": "Faísca/raio elétrico azul entre a origem do objeto e um ponto a \"comprimento\" metros no eixo X, piscando (forma muda 12 vezes por segundo) com brilho nas pontas. Etapa 0 desliga, 1 = forte. Gire o objeto para apontar; use \"escala\" para mudar o tamanho.",
+      "sizeM": {
+        "x": 1.6,
+        "y": 0.5,
+        "z": 0.4
+      },
+      "meshes": 38,
+      "params": {
+        "comprimento": {
+          "default": 1.5,
+          "description": "distância entre as pontas (m, eixo X)"
+        },
+        "progress": {
+          "default": 1,
+          "description": "intensidade 0..1 (anime com \"etapa\")"
+        },
+        "cor": {
+          "default": "#8fe3ff",
+          "description": "cor do raio"
+        },
+        "raios": {
+          "default": 3,
+          "description": "quantos raios juntos"
+        },
+        "hz": {
+          "default": 12,
+          "description": "trocas de forma por segundo"
+        },
+        "semente": {
+          "default": 11,
+          "description": "formato"
+        }
+      },
+      "variants": [
+        "amarelo",
+        "fraco"
+      ],
+      "setProgress": true,
+      "update": true,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 38,
+        "triangulos": 4048,
+        "desenhos": 38,
+        "nivel": "medio",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "titulo_arco",
+      "category": "objetos",
+      "label": "Título 3D em arco (V7)",
+      "description": "Título 3D amarelo com contorno, curvado em arco, que entra letra por letra com um pulinho (etapa 0 = vazio, 1 = todas as letras) e balança de leve. Use acima do que está sendo explicado (\"ENCANAMENTO\", \"FUNDAÇÃO\"). Frente para +Z.",
+      "sizeM": {
+        "x": 3,
+        "y": 0.9,
+        "z": 0
+      },
+      "meshes": 6,
+      "params": {
+        "texto": {
+          "default": "TÍTULO",
+          "description": "texto (curto, uma linha)"
+        },
+        "altura": {
+          "default": 0.7,
+          "description": "altura das letras (m)"
+        },
+        "curva": {
+          "default": 25,
+          "description": "abertura do arco em graus (0 = reto)"
+        },
+        "cor": {
+          "default": "#ffd60a",
+          "description": "cor das letras"
+        },
+        "contorno": {
+          "default": "#3b2a00",
+          "description": "cor do contorno"
+        },
+        "elevacao": {
+          "default": 2.2,
+          "description": "altura do título (m)"
+        },
+        "progress": {
+          "default": 1,
+          "description": "letras que já entraram 0..1"
+        }
+      },
+      "variants": [
+        "verde",
+        "vermelho",
+        "reto"
+      ],
+      "setProgress": true,
+      "update": true,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 6,
+        "triangulos": 12,
+        "desenhos": 6,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "almofada",
+      "category": "interior",
+      "label": "Almofada",
+      "description": "Almofada fofa com faixa, para sofá ou cama (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.4,
+        "y": 0.4,
+        "z": 0.2
+      },
+      "meshes": 2,
+      "params": {
+        "principal": {
+          "default": "#ffb74d",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "azul",
+        "verde"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 2,
+        "triangulos": 600,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "arquivo_aco",
+      "category": "interior",
+      "label": "Arquivo de aço",
+      "description": "Arquivo de aço com quatro gavetas, puxadores e etiquetas (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 1.3,
+        "z": 0.6
+      },
+      "meshes": 13,
+      "params": {
+        "principal": {
+          "default": "#90a4ae",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "bege"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 13,
+        "triangulos": 3900,
+        "desenhos": 4,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "balde",
+      "category": "interior",
+      "label": "Balde",
+      "description": "Balde de plástico com alça, para limpeza (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.3,
+        "y": 0.4,
+        "z": 0.3
+      },
+      "meshes": 4,
+      "params": {
+        "principal": {
+          "default": "#1e88e5",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "vermelho",
+        "amarelo"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 4,
+        "triangulos": 512,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "bancada_trabalho",
+      "category": "ferramentas",
+      "label": "Bancada de trabalho",
+      "description": "Bancada de oficina com painel de ferramentas, prateleira e morsa (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 1.6,
+        "y": 1.6,
+        "z": 0.7
+      },
+      "meshes": 14,
+      "params": {
+        "principal": {
+          "default": "#a1887f",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 14,
+        "triangulos": 4200,
+        "desenhos": 4,
+        "nivel": "medio",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "bebedouro_passaro",
+      "category": "animais",
+      "label": "Bebedouro de passarinho",
+      "description": "Bebedouro de jardim com água e um passarinho na borda (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 1.1,
+        "z": 0.5
+      },
+      "meshes": 7,
+      "params": {
+        "principal": {
+          "default": "#bdbdbd",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 7,
+        "triangulos": 600,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "cabideiro",
+      "category": "interior",
+      "label": "Cabideiro",
+      "description": "Cabideiro de pé com ganchos e um casaco pendurado (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 1.8,
+        "z": 0.4
+      },
+      "meshes": 8,
+      "params": {
+        "principal": {
+          "default": "#5d4037",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 8,
+        "triangulos": 488,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "cadeira_dentista",
+      "category": "interior",
+      "label": "Cadeira de dentista",
+      "description": "Cadeira de dentista reclinada, com refletor e bandeja (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 1.3,
+        "y": 1.5,
+        "z": 2.1
+      },
+      "meshes": 11,
+      "params": {
+        "principal": {
+          "default": "#26a69a",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "azul"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 11,
+        "triangulos": 2176,
+        "desenhos": 3,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "cadeira_praia",
+      "category": "objetos",
+      "label": "Cadeira de praia",
+      "description": "Cadeira de praia listrada com armação de alumínio (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 0.8,
+        "z": 0.7
+      },
+      "meshes": 9,
+      "params": {
+        "principal": {
+          "default": "#29b6f6",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "vermelha"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 9,
+        "triangulos": 1692,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "caixa_papelao",
+      "category": "interior",
+      "label": "Caixa de papelão",
+      "description": "Caixa de papelão fechada com fita (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 0.4,
+        "z": 0.4
+      },
+      "meshes": 2,
+      "params": {
+        "principal": {
+          "default": "#90a4ae",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 2,
+        "triangulos": 600,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "caixa_registradora",
+      "category": "tecnologia",
+      "label": "Caixa registradora",
+      "description": "Caixa registradora com teclado, visor aceso e gaveta (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.4,
+        "y": 0.3,
+        "z": 0.4
+      },
+      "meshes": 5,
+      "params": {
+        "principal": {
+          "default": "#eceff1",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 5,
+        "triangulos": 1500,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "casa_sobrado",
+      "category": "casas",
+      "label": "Sobrado",
+      "description": "Casa de dois andares com varanda, telhado de quatro águas e chaminé (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 13,
+        "y": 7.4,
+        "z": 13
+      },
+      "meshes": 17,
+      "params": {
+        "principal": {
+          "default": "#ffe0b2",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "azul",
+        "verde"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 17,
+        "triangulos": 4808,
+        "desenhos": 2,
+        "nivel": "medio",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "casa_vila",
+      "category": "casas",
+      "label": "Casa de vila",
+      "description": "Casa térrea com alpendre de colunas, janelas com venezianas e floreiras (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 7.4,
+        "y": 6.2,
+        "z": 7.1
+      },
+      "meshes": 26,
+      "params": {
+        "principal": {
+          "default": "#fff59d",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "rosa",
+        "azul"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 26,
+        "triangulos": 5736,
+        "desenhos": 1,
+        "nivel": "medio",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "casas_geminadas",
+      "category": "casas",
+      "label": "Casas geminadas",
+      "description": "Duas casas térreas coladas, de cores diferentes, com muro baixo entre os quintais (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 10.4,
+        "y": 6,
+        "z": 7.8
+      },
+      "meshes": 10,
+      "params": {
+        "principal": {
+          "default": "#ffccbc",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "amarela"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 10,
+        "triangulos": 3000,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "casinha_cachorro",
+      "category": "animais",
+      "label": "Casinha de cachorro",
+      "description": "Casinha de madeira com telhado, porta em arco, plaquinha e tigela (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 2.1,
+        "y": 1.1,
+        "z": 2.1
+      },
+      "meshes": 6,
+      "params": {
+        "principal": {
+          "default": "#a1887f",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "vermelha",
+        "azul"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 6,
+        "triangulos": 1036,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "cavalete",
+      "category": "ferramentas",
+      "label": "Cavalete de obra",
+      "description": "Cavalete de madeira com travessa e quatro pernas abertas (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 1,
+        "y": 0.8,
+        "z": 0.4
+      },
+      "meshes": 5,
+      "params": {
+        "principal": {
+          "default": "#a1887f",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 5,
+        "triangulos": 1500,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "cesto_lixo_banheiro",
+      "category": "interior",
+      "label": "Lixeira de banheiro",
+      "description": "Lixeira de inox com pedal e tampa (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.3,
+        "y": 0.3,
+        "z": 0.3
+      },
+      "meshes": 3,
+      "params": {
+        "principal": {
+          "default": "#eceff1",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 3,
+        "triangulos": 428,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "cesto_roupa",
+      "category": "interior",
+      "label": "Cesto de roupa",
+      "description": "Cesto de roupa suja de vime, com roupa aparecendo (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 0.6,
+        "z": 0.5
+      },
+      "meshes": 7,
+      "params": {
+        "principal": {
+          "default": "#d7b98e",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "branco"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 7,
+        "triangulos": 1152,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "churrasqueira",
+      "category": "objetos",
+      "label": "Churrasqueira",
+      "description": "Churrasqueira de metal com carvão aceso e carne na grelha (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.8,
+        "y": 1,
+        "z": 0.4
+      },
+      "meshes": 25,
+      "params": {
+        "principal": {
+          "default": "#212121",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 25,
+        "triangulos": 5952,
+        "desenhos": 4,
+        "nivel": "medio",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "cristaleira",
+      "category": "interior",
+      "label": "Cristaleira",
+      "description": "Cristaleira de madeira com portas de vidro, pratos, copos e jarra (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 1.3,
+        "y": 2,
+        "z": 0.5
+      },
+      "meshes": 23,
+      "params": {
+        "principal": {
+          "default": "#6d4c41",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "branca"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 23,
+        "triangulos": 4192,
+        "desenhos": 10,
+        "nivel": "medio",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "desentupidor",
+      "category": "interior",
+      "label": "Desentupidor",
+      "description": "Desentupidor de pia e vaso: ventosa de borracha e cabo de madeira (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.1,
+        "y": 0.6,
+        "z": 0.2
+      },
+      "meshes": 3,
+      "params": {
+        "principal": {
+          "default": "#c62828",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "preto"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 3,
+        "triangulos": 272,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "escada_dobravel",
+      "category": "interior",
+      "label": "Escada dobrável",
+      "description": "Escada de alumínio dobrável, de quatro degraus (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 1.2,
+        "z": 0.6
+      },
+      "meshes": 15,
+      "params": {
+        "principal": {
+          "default": "#b0bec5",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "amarela"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 15,
+        "triangulos": 4500,
+        "desenhos": 3,
+        "nivel": "medio",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "escorredor_louca",
+      "category": "interior",
+      "label": "Escorredor de louça",
+      "description": "Escorredor de metal com pratos em pé e um copo (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.4,
+        "y": 0.3,
+        "z": 0.3
+      },
+      "meshes": 15,
+      "params": {
+        "principal": {
+          "default": "#cfd8dc",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 15,
+        "triangulos": 3304,
+        "desenhos": 3,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "fliperama",
+      "category": "tecnologia",
+      "label": "Fliperama",
+      "description": "Máquina de fliperama com tela acesa, joystick, botões e letreiro (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.7,
+        "y": 1.8,
+        "z": 1
+      },
+      "meshes": 9,
+      "params": {
+        "principal": {
+          "default": "#3949ab",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "vermelho",
+        "preto"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 9,
+        "triangulos": 1262,
+        "desenhos": 3,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "fruteira",
+      "category": "interior",
+      "label": "Fruteira",
+      "description": "Fruteira de madeira com laranja, maçã, pera e banana (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.3,
+        "y": 0.2,
+        "z": 0.3
+      },
+      "meshes": 6,
+      "params": {
+        "principal": {
+          "default": "#8d6e63",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "branca"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 6,
+        "triangulos": 808,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "galao_combustivel",
+      "category": "ferramentas",
+      "label": "Galão de combustível",
+      "description": "Galão plástico com alça, bico e rótulo (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.3,
+        "y": 0.5,
+        "z": 0.2
+      },
+      "meshes": 4,
+      "params": {
+        "principal": {
+          "default": "#d32f2f",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "verde"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 4,
+        "triangulos": 542,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "garrafa_cafe",
+      "category": "alimentos",
+      "label": "Garrafa térmica de café",
+      "description": "Garrafa térmica com tampa de pressão e alça (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.2,
+        "y": 0.3,
+        "z": 0.1
+      },
+      "meshes": 4,
+      "params": {
+        "principal": {
+          "default": "#c62828",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "azul",
+        "preta"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 4,
+        "triangulos": 604,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "grampeador",
+      "category": "escola",
+      "label": "Grampeador",
+      "description": "Grampeador de mesa (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.1,
+        "y": 0.1,
+        "z": 0.2
+      },
+      "meshes": 3,
+      "params": {
+        "principal": {
+          "default": "#c62828",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 3,
+        "triangulos": 648,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "guarda_sol",
+      "category": "objetos",
+      "label": "Guarda-sol",
+      "description": "Guarda-sol de praia listrado com base (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 2,
+        "y": 2.2,
+        "z": 2
+      },
+      "meshes": 5,
+      "params": {
+        "principal": {
+          "default": "#ef5350",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "azul",
+        "amarelo"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 5,
+        "triangulos": 312,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "kitnet",
+      "category": "casas",
+      "label": "Kitnet",
+      "description": "Casinha moderna de laje com platibanda, caixa d'água, toldo e ar-condicionado (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 4.1,
+        "y": 4,
+        "z": 4.6
+      },
+      "meshes": 10,
+      "params": {
+        "principal": {
+          "default": "#b0bec5",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "terracota",
+        "branca"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 10,
+        "triangulos": 1978,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "lixeira_coleta",
+      "category": "urbano",
+      "label": "Lixeiras de coleta seletiva",
+      "description": "Quatro lixeiras coloridas: papel, plástico, metal e vidro (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 1.7,
+        "y": 0.9,
+        "z": 0.4
+      },
+      "meshes": 12,
+      "params": {
+        "principal": {
+          "default": "#90a4ae",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 12,
+        "triangulos": 3600,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "luminaria_chao",
+      "category": "interior",
+      "label": "Luminária de chão",
+      "description": "Luminária de pé com cúpula e lâmpada acesa (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.4,
+        "y": 1.6,
+        "z": 0.4
+      },
+      "meshes": 4,
+      "params": {
+        "principal": {
+          "default": "#fff3e0",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 4,
+        "triangulos": 344,
+        "desenhos": 4,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "maleta_ferramentas",
+      "category": "ferramentas",
+      "label": "Maleta de ferramentas",
+      "description": "Caixa de ferramentas com alça e fechos (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 0.3,
+        "z": 0.2
+      },
+      "meshes": 7,
+      "params": {
+        "principal": {
+          "default": "#e53935",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "azul"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 7,
+        "triangulos": 2100,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "mesa_sinuca",
+      "category": "interior",
+      "label": "Mesa de sinuca",
+      "description": "Mesa de sinuca com feltro verde, caçapas, bolas e taco (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 2.5,
+        "y": 0.9,
+        "z": 1.7
+      },
+      "meshes": 20,
+      "params": {
+        "principal": {
+          "default": "#2e7d32",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "azul",
+        "vermelha"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 20,
+        "triangulos": 3564,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "microondas",
+      "category": "interior",
+      "label": "Micro-ondas",
+      "description": "Forno de micro-ondas com porta, visor aceso e botões (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 0.3,
+        "z": 0.4
+      },
+      "meshes": 8,
+      "params": {
+        "principal": {
+          "default": "#eceff1",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "preto",
+        "inox"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 8,
+        "triangulos": 1644,
+        "desenhos": 3,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "papel_higienico",
+      "category": "interior",
+      "label": "Rolos de papel higiênico",
+      "description": "Pilha de rolos de papel higiênico (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.3,
+        "y": 0.2,
+        "z": 0.1
+      },
+      "meshes": 6,
+      "params": {
+        "principal": {
+          "default": "#90a4ae",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 6,
+        "triangulos": 320,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "penteadeira",
+      "category": "interior",
+      "label": "Penteadeira",
+      "description": "Penteadeira com gavetas, espelho redondo e perfumes (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 1.1,
+        "y": 1.7,
+        "z": 0.5
+      },
+      "meshes": 10,
+      "params": {
+        "principal": {
+          "default": "#f5f5f5",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "madeira",
+        "rosa"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 10,
+        "triangulos": 1824,
+        "desenhos": 4,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "pilha_toalhas",
+      "category": "interior",
+      "label": "Pilha de toalhas",
+      "description": "Toalhas de banho dobradas e empilhadas (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.4,
+        "y": 0.2,
+        "z": 0.3
+      },
+      "meshes": 4,
+      "params": {
+        "principal": {
+          "default": "#90a4ae",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 4,
+        "triangulos": 1200,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "pneu",
+      "category": "veiculos",
+      "label": "Pneu",
+      "description": "Pneu em pé com aro de metal (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.7,
+        "y": 0.7,
+        "z": 0.2
+      },
+      "meshes": 3,
+      "params": {
+        "principal": {
+          "default": "#212121",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 3,
+        "triangulos": 400,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "porta_escova",
+      "category": "interior",
+      "label": "Copo com escovas de dente",
+      "description": "Copo de banheiro com duas escovas de dente (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.1,
+        "y": 0.2,
+        "z": 0.1
+      },
+      "meshes": 5,
+      "params": {
+        "principal": {
+          "default": "#4dd0e1",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 5,
+        "triangulos": 1256,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "porta_temperos",
+      "category": "alimentos",
+      "label": "Porta-temperos",
+      "description": "Suporte de madeira com seis vidrinhos de tempero (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.3,
+        "y": 0.1,
+        "z": 0.1
+      },
+      "meshes": 14,
+      "params": {
+        "principal": {
+          "default": "#a1887f",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 14,
+        "triangulos": 1176,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "pote_biscoito",
+      "category": "alimentos",
+      "label": "Pote de biscoitos",
+      "description": "Pote de vidro com tampa e biscoitos dentro (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.2,
+        "y": 0.2,
+        "z": 0.2
+      },
+      "meshes": 9,
+      "params": {
+        "principal": {
+          "default": "#d84315",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 9,
+        "triangulos": 584,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "pufe",
+      "category": "interior",
+      "label": "Pufe",
+      "description": "Pufe redondo estofado com costura (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 0.4,
+        "z": 0.5
+      },
+      "meshes": 4,
+      "params": {
+        "principal": {
+          "default": "#ab47bc",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "cinza",
+        "mostarda"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 4,
+        "triangulos": 728,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "quadro_avisos",
+      "category": "escola",
+      "label": "Quadro de avisos",
+      "description": "Quadro de cortiça em pé, com papéis presos por tachinhas (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 1,
+        "y": 1.5,
+        "z": 0.3
+      },
+      "meshes": 12,
+      "params": {
+        "principal": {
+          "default": "#c8a165",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 12,
+        "triangulos": 2310,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "rack",
+      "category": "interior",
+      "label": "Rack de sala",
+      "description": "Rack baixo de madeira para TV, com três nichos (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 1.6,
+        "y": 0.7,
+        "z": 0.4
+      },
+      "meshes": 12,
+      "params": {
+        "principal": {
+          "default": "#6d4c41",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "branco",
+        "carvalho"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 12,
+        "triangulos": 2340,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "regador",
+      "category": "vegetacao",
+      "label": "Regador",
+      "description": "Regador de jardim com bico comprido e alça (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.5,
+        "y": 0.3,
+        "z": 0.2
+      },
+      "meshes": 5,
+      "params": {
+        "principal": {
+          "default": "#43a047",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "amarelo",
+        "metal"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 5,
+        "triangulos": 416,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "revisteiro",
+      "category": "interior",
+      "label": "Revisteiro",
+      "description": "Cesto de revistas com três revistas (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.4,
+        "y": 0.4,
+        "z": 0.2
+      },
+      "meshes": 4,
+      "params": {
+        "principal": {
+          "default": "#8d6e63",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 4,
+        "triangulos": 1200,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "rodo",
+      "category": "interior",
+      "label": "Rodo",
+      "description": "Rodo de puxar água, em pé (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.4,
+        "y": 1.3,
+        "z": 0
+      },
+      "meshes": 3,
+      "params": {
+        "principal": {
+          "default": "#43a047",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 3,
+        "triangulos": 648,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "sabonete_liquido",
+      "category": "interior",
+      "label": "Sabonete líquido",
+      "description": "Frasco de sabonete líquido com válvula de apertar (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.1,
+        "y": 0.2,
+        "z": 0.1
+      },
+      "meshes": 4,
+      "params": {
+        "principal": {
+          "default": "#f48fb1",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "verde"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 4,
+        "triangulos": 452,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "secador_cabelo",
+      "category": "interior",
+      "label": "Secador de cabelo",
+      "description": "Secador de cabelo com cabo e bocal (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.1,
+        "y": 0.3,
+        "z": 0.2
+      },
+      "meshes": 4,
+      "params": {
+        "principal": {
+          "default": "#7e57c2",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 4,
+        "triangulos": 460,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "tapete_banheiro",
+      "category": "interior",
+      "label": "Tapete de banheiro",
+      "description": "Tapete felpudo na frente do box ou da pia (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.7,
+        "y": 0,
+        "z": 0.5
+      },
+      "meshes": 2,
+      "params": {
+        "principal": {
+          "default": "#81c784",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "azul",
+        "rosa"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 2,
+        "triangulos": 600,
+        "desenhos": 2,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "triturador_papel",
+      "category": "tecnologia",
+      "label": "Fragmentadora de papel",
+      "description": "Fragmentadora com folha entrando na fenda e cesto com visor (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.4,
+        "y": 0.7,
+        "z": 0.3
+      },
+      "meshes": 6,
+      "params": {
+        "principal": {
+          "default": "#37474f",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 6,
+        "triangulos": 1370,
+        "desenhos": 4,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "vaso_ceramica",
+      "category": "interior",
+      "label": "Vaso de cerâmica com flores",
+      "description": "Vaso bojudo de cerâmica com três flores (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.2,
+        "y": 0.6,
+        "z": 0.2
+      },
+      "meshes": 9,
+      "params": {
+        "principal": {
+          "default": "#ff7043",
+          "description": "cor principal"
+        }
+      },
+      "variants": [
+        "azul"
+      ],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 9,
+        "triangulos": 1064,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "vaso_jardim",
+      "category": "vegetacao",
+      "label": "Vaso de jardim",
+      "description": "Vaso grande de barro com arbusto florido (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.6,
+        "y": 0.7,
+        "z": 0.6
+      },
+      "meshes": 7,
+      "params": {
+        "principal": {
+          "default": "#bf6a3d",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 7,
+        "triangulos": 992,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
+    },
+    {
+      "id": "vassoura",
+      "category": "interior",
+      "label": "Vassoura",
+      "description": "Vassoura de cerdas, em pé (objeto criado para um vídeo, guardado na biblioteca)",
+      "sizeM": {
+        "x": 0.3,
+        "y": 1.3,
+        "z": 0.1
+      },
+      "meshes": 3,
+      "params": {
+        "principal": {
+          "default": "#ef6c00",
+          "description": "cor principal"
+        }
+      },
+      "variants": [],
+      "setProgress": false,
+      "update": false,
+      "wheels": false,
+      "anda": false,
+      "stages": null,
+      "v4": true,
+      "v5": false,
+      "familia": null,
+      "custo": {
+        "malhas": 3,
+        "triangulos": 648,
+        "desenhos": 1,
+        "nivel": "baixo",
+        "compat": "pc e celular"
+      }
     }
   ],
   "expressions": [
@@ -50331,6 +53162,78 @@
     {
       "id": "loja_roupas",
       "v5": true,
+      "v4": false,
+      "interno": true,
+      "vivo": false,
+      "custo": {
+        "nivel": "medio",
+        "compat": "pc e celular (estimado pelo tipo de cenário)"
+      }
+    },
+    {
+      "id": "sala_de_jantar",
+      "v5": false,
+      "v7": true,
+      "v4": false,
+      "interno": true,
+      "vivo": false,
+      "custo": {
+        "nivel": "medio",
+        "compat": "pc e celular (estimado pelo tipo de cenário)"
+      }
+    },
+    {
+      "id": "home_office",
+      "v5": false,
+      "v7": true,
+      "v4": false,
+      "interno": true,
+      "vivo": false,
+      "custo": {
+        "nivel": "medio",
+        "compat": "pc e celular (estimado pelo tipo de cenário)"
+      }
+    },
+    {
+      "id": "consultorio_dentista",
+      "v5": false,
+      "v7": true,
+      "v4": false,
+      "interno": true,
+      "vivo": false,
+      "custo": {
+        "nivel": "medio",
+        "compat": "pc e celular (estimado pelo tipo de cenário)"
+      }
+    },
+    {
+      "id": "sala_de_jogos",
+      "v5": false,
+      "v7": true,
+      "v4": false,
+      "interno": true,
+      "vivo": false,
+      "custo": {
+        "nivel": "medio",
+        "compat": "pc e celular (estimado pelo tipo de cenário)"
+      }
+    },
+    {
+      "id": "quarto_casal",
+      "v5": false,
+      "v7": true,
+      "v4": false,
+      "interno": true,
+      "vivo": false,
+      "custo": {
+        "nivel": "medio",
+        "compat": "pc e celular (estimado pelo tipo de cenário)"
+      }
+    },
+    {
+      "id": "mercadinho",
+      "v5": false,
+      "v7": true,
       "v4": false,
       "interno": true,
       "vivo": false,

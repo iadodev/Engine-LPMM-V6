@@ -8,6 +8,7 @@ import { MUNDOS, OPCOES_MUNDO } from './mundos.js';
 import { MUNDOS_V4 } from './mundos_v4.js';
 import { registrarInterioresV4 } from './interiores_v4.js';
 import { registrarInterioresV5, FUNDOS_V5_NOMES, CHAO_V5 } from './interiores_v5.js';
+import { registrarInterioresV7, FUNDOS_V7_NOMES, CHAO_V7 } from './interiores_v7.js';
 import { fundirEstatico, instanciar, assetParado, descartar } from './lotes.js';
 import { normalizarCorte, normalizarBuraco, chaveCorte, geometriaChaoCortado, montarCorte, podarCorte, filtrarRotas, ladoCaixa, tipoPovoado, criarPovoado, densidadePovoado, pintarPovoado } from './terreno.js';
 
@@ -25,8 +26,10 @@ export const FUNDOS_NOMES = ['campo', 'cidade', 'floresta', 'deserto', 'litoral'
   'centro', 'bairro', 'comunidade', 'rua_comercial', 'escola', 'universidade', 'aeroporto', 'estacao_trem', 'porto', 'plantacao', 'floresta_temperada', 'savana', 'fundo_rio',
   'shopping', 'biblioteca', 'estacao_espacial', 'auditorio',
   // V5 (só em "versao": 5)
-  ...FUNDOS_V5_NOMES];
-export { FUNDOS_V5_NOMES };
+  ...FUNDOS_V5_NOMES,
+  // V7 (só em "versao": 7)
+  ...FUNDOS_V7_NOMES];
+export { FUNDOS_V5_NOMES, FUNDOS_V7_NOMES };
 export const FUNDOS_V4_NOMES = ['centro', 'bairro', 'comunidade', 'rua_comercial', 'escola', 'universidade', 'aeroporto', 'estacao_trem', 'porto', 'plantacao', 'floresta_temperada', 'savana', 'fundo_rio', 'shopping', 'biblioteca', 'estacao_espacial', 'auditorio'];
 export const CHAO_PADRAO = {
   campo: 'grama', floresta: 'grama', cidade: 'concreto', deserto: 'areia', litoral: 'areia', industrial: 'concreto', interior: 'madeira',
@@ -36,10 +39,11 @@ export const CHAO_PADRAO = {
   centro: 'concreto', bairro: 'grama', comunidade: 'concreto', rua_comercial: 'concreto', escola: 'grama', universidade: 'grama', aeroporto: 'grama', estacao_trem: 'concreto', porto: 'concreto',
   plantacao: 'grama', floresta_temperada: 'grama', savana: 'areia', fundo_rio: 'terra', shopping: 'piso', biblioteca: 'madeira', estacao_espacial: 'piso', auditorio: 'piso',
   ...CHAO_V5,
+  ...CHAO_V7,
 };
 export const HORARIOS = ['dia', 'tarde', 'nublado', 'amanhecer', 'noite'];
 export const CLIMAS = ['limpo', 'chuva', 'neve', 'neblina', 'tempestade', 'vento'];
-export const INTERNOS = new Set(['interior', 'sala_de_aula', 'cozinha', 'banheiro', 'quarto', 'laboratorio', 'apartamento', 'escritorio', 'recepcao', 'hospital', 'supermercado', 'restaurante', 'fabrica', 'shopping', 'biblioteca', 'estacao_espacial', 'auditorio', ...FUNDOS_V5_NOMES]);
+export const INTERNOS = new Set(['interior', 'sala_de_aula', 'cozinha', 'banheiro', 'quarto', 'laboratorio', 'apartamento', 'escritorio', 'recepcao', 'hospital', 'supermercado', 'restaurante', 'fabrica', 'shopping', 'biblioteca', 'estacao_espacial', 'auditorio', ...FUNDOS_V5_NOMES, ...FUNDOS_V7_NOMES]);
 export const FUNDOS_V3 = new Set(Object.keys(MUNDOS));
 
 const std = (cor, extra = {}) => new THREE.MeshStandardMaterial({ color: cor, roughness: 1, flatShading: true, fog: false, ...extra });
@@ -206,6 +210,8 @@ function comodo(g, ctx, { L = 11, P = 10, H = 3.4, parede = '#f1e6d0', rodape = 
     o.userData.mantemSombra = true;
     if (ctx.lotes && assetParado(o, { usaEtapa: false, anda: false })) fundirEstatico(o, { chave: `${asset}|${JSON.stringify(params)}` });
     g.add(o);
+    // V7: pegada de cada móvel (o detalhamento automático não põe nada em cima)
+    if (presa !== 'teto') { o.updateMatrixWorld(true); const bx = new THREE.Box3().setFromObject(o); (ctx.pegadas ||= []).push({ x0: bx.min.x, x1: bx.max.x, z0: bx.min.z, z1: bx.max.z }); }
     if (presa && paredes[presa]) paredes[presa].itens.push(o);
     if (presa === 'teto') (ctx.doTeto ||= []).push(o);
     if (o.userData.update) ctx.animar.push((t) => updateScenery(o, t));
@@ -757,6 +763,7 @@ const CONSTRUTORES = {
 
 registrarInterioresV4(CONSTRUTORES, { comodo, caixa, naParede });
 registrarInterioresV5(CONSTRUTORES, { comodo, caixa, naParede });
+registrarInterioresV7(CONSTRUTORES, { comodo, caixa, naParede });
 
 // ---------- V5: nuvens em 2 camadas, céu em 3 tons com halo do sol e horizonte distante ----------
 // giro FIXO do anel de nuvens: o ângulo é t·giro (função pura de t); velocidade por clima viraria salto na troca de cena
@@ -910,7 +917,7 @@ function criarRaios() {
   return m;
 }
 // base = branco com um pouco da cor do sol; ponta = céu V5 (mesma conta do FRAG_CEU_V5) na altura do sol, ~8° fora do disco
-function pintarRaios(raios, u, horario) {
+function pintarRaios(raios, u, horario, v7 = false) {
   const alt = horario === 'dia' ? 260 : 120; const h = alt / Math.hypot(500, alt); const k = Math.sqrt(h);
   const ceu = new THREE.Color().copy(u.horizonte.value).multiplyScalar((1 - k) ** 2)
     .add(new THREE.Color().copy(u.meio?.value || u.horizonte.value).multiplyScalar(2 * k * (1 - k))).add(new THREE.Color().copy(u.topo.value).multiplyScalar(k * k));
@@ -918,6 +925,9 @@ function pintarRaios(raios, u, horario) {
   if (u.solCor) ceu.add(new THREE.Color().copy(u.solCor.value).multiplyScalar(halo));
   ceu.setRGB(Math.min(1, ceu.r), Math.min(1, ceu.g), Math.min(1, ceu.b));
   const base = new THREE.Color(1, 1, 1).lerp(u.solCor ? u.solCor.value : ceu, 0.2);
+  // V7: na tarde o halo já é quase branco e os raios sumiam nele. Raio mais quente e saturado que o halo na base, e a ponta
+  // um pouco mais clara que o céu (some sem borda, mas o leque continua legível); a opacidade sobe (ver aplicar).
+  if (v7 && horario === 'tarde') { base.setRGB(1, 0.86, 0.55); ceu.lerp(new THREE.Color(1, 0.93, 0.78), 0.35); }
   const { ponta } = raios.userData; const arr = raios.geometry.attributes.color.array;
   for (let i = 0; i < ponta.length; i++) {
     const f = ponta[i];
@@ -1121,6 +1131,7 @@ export function criarFundos(scene, { lotes = false, maxFundos = 0, texturaLeve =
   const raios = criarRaios();
   scene.add(raios);
   let raiosLigados = false;
+  let raiosV7 = false;
 
   // precipitação (chuva = riscos; neve = flocos) — segue a câmera
   const precip = (() => {
@@ -1179,6 +1190,7 @@ export function criarFundos(scene, { lotes = false, maxFundos = 0, texturaLeve =
     // caminhos do cenário atual (para a vida: pessoas, carros, animais)
     rotasAtuais() { return ctxAtual?.rotas || null; },
     dimAtual() { return ctxAtual?.dim || null; },
+    pegadasAtuais() { return ctxAtual?.pegadas || null; },
     // 0 = dia, 1 = noite: acende janelas, postes, semáforos
     noite(k) { ctxAtual?.noiteFator?.(k); estrelas.visible = estrelas.visible || k > 0.5; },
     misturarCeu(a, b, k) {
@@ -1194,7 +1206,7 @@ export function criarFundos(scene, { lotes = false, maxFundos = 0, texturaLeve =
         matN.emissive.copy(matN.color);
         pintarHorizonte(horizonte, u.horizonte.value);
         if (povoadoAtual) pintarPovoado(povoadoAtual, u.horizonte.value);
-        if (raiosLigados) pintarRaios(raios, u, k < 0.5 ? a : b);
+        if (raiosLigados) pintarRaios(raios, u, k < 0.5 ? a : b, raiosV7);
       }
       return u.horizonte.value;
     },
@@ -1269,8 +1281,10 @@ export function criarFundos(scene, { lotes = false, maxFundos = 0, texturaLeve =
       if (povoadoAtual) { densidadePovoado(povoadoAtual, densP); pintarPovoado(povoadoAtual, domo.material.uniforms.horizonte.value); }
       // V6.3 raios de sol: V6, de dia ou à tarde; "raios": false desliga. atualizar só mostra com o disco do sol no céu
       raiosLigados = !!a.v6 && a.raios !== false && (horario === 'dia' || horario === 'tarde');
+      raiosV7 = !!a.v7;
       raios.visible = false;
-      if (raiosLigados) pintarRaios(raios, domo.material.uniforms, horario);
+      raios.material.opacity = raiosV7 && horario === 'tarde' ? 0.62 : 0.45; // V7: mais fortes na tarde
+      if (raiosLigados) pintarRaios(raios, domo.material.uniforms, horario, raiosV7);
       precip.linhas.visible = clima === 'chuva' || clima === 'tempestade';
       precip.flocos.visible = clima === 'neve';
       return { fundo, chao, clima, horario, interno, espaco, fundoAgua, ceu, semChao: fundo === 'espaco', corte: corteAtual?.c || null, v3: (!!a.v3 && !!MUNDOS[fundo]) || (!!a.v4 && !!MUNDOS_V4[fundo]), fixo: !!g.userData.ctx.fixo };

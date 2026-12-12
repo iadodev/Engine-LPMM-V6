@@ -1,0 +1,96 @@
+{
+ "id": "arquivo_aco",
+ "nome": "Arquivo de aço",
+ "categoria": "interior",
+ "descricao": "Arquivo de aço com quatro gavetas, puxadores e etiquetas",
+ "cores": {
+  "principal": "#90a4ae"
+ },
+ "variantes": {
+  "bege": {
+   "principal": "#d7ccc8"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.46,
+    1.32,
+    0.6
+   ],
+   "cor": "$principal",
+   "metal": 0.4,
+   "arredondar": 0.02
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.42,
+    0.29,
+    0.012
+   ],
+   "pos": [
+    0,
+    0.04,
+    0.3
+   ],
+   "cor": "$principal",
+   "metal": 0.5,
+   "repetir": {
+    "n": 4,
+    "passo": [
+     0,
+     0.32,
+     0
+    ]
+   },
+   "nome": "gavetas"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.12,
+    0.022,
+    0.025
+   ],
+   "pos": [
+    0,
+    0.26,
+    0.31
+   ],
+   "cor": "#455a64",
+   "metal": 0.7,
+   "repetir": {
+    "n": 4,
+    "passo": [
+     0,
+     0.32,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.08,
+    0.035,
+    0.005
+   ],
+   "pos": [
+    0,
+    0.2,
+    0.307
+   ],
+   "cor": "#fafafa",
+   "repetir": {
+    "n": 4,
+    "passo": [
+     0,
+     0.32,
+     0
+    ]
+   }
+  }
+ ]
+}

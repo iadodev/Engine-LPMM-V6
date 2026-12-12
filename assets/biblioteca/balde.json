@@ -1,0 +1,69 @@
+{
+ "id": "balde",
+ "nome": "Balde",
+ "categoria": "interior",
+ "descricao": "Balde de plástico com alça, para limpeza",
+ "cores": {
+  "principal": "#1e88e5"
+ },
+ "variantes": {
+  "vermelho": {
+   "principal": "#e53935"
+  },
+  "amarelo": {
+   "principal": "#fdd835"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.13,
+   "raioTopo": 0.16,
+   "altura": 0.28,
+   "lados": 16,
+   "cor": "$principal",
+   "nome": "corpo"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.148,
+   "altura": 0.004,
+   "pos": [
+    0,
+    0.276,
+    0
+   ],
+   "lados": 16,
+   "cor": "#263238"
+  },
+  {
+   "forma": "toro",
+   "raio": 0.16,
+   "espessura": 0.012,
+   "pos": [
+    0,
+    0.28,
+    0
+   ],
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "cor": "$principal"
+  },
+  {
+   "forma": "toro",
+   "raio": 0.155,
+   "espessura": 0.006,
+   "arco": 180,
+   "pos": [
+    0,
+    0.28,
+    0
+   ],
+   "cor": "#9e9e9e",
+   "nome": "alca"
+  }
+ ]
+}

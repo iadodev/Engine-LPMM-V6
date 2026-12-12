@@ -64,6 +64,15 @@ if (!v.ok || (val && !val.ok)) {
 const corr = val?.correcoes || [];
 const sug = val?.avisos || [];
 if (detalhes) { for (const c of corr) console.log(`✓ corrigido: ${c}`); for (const a of sug) console.log(`• ${a}`); }
+// V7: objetos criados para este vídeo ("objetosNovos") ficam guardados na biblioteca para os próximos
+{
+  const { guardarNaBiblioteca } = await import('./biblioteca.mjs');
+  try {
+    const b = await guardarNaBiblioteca(projeto);
+    rel.biblioteca = b;
+    if (b.novos.length || b.atualizados.length) console.log(`Biblioteca: ${[...b.novos.map((id) => `+ ${id}`), ...b.atualizados.map((id) => `~ ${id}`)].join(', ')} (assets/biblioteca)`);
+  } catch (e) { rel.biblioteca = { erro: String(e.message || e) }; }
+}
 
 // Etapa 14 da V5 Rust: com --motor rust, depois da mesma validação acima, o
 // caminho desvia para tools/render-rust.mjs (exportador sem navegador + exe

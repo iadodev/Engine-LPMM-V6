@@ -1,0 +1,83 @@
+{
+ "id": "secador_cabelo",
+ "nome": "Secador de cabelo",
+ "categoria": "interior",
+ "descricao": "Secador de cabelo com cabo e bocal",
+ "cores": {
+  "principal": "#7e57c2"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.04,
+    0.17,
+    0.045
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "cor": "$principal",
+   "giro": [
+    -10,
+    0,
+    0
+   ],
+   "nome": "cabo"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.045,
+   "altura": 0.17,
+   "pos": [
+    0,
+    0.2,
+    -0.06
+   ],
+   "cor": "$principal",
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "lados": 14,
+   "nome": "corpo"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.03,
+   "altura": 0.045,
+   "pos": [
+    0,
+    0.2,
+    0.11
+   ],
+   "cor": "#424242",
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "nome": "bocal"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.047,
+   "altura": 0.012,
+   "pos": [
+    0,
+    0.2,
+    -0.072
+   ],
+   "cor": "#212121",
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "lados": 14
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "cesto_roupa",
+ "nome": "Cesto de roupa",
+ "categoria": "interior",
+ "descricao": "Cesto de roupa suja de vime, com roupa aparecendo",
+ "cores": {
+  "principal": "#d7b98e"
+ },
+ "variantes": {
+  "branco": {
+   "principal": "#eceff1"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.19,
+   "raioTopo": 0.22,
+   "altura": 0.5,
+   "lados": 12,
+   "cor": "$principal",
+   "nome": "cesto"
+  },
+  {
+   "forma": "toro",
+   "raio": 0.205,
+   "espessura": 0.01,
+   "pos": [
+    0,
+    0.1,
+    0
+   ],
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "cor": "#a1887f",
+   "repetir": {
+    "n": 3,
+    "passo": [
+     0,
+     0.15,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "toro",
+   "raio": 0.222,
+   "espessura": 0.016,
+   "pos": [
+    0,
+    0.5,
+    0
+   ],
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "cor": "#a1887f"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.17,
+   "achatar": [
+    1,
+    0.35,
+    1
+   ],
+   "pos": [
+    0,
+    0.5,
+    0
+   ],
+   "cor": "#64b5f6",
+   "nome": "roupa"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.08,
+   "achatar": [
+    1.4,
+    0.5,
+    0.8
+   ],
+   "pos": [
+    0.06,
+    0.55,
+    0.05
+   ],
+   "cor": "#f06292"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "cavalete",
+ "nome": "Cavalete de obra",
+ "categoria": "ferramentas",
+ "descricao": "Cavalete de madeira com travessa e quatro pernas abertas",
+ "cores": {
+  "principal": "#a1887f"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    1,
+    0.08,
+    0.1
+   ],
+   "pos": [
+    0,
+    0.7,
+    0
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02,
+   "nome": "travessa"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.06,
+    0.75,
+    0.06
+   ],
+   "pos": [
+    -0.42,
+    0,
+    0.18
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02,
+   "giro": [
+    -14,
+    0,
+    0
+   ],
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.84,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.06,
+    0.75,
+    0.06
+   ],
+   "pos": [
+    -0.42,
+    0,
+    -0.18
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02,
+   "giro": [
+    14,
+    0,
+    0
+   ],
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.84,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

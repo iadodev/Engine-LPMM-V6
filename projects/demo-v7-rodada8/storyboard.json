@@ -1,0 +1,355 @@
+{
+ "versao": 7,
+ "titulo": "demo-v7-rodada8 — casas, cômodos, animações e deformações novas",
+ "narrador": "guia",
+ "musica": "curiosidade",
+ "ambiente": {
+  "fundo": "campo",
+  "horario": "tarde"
+ },
+ "mundo": {
+  "personagens": [
+   {
+    "id": "guia",
+    "preset": "mundinho",
+    "pos": [
+     0,
+     2.2
+    ]
+   }
+  ]
+ },
+ "cenas": [
+  {
+   "frases": [
+    1
+   ],
+   "nota": "casas novas",
+   "ambiente": {
+    "fundo": "campo"
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "pos": [
+      0.8,
+      4.6
+     ],
+     "acoes": [
+      {
+       "clip": "point",
+       "ate": "+2"
+      },
+      {
+       "clip": "wave",
+       "de": "+2"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "sobrado",
+     "asset": "casa_sobrado",
+     "pos": [
+      -4.6,
+      -3.6
+     ]
+    },
+    {
+     "id": "vila",
+     "asset": "casa_vila",
+     "pos": [
+      0.4,
+      -1
+     ]
+    },
+    {
+     "id": "kit",
+     "asset": "kitnet",
+     "pos": [
+      4.6,
+      1.4
+     ]
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "rotulo",
+     "texto": "SOBRADO",
+     "ancora": "sobrado",
+     "de": "+0.5"
+    },
+    {
+     "tipo": "rotulo",
+     "texto": "CASA DE VILA",
+     "ancora": "vila",
+     "de": "+1.4"
+    },
+    {
+     "tipo": "rotulo",
+     "texto": "KITNET",
+     "ancora": "kit",
+     "de": "+2.3"
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "vila",
+    "plano": "geral",
+    "angulo": -18,
+    "elevacao": 12,
+    "aproxima": 1.7
+   },
+   "textos": [
+    {
+     "texto": "CASAS NOVAS",
+     "estilo": "titulo",
+     "y": 0.14,
+     "de": "+0.2"
+    }
+   ]
+  },
+  {
+   "frases": [
+    2
+   ],
+   "nota": "sala de jogos",
+   "ambiente": {
+    "fundo": "sala_de_jogos"
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "pos": [
+      -0.6,
+      0.2
+     ],
+     "giro": 180,
+     "acoes": [
+      {
+       "clip": "tacada_sinuca"
+      },
+      {
+       "clip": "comemorar_punho",
+       "de": "+2.2"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "guia",
+    "plano": "geral",
+    "angulo": 35,
+    "elevacao": 18
+   }
+  },
+  {
+   "frases": [
+    3
+   ],
+   "nota": "consultório",
+   "ambiente": {
+    "fundo": "consultorio_dentista"
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "pos": [
+      1.9,
+      -0.2
+     ],
+     "acoes": [
+      {
+       "clip": "escovar_dentes"
+      }
+     ],
+     "giro": -30
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "guia",
+    "plano": "geral",
+    "angulo": 25,
+    "elevacao": 14,
+    "aproxima": 1.3
+   }
+  },
+  {
+   "frases": [
+    4
+   ],
+   "nota": "derreter e inflar",
+   "ambiente": {
+    "fundo": "campo"
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "pos": [
+      0,
+      1.2
+     ],
+     "acoes": [
+      {
+       "clip": "surprised",
+       "de": "+1"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "bolo",
+     "asset": "bolo",
+     "escala": 4,
+     "pos": [
+      -1.3,
+      -0.6
+     ],
+     "deformar": [
+      {
+       "tipo": "derreter",
+       "de": "+0.5",
+       "ate": "+3"
+      }
+     ]
+    },
+    {
+     "id": "galao",
+     "asset": "galao_combustivel",
+     "escala": 3,
+     "pos": [
+      1.3,
+      -0.6
+     ],
+     "deformar": [
+      {
+       "tipo": "inflar",
+       "de": "+0.8",
+       "ate": "+3",
+       "fator": 1.5
+      }
+     ]
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "rotulo",
+     "texto": "DERRETER",
+     "ancora": "bolo",
+     "de": "+0.4"
+    },
+    {
+     "tipo": "rotulo",
+     "texto": "INFLAR",
+     "ancora": "galao",
+     "de": "+0.8"
+    }
+   ],
+   "camera": {
+    "alvos": [
+     "bolo",
+     "galao"
+    ],
+    "plano": "geral",
+    "angulo": 0,
+    "elevacao": 14,
+    "aproxima": 1.25
+   }
+  },
+  {
+   "frases": [
+    5
+   ],
+   "nota": "amassar e entortar",
+   "ambiente": {
+    "fundo": "campo"
+   },
+   "personagens": [
+    {
+     "id": "guia",
+     "pos": [
+      0,
+      0.8
+     ],
+     "acoes": [
+      {
+       "clip": "pular_susto",
+       "de": "+1.8"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "caixa",
+     "asset": "caixa_papelao",
+     "escala": 3,
+     "pos": [
+      -1.3,
+      -0.8
+     ],
+     "deformar": [
+      {
+       "tipo": "amassar",
+       "de": "+0.5",
+       "ate": "+2.2",
+       "forca": 0.6
+      }
+     ]
+    },
+    {
+     "id": "poste",
+     "asset": "poste_luz",
+     "pos": [
+      1.4,
+      -1.4
+     ],
+     "deformar": [
+      {
+       "tipo": "entortar",
+       "de": "+0.8",
+       "ate": "+2.6",
+       "graus": 70,
+       "lado": "x"
+      }
+     ]
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "rotulo",
+     "texto": "AMASSAR",
+     "ancora": "caixa",
+     "de": "+0.4"
+    },
+    {
+     "tipo": "rotulo",
+     "texto": "ENTORTAR",
+     "ancora": "poste",
+     "de": "+0.8"
+    }
+   ],
+   "camera": {
+    "alvos": [
+     "caixa",
+     "poste"
+    ],
+    "plano": "geral",
+    "angulo": 0,
+    "elevacao": 6
+   },
+   "textos": [
+    {
+     "texto": "O que você quer derreter?",
+     "estilo": "rodape",
+     "y": 0.74,
+     "de": "+2.5"
+    }
+   ]
+  }
+ ]
+}

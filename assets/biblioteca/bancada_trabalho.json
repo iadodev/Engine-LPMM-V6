@@ -1,0 +1,172 @@
+{
+ "id": "bancada_trabalho",
+ "nome": "Bancada de trabalho",
+ "categoria": "ferramentas",
+ "descricao": "Bancada de oficina com painel de ferramentas, prateleira e morsa",
+ "cores": {
+  "principal": "#a1887f"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    1.6,
+    0.06,
+    0.7
+   ],
+   "pos": [
+    0,
+    0.86,
+    0
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02,
+   "nome": "tampo"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.07,
+    0.86,
+    0.07
+   ],
+   "pos": [
+    -0.74,
+    0,
+    0.3
+   ],
+   "cor": "#6d4c41",
+   "arredondar": 0.02,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     1.48,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.07,
+    0.86,
+    0.07
+   ],
+   "pos": [
+    -0.74,
+    0,
+    -0.3
+   ],
+   "cor": "#6d4c41",
+   "arredondar": 0.02,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     1.48,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    1.5,
+    0.03,
+    0.6
+   ],
+   "pos": [
+    0,
+    0.2,
+    0
+   ],
+   "cor": "#8d6e63",
+   "arredondar": 0.02
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    1.6,
+    0.7,
+    0.03
+   ],
+   "pos": [
+    0,
+    0.92,
+    -0.335
+   ],
+   "cor": "#d7ccc8",
+   "arredondar": 0.02,
+   "nome": "painel"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.03,
+    0.25,
+    0.02
+   ],
+   "pos": [
+    -0.5,
+    1.12,
+    -0.31
+   ],
+   "cor": "#6d4c41"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.11,
+    0.035,
+    0.035
+   ],
+   "pos": [
+    -0.5,
+    1.37,
+    -0.31
+   ],
+   "cor": "#616161",
+   "metal": 0.6
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.02,
+    0.22,
+    0.01
+   ],
+   "pos": [
+    -0.3,
+    1.15,
+    -0.315
+   ],
+   "cor": "#bdbdbd",
+   "metal": 0.7,
+   "repetir": {
+    "n": 4,
+    "passo": [
+     0.06,
+     0.01,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.12,
+    0.1,
+    0.15
+   ],
+   "pos": [
+    0.6,
+    0.92,
+    0.25
+   ],
+   "cor": "#1565c0",
+   "metal": 0.4,
+   "nome": "morsa"
+  }
+ ]
+}

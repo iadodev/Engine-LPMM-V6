@@ -1,0 +1,92 @@
+{
+ "id": "regador",
+ "nome": "Regador",
+ "categoria": "vegetacao",
+ "descricao": "Regador de jardim com bico comprido e alça",
+ "cores": {
+  "principal": "#43a047"
+ },
+ "variantes": {
+  "amarelo": {
+   "principal": "#fbc02d"
+  },
+  "metal": {
+   "principal": "#b0bec5"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.1,
+   "altura": 0.22,
+   "cor": "$principal",
+   "lados": 16,
+   "nome": "corpo"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.012,
+   "altura": 0.25,
+   "pos": [
+    0.08,
+    0.05,
+    0
+   ],
+   "cor": "$principal",
+   "raioTopo": 0.018,
+   "giro": [
+    0,
+    0,
+    -50
+   ],
+   "nome": "bico"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.02,
+   "altura": 0.03,
+   "pos": [
+    0.27,
+    0.21,
+    0
+   ],
+   "cor": "$principal",
+   "raioTopo": 0.035,
+   "giro": [
+    0,
+    0,
+    -50
+   ]
+  },
+  {
+   "forma": "toro",
+   "raio": 0.08,
+   "espessura": 0.013,
+   "pos": [
+    -0.1,
+    0.13,
+    0
+   ],
+   "cor": "$principal",
+   "arco": 180,
+   "giro": [
+    0,
+    0,
+    90
+   ],
+   "nome": "alca"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.101,
+   "altura": 0.01,
+   "pos": [
+    0,
+    0.215,
+    0
+   ],
+   "cor": "#2e7d32",
+   "lados": 16
+  }
+ ]
+}

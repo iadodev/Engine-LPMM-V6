@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "texto": "A biblioteca ganhou casas novas: o sobrado, a casa de vila e a kitnet.",
+  "inicio": 0.0,
+  "fim": 7.28
+ },
+ {
+  "n": 2,
+  "texto": "Também tem cômodos novos, como a sala de jogos com mesa de sinuca.",
+  "inicio": 7.28,
+  "fim": 14.14
+ },
+ {
+  "n": 3,
+  "texto": "No consultório do dentista, o mascote escova os dentes.",
+  "inicio": 14.14,
+  "fim": 19.32
+ },
+ {
+  "n": 4,
+  "texto": "Agora dá para derreter e inflar qualquer objeto.",
+  "inicio": 19.32,
+  "fim": 24.08
+ },
+ {
+  "n": 5,
+  "texto": "E também amassar e entortar, levando um belo susto.",
+  "inicio": 24.08,
+  "fim": 29.26
+ }
+]

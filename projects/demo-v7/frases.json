@@ -1,0 +1,44 @@
+[
+ {
+  "n": 1,
+  "texto": "Imagine que você precisa fazer o encanamento de uma casa inteira.",
+  "inicio": 0,
+  "fim": 3.56
+ },
+ {
+  "n": 2,
+  "texto": "Você liga o chuveiro direto no cano. Mas o banheiro não tem ralo, e lá se vai tudo debaixo d'água.",
+  "inicio": 3.56,
+  "fim": 9.62
+ },
+ {
+  "n": 3,
+  "texto": "Então você coloca um ralo com uma curva no cano. Esse é o sifão: ele segura o cheiro do esgoto.",
+  "inicio": 9.62,
+  "fim": 15.68
+ },
+ {
+  "n": 4,
+  "texto": "Mas aí você puxa o fio da tomada por cima do cano molhado, e leva um choque.",
+  "inicio": 15.68,
+  "fim": 20.9
+ },
+ {
+  "n": 5,
+  "texto": "E quando chove forte, a água da rua não tem pra onde ir, e a enchente leva até o carro.",
+  "inicio": 20.9,
+  "fim": 26.96
+ },
+ {
+  "n": 6,
+  "texto": "É por isso que toda casa precisa de ralo, sifão e fio bem longe da água.",
+  "inicio": 26.96,
+  "fim": 31.9
+ },
+ {
+  "n": 7,
+  "texto": "Parabéns, você construiu um encanamento de verdade. Comente sifão!",
+  "inicio": 31.9,
+  "fim": 34.9
+ }
+]

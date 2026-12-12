@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "texto": "Na engine dá para torcer qualquer objeto, como esta coluna.",
+  "inicio": 0,
+  "fim": 3.6
+ },
+ {
+  "n": 2,
+  "texto": "Também dá para esticar: a mola cresce e fica mais fina.",
+  "inicio": 3.6,
+  "fim": 7.2
+ },
+ {
+  "n": 3,
+  "texto": "E quebrar: a cadeira se parte em pedaços que caem no chão.",
+  "inicio": 7.2,
+  "fim": 10.8
+ },
+ {
+  "n": 4,
+  "texto": "As rachaduras agora são imagens coladas na parede e no vidro.",
+  "inicio": 10.8,
+  "fim": 14.8
+ }
+]

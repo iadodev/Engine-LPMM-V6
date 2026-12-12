@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SCENERY, CATEGORIES, PRESETS, CLIPS, EXPRESSIONS, HELD_ITEMS, HAT_TYPES } from '../assets/index.js';
 import { PRESETS_V5 } from '../assets/characters/presets_v5.js';
-import { FUNDOS_NOMES, FUNDOS_V4_NOMES, FUNDOS_V5_NOMES } from '../engine/fundos.js';
+import { FUNDOS_NOMES, FUNDOS_V4_NOMES, FUNDOS_V5_NOMES, FUNDOS_V7_NOMES } from '../engine/fundos.js';
 import { ESPECIES_NOMES, ESPECIES_V4 } from '../engine/vegetacao.js';
 import { RECEITAS } from '../engine/receitas.js';
 import { PROFISSOES_NOMES, CONTEXTOS_NOMES } from '../assets/characters/presets_v4.js';

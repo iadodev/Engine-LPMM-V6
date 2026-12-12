@@ -1,0 +1,88 @@
+{
+ "id": "caixa_registradora",
+ "nome": "Caixa registradora",
+ "categoria": "tecnologia",
+ "descricao": "Caixa registradora com teclado, visor aceso e gaveta",
+ "cores": {
+  "principal": "#eceff1"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.4,
+    0.1,
+    0.38
+   ],
+   "cor": "#455a64",
+   "arredondar": 0.02
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.36,
+    0.12,
+    0.22
+   ],
+   "pos": [
+    0,
+    0.1,
+    -0.06
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.3,
+    0.05,
+    0.15
+   ],
+   "pos": [
+    0,
+    0.1,
+    0.1
+   ],
+   "cor": "#263238",
+   "arredondar": 0.02,
+   "giro": [
+    12,
+    0,
+    0
+   ],
+   "nome": "teclado"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.2,
+    0.12,
+    0.03
+   ],
+   "pos": [
+    0,
+    0.22,
+    -0.1
+   ],
+   "cor": "#66bb6a",
+   "brilho": 0.8,
+   "nome": "visor"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.38,
+    0.06,
+    0.01
+   ],
+   "pos": [
+    0,
+    0.02,
+    0.19
+   ],
+   "cor": "#90a4ae",
+   "nome": "gaveta"
+  }
+ ]
+}

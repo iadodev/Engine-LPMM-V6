@@ -1,0 +1,69 @@
+{
+ "id": "galao_combustivel",
+ "nome": "Galão de combustível",
+ "categoria": "ferramentas",
+ "descricao": "Galão plástico com alça, bico e rótulo",
+ "cores": {
+  "principal": "#d32f2f"
+ },
+ "variantes": {
+  "verde": {
+   "principal": "#388e3c"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.3,
+    0.38,
+    0.16
+   ],
+   "cor": "$principal",
+   "arredondar": 0.03,
+   "nome": "corpo"
+  },
+  {
+   "forma": "toro",
+   "raio": 0.05,
+   "espessura": 0.013,
+   "pos": [
+    -0.05,
+    0.38,
+    0
+   ],
+   "cor": "$principal",
+   "arco": 180
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.022,
+   "altura": 0.08,
+   "pos": [
+    0.1,
+    0.37,
+    0
+   ],
+   "cor": "#212121",
+   "giro": [
+    0,
+    0,
+    -30
+   ],
+   "nome": "bico"
+  },
+  {
+   "forma": "placa",
+   "tam": [
+    0.14,
+    0.1
+   ],
+   "pos": [
+    0,
+    0.12,
+    0.081
+   ],
+   "cor": "#fdd835"
+  }
+ ]
+}

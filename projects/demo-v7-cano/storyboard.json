@@ -1,0 +1,161 @@
+{
+ "versao": 7,
+ "titulo": "demo-v7-cano — cano de verdade com água dentro",
+ "narrador": "guia",
+ "musica": "curiosidade",
+ "ambiente": {
+  "fundo": "campo",
+  "horario": "tarde"
+ },
+ "mundo": {
+  "personagens": [
+   {
+    "id": "guia",
+    "preset": "mundinho",
+    "pos": [
+     1.6,
+     1.2
+    ]
+   }
+  ]
+ },
+ "cenas": [
+  {
+   "frases": [
+    1,
+    2
+   ],
+   "nota": "sifão grande, sem ninguém na frente",
+   "diretor": false,
+   "personagens": [
+    {
+     "id": "guia",
+     "acoes": [
+      {
+       "clip": "point"
+      }
+     ],
+     "pos": [
+      1.1,
+      0.5
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "sifao",
+     "asset": "tubo",
+     "variante": "cobre",
+     "escala": 2.2,
+     "pos": [
+      -1.2,
+      0
+     ],
+     "params": {
+      "raio": 0.09,
+      "pontos": [
+       [
+        0,
+        0.95,
+        0
+       ],
+       [
+        0,
+        0.45,
+        0
+       ],
+       [
+        0.1,
+        0.3,
+        0
+       ],
+       [
+        0.3,
+        0.3,
+        0
+       ],
+       [
+        0.4,
+        0.45,
+        0
+       ],
+       [
+        0.4,
+        0.75,
+        0
+       ],
+       [
+        0.75,
+        0.75,
+        0
+       ]
+      ]
+     }
+    }
+   ],
+   "fluxos": [
+    {
+     "material": "agua",
+     "dentro": "sifao",
+     "taxa": 60,
+     "velocidade": 1.4
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "rotulo",
+     "texto": "CANO",
+     "ancora": "sifao",
+     "de": "+0.4"
+    }
+   ],
+   "camera": {
+    "alvos": [
+     "sifao",
+     "guia"
+    ],
+    "plano": "medio",
+    "angulo": 8,
+    "elevacao": 8
+   }
+  },
+  {
+   "frases": [
+    3
+   ],
+   "nota": "casa em corte com canos e fios contínuos",
+   "diretor": false,
+   "personagens": [
+    {
+     "id": "guia",
+     "pos": [
+      5,
+      3
+     ],
+     "acoes": [
+      {
+       "clip": "point"
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "id": "casa",
+     "asset": "casa_corte",
+     "pos": [
+      0,
+      -1
+     ]
+    }
+   ],
+   "camera": {
+    "tipo": "enquadrar",
+    "alvo": "casa",
+    "plano": "geral",
+    "angulo": 0,
+    "elevacao": 10
+   }
+  }
+ ]
+}

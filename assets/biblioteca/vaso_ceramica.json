@@ -1,0 +1,131 @@
+{
+ "id": "vaso_ceramica",
+ "nome": "Vaso de cerâmica com flores",
+ "categoria": "interior",
+ "descricao": "Vaso bojudo de cerâmica com três flores",
+ "cores": {
+  "principal": "#ff7043"
+ },
+ "variantes": {
+  "azul": {
+   "principal": "#4fc3f7"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.07,
+   "altura": 0.03,
+   "cor": "$principal"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.12,
+   "pos": [
+    0,
+    0.16,
+    0
+   ],
+   "cor": "$principal",
+   "achatar": [
+    1,
+    1.2,
+    1
+   ],
+   "lados": 16
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.05,
+   "altura": 0.1,
+   "pos": [
+    0,
+    0.26,
+    0
+   ],
+   "cor": "$principal",
+   "raioTopo": 0.07
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.005,
+   "altura": 0.25,
+   "pos": [
+    0,
+    0.33,
+    0
+   ],
+   "cor": "#558b2f",
+   "giro": [
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.005,
+   "altura": 0.25,
+   "pos": [
+    0,
+    0.33,
+    0
+   ],
+   "cor": "#558b2f",
+   "giro": [
+    0,
+    0,
+    -10
+   ]
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.005,
+   "altura": 0.25,
+   "pos": [
+    0,
+    0.33,
+    0
+   ],
+   "cor": "#558b2f",
+   "giro": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.032,
+   "pos": [
+    -0.043,
+    0.576,
+    0
+   ],
+   "cor": "#fdd835",
+   "nome": "flores"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.032,
+   "pos": [
+    0.043,
+    0.576,
+    0
+   ],
+   "cor": "#fafafa",
+   "nome": "flores"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.032,
+   "pos": [
+    0,
+    0.576,
+    0.043
+   ],
+   "cor": "#f06292",
+   "nome": "flores"
+  }
+ ]
+}

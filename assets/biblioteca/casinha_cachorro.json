@@ -1,0 +1,108 @@
+{
+ "id": "casinha_cachorro",
+ "nome": "Casinha de cachorro",
+ "categoria": "animais",
+ "descricao": "Casinha de madeira com telhado, porta em arco, plaquinha e tigela",
+ "cores": {
+  "principal": "#a1887f"
+ },
+ "variantes": {
+  "vermelha": {
+   "principal": "#c62828"
+  },
+  "azul": {
+   "principal": "#1e88e5"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.9,
+    0.65,
+    1
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02,
+   "nome": "casinha"
+  },
+  {
+   "forma": "cone",
+   "raio": 0.76,
+   "altura": 0.42,
+   "pos": [
+    0,
+    0.65,
+    0
+   ],
+   "cor": "#6d4c41",
+   "lados": 4,
+   "giro": [
+    0,
+    45,
+    0
+   ],
+   "nome": "telhado"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.36,
+    0.38,
+    0.012
+   ],
+   "pos": [
+    0,
+    0,
+    0.5
+   ],
+   "cor": "#3e2723",
+   "nome": "porta"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.18,
+   "altura": 0.012,
+   "pos": [
+    0,
+    0.38,
+    0.5
+   ],
+   "cor": "#3e2723",
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "lados": 16
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.3,
+    0.07,
+    0.012
+   ],
+   "pos": [
+    0,
+    0.56,
+    0.505
+   ],
+   "cor": "#fff8e1"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.1,
+   "altura": 0.05,
+   "pos": [
+    0.38,
+    0,
+    0.75
+   ],
+   "cor": "#1e88e5",
+   "raioTopo": 0.12,
+   "lados": 16,
+   "nome": "tigela"
+  }
+ ]
+}

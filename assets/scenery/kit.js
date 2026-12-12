@@ -66,7 +66,7 @@ export function makeScenery(id, overrides = {}) {
   const g = new THREE.Group();
   g.name = `cenario:${id}`;
   def.make(g, p);
-  g.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+  g.traverse((o) => { if (o.isMesh && !o.userData.semSombra) { o.castShadow = true; o.receiveShadow = true; } }); // V7: semSombra (água, vidro, brilho)
   g.userData.scenery = { id, params: p, category: def.category };
   return g;
 }
@@ -92,7 +92,8 @@ export function rollWheels(vehicle, distance) {
 
 export function sceneryBox(obj) {
   obj.updateMatrixWorld(true);
-  return new THREE.Box3().setFromObject(obj);
+  // V7: objeto da biblioteca mede pelos vértices (peça girada, ex.: telhado em losango, não infla a caixa); o resto como antes
+  return new THREE.Box3().setFromObject(obj, !!obj.userData?.objetoNovo);
 }
 
 // ---------- aleatório com semente (formas variadas mas reproduzíveis) ----------

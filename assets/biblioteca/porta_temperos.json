@@ -1,0 +1,125 @@
+{
+ "id": "porta_temperos",
+ "nome": "Porta-temperos",
+ "categoria": "alimentos",
+ "descricao": "Suporte de madeira com seis vidrinhos de tempero",
+ "cores": {
+  "principal": "#a1887f"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.32,
+    0.02,
+    0.1
+   ],
+   "cor": "$principal"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.32,
+    0.12,
+    0.012
+   ],
+   "pos": [
+    0,
+    0.02,
+    -0.045
+   ],
+   "cor": "$principal"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.021,
+   "altura": 0.075,
+   "pos": [
+    -0.125,
+    0.02,
+    0.005
+   ],
+   "cor": "#c62828",
+   "nome": "vidros"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.021,
+   "altura": 0.075,
+   "pos": [
+    -0.075,
+    0.02,
+    0.005
+   ],
+   "cor": "#ef6c00",
+   "nome": "vidros"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.021,
+   "altura": 0.075,
+   "pos": [
+    -0.024999999999999994,
+    0.02,
+    0.005
+   ],
+   "cor": "#558b2f",
+   "nome": "vidros"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.021,
+   "altura": 0.075,
+   "pos": [
+    0.025000000000000022,
+    0.02,
+    0.005
+   ],
+   "cor": "#6d4c41",
+   "nome": "vidros"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.021,
+   "altura": 0.075,
+   "pos": [
+    0.07500000000000001,
+    0.02,
+    0.005
+   ],
+   "cor": "#f9a825",
+   "nome": "vidros"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.021,
+   "altura": 0.075,
+   "pos": [
+    0.125,
+    0.02,
+    0.005
+   ],
+   "cor": "#eeeeee",
+   "nome": "vidros"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.022,
+   "altura": 0.018,
+   "pos": [
+    -0.125,
+    0.095,
+    0.005
+   ],
+   "cor": "#212121",
+   "repetir": {
+    "n": 6,
+    "passo": [
+     0.05,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

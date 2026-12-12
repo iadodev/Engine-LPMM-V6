@@ -1,0 +1,57 @@
+{
+ "id": "grampeador",
+ "nome": "Grampeador",
+ "categoria": "escola",
+ "descricao": "Grampeador de mesa",
+ "cores": {
+  "principal": "#c62828"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.05,
+    0.015,
+    0.17
+   ],
+   "cor": "#212121"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.045,
+    0.03,
+    0.16
+   ],
+   "pos": [
+    0,
+    0.02,
+    0.005
+   ],
+   "cor": "$principal",
+   "giro": [
+    -4,
+    0,
+    0
+   ],
+   "nome": "tampa"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.012,
+   "altura": 0.05,
+   "pos": [
+    0.025,
+    0.025,
+    -0.075
+   ],
+   "cor": "#9e9e9e",
+   "giro": [
+    0,
+    0,
+    90
+   ],
+   "metal": 0.7
+  }
+ ]
+}

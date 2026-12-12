@@ -93,3 +93,16 @@ Você TENTA → ERRA → VÊ A CONSEQUÊNCIA → entende o PORQUÊ → tenta de 
 - O jeito certo vem em passos visíveis (montagem, camadas, termômetro, "1× POR SEMANA").
 - Feche com o resultado, uma curiosidade surpreendente e "Parabéns, você construiu/fez...". Pergunta fácil de comentar.
 No storyboard: `"estrutura": "tentativa_e_erro"` e as receitas `erro`, `acerto`, `tempo_passa`, `parabens` (npm run ajuda -- tentativa_e_erro).
+
+## Corrente de erros (V7, ritmo rápido de shorts explicativos)
+
+Uma corrente de erros curtos, cada um com consequência na hora e a correção em uma frase. O espectador fica para ver o próximo erro.
+- **Bordão das batidas** (use sempre as mesmas palavras, o público aprende o ritmo):
+  - Erro: "Você … **Mas** … e **lá se vai** o …" (consequência física: alaga, trinca, cai, leva choque).
+  - Correção: "**Então você** …" + "**Esse é o** [termo]" (o termo fica amarelo na legenda sozinho).
+  - Explicação: "**É por isso que** …" (uma frase, verdadeira e simples).
+  - Fecho fixo: "**Parabéns, você construiu** [a coisa]." + "**Comente** [PALAVRA]" (painel COMENTE no topo).
+- **Ritmo:** 3,4 a 3,8 palavras por segundo (voz em `--velocidade 1.2`), 10 a 15 batidas de 7 a 9 s, vídeo de 1:45 a 3:00.
+- **No vídeo:** cada erro no lugar real (banheiro, sala, rua), o mascote reage à consequência (`"reacao"`), setas de força com número quando a física importa (`"tipo": "forca"`), pílula com o nome do termo (`"tipo": "rotulo"`).
+- **Atalho:** `npm run esboco -- projects/<nome> --estrutura corrente_de_erros --comente PALAVRA` já marca as reações nas frases de erro e põe o COMENTE na última cena; depois é só ajustar objetos e tempos.
+- Exemplo curto: `projects/demo-v7` (encanamento: banheiro alagado, sifão, choque, enchente).

@@ -294,6 +294,8 @@ if (roda('antigos')) try {
   console.log('Projetos antigos (V3 × V4, mesmo storyboard)');
   const tab = [];
   for (const p of ['projects/vitrine-v3', 'projects/dia-e-noite', 'projects/exemplo-casa']) {
+    // projeto privado que não vem no pacote: avisa e segue, igual ao check.mjs
+    if (!fs.existsSync(path.join(raiz, p, 'storyboard.json'))) { console.log(`  ! ${p}: pulado (projeto privado ausente)`); continue; }
     const depois = desempenho(p);
     const antes = raizV3 ? desempenho(p, [], raizV3) : null;
     if (depois.erro) { falha(`${p}: ${depois.erro}`); continue; }

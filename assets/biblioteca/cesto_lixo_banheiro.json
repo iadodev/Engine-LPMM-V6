@@ -1,0 +1,49 @@
+{
+ "id": "cesto_lixo_banheiro",
+ "nome": "Lixeira de banheiro",
+ "categoria": "interior",
+ "descricao": "Lixeira de inox com pedal e tampa",
+ "cores": {
+  "principal": "#eceff1"
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.11,
+   "altura": 0.28,
+   "cor": "$principal",
+   "raioTopo": 0.12,
+   "metal": 0.5,
+   "lados": 16
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.125,
+   "altura": 0.02,
+   "pos": [
+    0,
+    0.28,
+    0
+   ],
+   "cor": "$principal",
+   "metal": 0.5,
+   "lados": 16,
+   "nome": "tampa"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.08,
+    0.015,
+    0.06
+   ],
+   "pos": [
+    0,
+    0.015,
+    0.12
+   ],
+   "cor": "#455a64",
+   "nome": "pedal"
+  }
+ ]
+}

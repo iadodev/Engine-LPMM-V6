@@ -1,0 +1,179 @@
+{
+ "id": "escada_dobravel",
+ "nome": "Escada dobrável",
+ "categoria": "interior",
+ "descricao": "Escada de alumínio dobrável, de quatro degraus",
+ "cores": {
+  "principal": "#b0bec5"
+ },
+ "variantes": {
+  "amarela": {
+   "principal": "#fbc02d"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.04,
+    1.25,
+    0.05
+   ],
+   "pos": [
+    -0.22,
+    0,
+    0.13
+   ],
+   "giro": [
+    -12,
+    0,
+    0
+   ],
+   "cor": "$principal",
+   "metal": 0.6,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.44,
+     0,
+     0
+    ]
+   },
+   "nome": "pernas"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.035,
+    1.25,
+    0.04
+   ],
+   "pos": [
+    -0.2,
+    0,
+    -0.4
+   ],
+   "giro": [
+    12,
+    0,
+    0
+   ],
+   "cor": "$principal",
+   "metal": 0.6,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.4,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.44,
+    0.03,
+    0.12
+   ],
+   "pos": [
+    0,
+    0.28,
+    0.07
+   ],
+   "cor": "#78909c",
+   "metal": 0.4,
+   "repetir": {
+    "n": 4,
+    "passo": [
+     0,
+     0.28,
+     -0.06
+    ]
+   },
+   "nome": "degraus"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.48,
+    0.04,
+    0.3
+   ],
+   "pos": [
+    0,
+    1.2,
+    -0.15
+   ],
+   "cor": "#78909c",
+   "metal": 0.4,
+   "nome": "topo"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.06,
+    0.025,
+    0.07
+   ],
+   "pos": [
+    -0.22,
+    0,
+    0.13
+   ],
+   "cor": "#263238",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.44,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.06,
+    0.025,
+    0.07
+   ],
+   "pos": [
+    -0.2,
+    0,
+    -0.4
+   ],
+   "cor": "#263238",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.4,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.02,
+    0.02,
+    0.5
+   ],
+   "pos": [
+    -0.21,
+    0.55,
+    -0.15
+   ],
+   "cor": "#90a4ae",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.42,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "maleta_ferramentas",
+ "nome": "Maleta de ferramentas",
+ "categoria": "ferramentas",
+ "descricao": "Caixa de ferramentas com alça e fechos",
+ "cores": {
+  "principal": "#e53935"
+ },
+ "variantes": {
+  "azul": {
+   "principal": "#1e88e5"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.46,
+    0.2,
+    0.22
+   ],
+   "cor": "$principal",
+   "nome": "caixa"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.47,
+    0.03,
+    0.23
+   ],
+   "pos": [
+    0,
+    0.2,
+    0
+   ],
+   "cor": "$principal",
+   "nome": "tampa"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.025,
+    0.06,
+    0.03
+   ],
+   "pos": [
+    -0.09,
+    0.22,
+    0
+   ],
+   "cor": "#212121",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.18,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.21,
+    0.03,
+    0.035
+   ],
+   "pos": [
+    0,
+    0.27,
+    0
+   ],
+   "cor": "#212121",
+   "nome": "alca"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.04,
+    0.04,
+    0.01
+   ],
+   "pos": [
+    -0.15,
+    0.14,
+    0.112
+   ],
+   "cor": "#bdbdbd",
+   "metal": 0.7,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.3,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

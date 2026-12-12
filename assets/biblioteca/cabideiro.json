@@ -1,0 +1,80 @@
+{
+ "id": "cabideiro",
+ "nome": "Cabideiro",
+ "categoria": "interior",
+ "descricao": "Cabideiro de pé com ganchos e um casaco pendurado",
+ "cores": {
+  "principal": "#5d4037"
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.2,
+   "raioTopo": 0.17,
+   "altura": 0.04,
+   "lados": 12,
+   "cor": "$principal"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.02,
+   "altura": 1.68,
+   "pos": [
+    0,
+    0.04,
+    0
+   ],
+   "cor": "$principal",
+   "nome": "haste"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.011,
+   "altura": 0.14,
+   "pos": [
+    0.05,
+    1.55,
+    0
+   ],
+   "giro": [
+    0,
+    0,
+    -55
+   ],
+   "cor": "$principal",
+   "repetir": {
+    "n": 4,
+    "passo": [
+     0,
+     0,
+     0
+    ],
+    "giro": 90
+   }
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.032,
+   "pos": [
+    0,
+    1.74,
+    0
+   ],
+   "cor": "$principal"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.13,
+   "raioTopo": 0.07,
+   "altura": 0.62,
+   "lados": 8,
+   "pos": [
+    0.15,
+    0.95,
+    0
+   ],
+   "cor": "#546e7a",
+   "nome": "casaco"
+  }
+ ]
+}

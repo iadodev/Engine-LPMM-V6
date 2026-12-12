@@ -11,7 +11,7 @@ import {
 } from '../assets/index.js';
 import { RECEITAS } from '../engine/receitas.js';
 import { MATERIAIS } from '../engine/fluxos.js';
-import { FUNDOS_NOMES, FUNDOS_V4_NOMES, FUNDOS_V5_NOMES, INTERNOS } from '../engine/fundos.js';
+import { FUNDOS_NOMES, FUNDOS_V4_NOMES, FUNDOS_V5_NOMES, FUNDOS_V7_NOMES, INTERNOS } from '../engine/fundos.js';
 import { PERFIS } from '../engine/desempenho.js';
 
 const [cmd, ...resto] = process.argv.slice(2);
@@ -32,7 +32,7 @@ function itens() {
     ...Object.entries(PRESETS).map(([id, p]) => ({ tipo: 'personagem', id, texto: `${id} ${p.role} ${p.categoria || ''}`, desc: p.role })),
     ...Object.entries(CLIPS).map(([id, c]) => ({ tipo: 'animação', id, texto: `${id} ${c.description} ${c.grupo || ''}`, desc: c.description })),
     ...Object.entries(RECEITAS).map(([id, r]) => ({ tipo: 'receita', id, texto: `${id} ${r.tema} ${r.descricao}`, desc: r.descricao })),
-    ...FUNDOS_NOMES.map((id) => ({ tipo: 'cenário', id, texto: `${id} cenario fundo ${INTERNOS.has(id) ? 'interior' : ''}`, desc: `cenário${FUNDOS_V5_NOMES.includes(id) ? ' (V5)' : FUNDOS_V4_NOMES.includes(id) ? ' (V4)' : ''}${INTERNOS.has(id) ? ', interior' : ''}: {"ambiente": {"fundo": "${id}"}}` })),
+    ...FUNDOS_NOMES.map((id) => ({ tipo: 'cenário', id, texto: `${id} cenario fundo ${INTERNOS.has(id) ? 'interior' : ''}`, desc: `cenário${FUNDOS_V7_NOMES.includes(id) ? ' (V7)' : FUNDOS_V5_NOMES.includes(id) ? ' (V5)' : FUNDOS_V4_NOMES.includes(id) ? ' (V4)' : ''}${INTERNOS.has(id) ? ', interior' : ''}: {"ambiente": {"fundo": "${id}"}}` })),
     ...Object.keys(MATERIAIS).map((id) => ({ tipo: 'fluxo', id, texto: id, desc: 'material de partícula (fluxos)' })),
   ];
 }
@@ -83,7 +83,7 @@ if (cmd === 'buscar' && termo) {
     for (const [k, [v, desc]] of Object.entries(r.params || {})) console.log(`  ${k} = ${JSON.stringify(v)}  ${desc}`);
     console.log(`  uso: "receitas": [{ "receita": "${termo}"${Object.keys(r.params || {}).length ? `, "${Object.keys(r.params)[0]}": ...` : ''} }]`);
   } else if (FUNDOS_NOMES.includes(termo)) {
-    console.log(`cenário ${termo}${FUNDOS_V5_NOMES.includes(termo) ? ' (V5: use "versao": 5)' : FUNDOS_V4_NOMES.includes(termo) ? ' (V4: use "versao": 4)' : ''}${INTERNOS.has(termo) ? ' · interior (corte casa de bonecas)' : ''}`);
+    console.log(`cenário ${termo}${FUNDOS_V7_NOMES.includes(termo) ? ' (V7: use "versao": 7)' : FUNDOS_V5_NOMES.includes(termo) ? ' (V5: use "versao": 5)' : FUNDOS_V4_NOMES.includes(termo) ? ' (V4: use "versao": 4)' : ''}${INTERNOS.has(termo) ? ' · interior (corte casa de bonecas)' : ''}`);
     console.log(`  uso: "ambiente": {"fundo": "${termo}", "variacao": 0}  · vida automática, detalhe e horário funcionam aqui`);
   } else if (termo === 'expressoes') console.log(Object.keys(EXPRESSIONS).join(', '));
   else if (termo === 'perfis') for (const [k, p] of Object.entries(PERFIS)) console.log(`${k}: qualidade ${p.qualidade}, sombra ${p.sombraMapa}, partículas ×${p.particulas}, vida ×${p.vida}, detalhe ×${p.detalhe}${p.profundidade ? ', profundidade de campo' : ''}`);
@@ -99,7 +99,7 @@ if (cmd === 'buscar' && termo) {
   } else if (a === 'pecas') {
     console.log(`cabelos (hair.style): ${HAIR_STYLES.join(', ')}\nchapéus (hat.type): ${HAT_TYPES.join(', ')}\nroupa (top.type): ${TOP_TYPES.join(', ')} · top.detail (cor) · top.tie (gravata)\nbaixo (bottom.type): pants, shorts, skirt, saia_longa\ncalçado (calcado): ${SHOE_TYPES.join(', ')}\nacessórios (acessorios): ${ACCESSORIES.join(', ')}\nna mão (held.R / held.L): ${HELD_ITEMS.filter((h) => h !== 'none').join(', ')}\npessoa: profissao ${PROFISSOES_NOMES.join(', ')} · contexto ${CONTEXTOS_NOMES.join(', ')}`);
   } else if (a === 'expressoes') console.log(Object.keys(EXPRESSIONS).join(', '));
-  else if (a === 'cenarios') console.log(FUNDOS_NOMES.map((f) => `${f}${FUNDOS_V5_NOMES.includes(f) ? ' (V5)' : FUNDOS_V4_NOMES.includes(f) ? ' (V4)' : ''}${INTERNOS.has(f) ? ' [interior]' : ''}`).join(', '));
+  else if (a === 'cenarios') console.log(FUNDOS_NOMES.map((f) => `${f}${FUNDOS_V7_NOMES.includes(f) ? ' (V7)' : FUNDOS_V5_NOMES.includes(f) ? ' (V5)' : FUNDOS_V4_NOMES.includes(f) ? ' (V4)' : ''}${INTERNOS.has(f) ? ' [interior]' : ''}`).join(', '));
   else if (a === 'familias') { const fams = [...new Set(Object.values(SCENERY).map((d) => d.familia).filter(Boolean))]; if (!b) console.log(fams.map((f) => `${f} (${Object.values(SCENERY).filter((d) => d.familia === f).length})`).join(', ')); else console.log(Object.keys(SCENERY).filter((id) => SCENERY[id].familia === b).join(', ') || `Famílias: ${fams.join(', ')}`); }
   else if (a === 'receitas') for (const [id, r] of Object.entries(RECEITAS)) console.log(`${id}: ${curto(r.descricao, 90)}`);
   else {

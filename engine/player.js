@@ -13,6 +13,8 @@ import { criarFundos, CHAO, INTERNOS } from './fundos.js';
 import { definirVento } from './vegetacao.js';
 import { construirCena, atualizarCena, trajeto, resolverPonto } from './cena.js';
 import { criarCameraEm } from './camera.js';
+import { aplicarSubmerso } from './submerso.js';
+import { carregarImagens, imagensDoStoryboard, definirPastaProjeto } from './imagens.js';
 import { criarSobreposicoes } from './sobreposicao.js';
 import { criarEfeitos } from './efeitos.js';
 import { prepararStoryboard } from './padroes.js';
@@ -54,6 +56,11 @@ const textosArq = {};
 for (const n of arquivosCitados(bruto)) { const r = await fetch(`/${projeto}/${n}`, { cache: 'no-store' }); if (r.ok) textosArq[n] = await r.text(); }
 const { sb } = prepararStoryboard(bruto, { frases, palavras, canal, lerArquivo: (n) => textosArq[n] ?? null });
 window.__storyboard = sb;
+// V7: imagens PNG (rachaduras da engine e as do projeto) carregadas antes do primeiro quadro
+if (sb.versao >= 7) {
+  definirPastaProjeto(new URL(`/${projeto}/`, location.href));
+  await carregarImagens(imagensDoStoryboard(sb));
+}
 
 // ---------- palco ----------
 const W = Number(q.get('w')) || sb.formato.largura;
@@ -107,7 +114,7 @@ const cameraEm = criarCameraEm({ aspecto: W / H, cenaAnterior: (c) => { const a 
   posicionar: (a, t) => { if (a._tPos === t) return; const v = ctx.vento; ctx.vento = false; atualizarCena(a, t, palavras, true); ctx.vento = v; a._tPos = t; } });
 const ctx = { scene, cameraEm, cenas: sb.cenas, visual: sb.visual || {}, layoutAtual: () => fundos.rotasAtuais(), versao: sb.versao, perfil, lotes, fundoDe: (d) => ({ ...(sb.ambiente || {}), ...(d.ambiente || {}) }).fundo,
   ambienteDe: (d) => ({ ...(sb.ambiente || {}), ...(d.ambiente || {}) }), // V6.1: buraco na física
-  aspecto: W / H, dimAtual: () => fundos.dimAtual(), ehInterno: (f) => INTERNOS.has(f), nivel: () => window.__desempenho?.gerente?.nivel ?? 0, noiteAtual: () => noiteAgora };
+  aspecto: W / H, dimAtual: () => fundos.dimAtual(), pegadasAtuais: () => fundos.pegadasAtuais(), ehInterno: (f) => INTERNOS.has(f), nivel: () => window.__desempenho?.gerente?.nivel ?? 0, noiteAtual: () => noiteAgora };
 let noiteAgora = 0;
 const sobre = criarSobreposicoes({ W, H, sb, camera });
 const efeitos = criarEfeitos({ W, H, palco, canvas, fx, raiz: raizCamadas });
@@ -234,7 +241,7 @@ function aplicarAmbiente(cena) {
   if (chave === ambAtual) return;
   ambAtual = chave;
   setEnvironmentTime(scene, env, horario);
-  ambInfo = fundos.aplicar(env, { fundo, chao: amb.chao, clima, horario, nuvens: amb.nuvens, sol: amb.sol, v3, v4, v5: sb.versao >= 5, horizonte: amb.horizonte, v6: sb.versao >= 6, corte: amb.corte, buraco: amb.buraco, povoado: amb.povoado, raios: amb.raios, variacao: amb.variacao || 0, vegetacao: (cena.def.vida?.vegetacao ?? 1) * (v4 && perfil ? perfil.vegetacao : 1) });
+  ambInfo = fundos.aplicar(env, { fundo, chao: amb.chao, clima, horario, nuvens: amb.nuvens, sol: amb.sol, v3, v4, v5: sb.versao >= 5, horizonte: amb.horizonte, v6: sb.versao >= 6, v7: sb.versao >= 7, corte: amb.corte, buraco: amb.buraco, povoado: amb.povoado, raios: amb.raios, variacao: amb.variacao || 0, vegetacao: (cena.def.vida?.vegetacao ?? 1) * (v4 && perfil ? perfil.vegetacao : 1) });
   elevSol = ELEV[horario] ?? 1;
   fundos.noite(horario === 'noite' ? 1 : 0);
   noiteAgora = horario === 'noite' ? 1 : 0;
@@ -294,6 +301,7 @@ window.renderAt = (tReal) => {
   env.sun.shadow.camera.updateProjectionMatrix();
   if (ambInfo?.clima !== 'neblina') scene.fog.far = Math.max(520, distCam * 6);
   fundos.atualizar(t, cam.pos, cam.look, ambInfo);
+  if (sb.versao >= 7) aplicarSubmerso(scene, cena, cam.pos); // V7: câmera debaixo d'água
   camera.updateMatrixWorld();
 
   // camadas 2D e efeitos

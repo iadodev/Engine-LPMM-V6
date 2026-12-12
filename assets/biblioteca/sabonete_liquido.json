@@ -1,0 +1,61 @@
+{
+ "id": "sabonete_liquido",
+ "nome": "Sabonete líquido",
+ "categoria": "interior",
+ "descricao": "Frasco de sabonete líquido com válvula de apertar",
+ "cores": {
+  "principal": "#f48fb1"
+ },
+ "variantes": {
+  "verde": {
+   "principal": "#a5d6a7"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.035,
+   "altura": 0.13,
+   "cor": "$principal",
+   "lados": 14,
+   "nome": "frasco"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.012,
+   "altura": 0.035,
+   "pos": [
+    0,
+    0.13,
+    0
+   ],
+   "cor": "#fafafa"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.02,
+   "altura": 0.015,
+   "pos": [
+    0,
+    0.16,
+    0
+   ],
+   "cor": "#fafafa",
+   "nome": "valvula"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.012,
+    0.012,
+    0.05
+   ],
+   "pos": [
+    0,
+    0.16,
+    0.025
+   ],
+   "cor": "#fafafa"
+  }
+ ]
+}

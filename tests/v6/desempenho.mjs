@@ -103,7 +103,7 @@ export async function testarDesempenhoV6() {
   return falhas;
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const f = await testarDesempenhoV6();
   console.log(f.length ? `FALHOU (${f.length}):\n- ${f.join('\n- ')}` : 'desempenho V6: ok');
   process.exit(f.length ? 1 : 0);

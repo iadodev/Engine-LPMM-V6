@@ -30,6 +30,9 @@ import './v5_pd_maquinas.js';
 import './v5_pd_corpo.js';
 import './v5_familias.js';
 import './v6_plateia.js';
+// V7
+import './v7_explicativos.js';
+import './v7_biblioteca.js'; // V7: objetos que vídeos criaram (assets/biblioteca)
 
 export {
   SCENERY, CATEGORIES, PAL, SKIES, makeScenery, setProgress, updateScenery, rollWheels, sceneryBox, setupEnvironment,

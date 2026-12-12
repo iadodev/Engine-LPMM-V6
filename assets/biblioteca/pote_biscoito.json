@@ -1,0 +1,63 @@
+{
+ "id": "pote_biscoito",
+ "nome": "Pote de biscoitos",
+ "categoria": "alimentos",
+ "descricao": "Pote de vidro com tampa e biscoitos dentro",
+ "cores": {
+  "principal": "#d84315"
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.035,
+   "altura": 0.012,
+   "pos": [
+    0,
+    0.005,
+    0
+   ],
+   "cor": "#c68642",
+   "repetir": {
+    "n": 6,
+    "passo": [
+     0.004,
+     0.022,
+     0.003
+    ],
+    "giro": 47
+   },
+   "nome": "biscoitos"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.07,
+   "altura": 0.16,
+   "cor": "#e0f7fa",
+   "opacidade": 0.45,
+   "lados": 16
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.075,
+   "altura": 0.025,
+   "pos": [
+    0,
+    0.16,
+    0
+   ],
+   "cor": "$principal",
+   "lados": 16,
+   "nome": "tampa"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.016,
+   "pos": [
+    0,
+    0.19,
+    0
+   ],
+   "cor": "$principal"
+  }
+ ]
+}

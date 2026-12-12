@@ -13,6 +13,10 @@
 //  - "capitulo": true → flash; "ritmo": "continuo" → câmera desliza entre cenas sem corte seco.
 //  - créditos do canal (marca d'água e cartão final) a partir de config/canal.json.
 
+import { expandirReacoes } from './reacoes.js';
+import { aplicarEstiloV7 } from './estilo_v7.js';
+import { ajustarFluxosNoCano } from './fluxo_cano.js';
+import { registrarObjetoNovo } from '../assets/scenery/objetos_novos.js';
 import { aplicarContexto } from './contexto.js';
 import { aplicarDiretor, normalizarElenco } from './diretor.js';
 import { VIDA_PADRAO } from './vida.js';
@@ -20,6 +24,7 @@ import { RECEITAS } from './receitas.js';
 import { expandirV5 } from './geradores.js';
 import { expandirPorDentro, marcarCamerasManuais } from './por_dentro_sb.js';
 const DETALHE_PADRAO = 0.6; // igual a engine/detalhes.js (aqui sem Three.js)
+const DETALHE_V7 = 1; const DETALHE_MIN_V7 = 0.8; // V7: todo cenário é detalhado
 
 const TEMPO = new Set(['de', 'ate', 'em', 'aparece', 'some', 'inicio', 'fim', 'solta', 'pega']);
 const CHAVES_T = new Set(['etapa', 'giro', 'escala', 'cor', 'brilho', 'opacidade', 'pos', 'valor', 'nivel', 'crescer', 'murchar', 'explodir', 'montagem', 'raiox', 'intensidade', 'chaves', 'expressoes', 'dentro', 'funcionar', 'camadas', 'destacar']);
@@ -212,6 +217,10 @@ export function prepararStoryboard(entrada, { frases = [], palavras = [], canal 
   sb.ambiente ||= {};
   sb.legendas = { destaques: sb.versao >= 2, ...(sb.legendas || {}) };
   sb.cenas ||= [];
+  // V7: objetos que a biblioteca não tinha, descritos em peças no próprio storyboard (viram assets comuns)
+  if (sb.versao >= 7 && Array.isArray(sb.objetosNovos)) {
+    for (const d of sb.objetosNovos) { try { registrarObjetoNovo(d, 'video'); } catch { /* o validador mostra o erro de cada peça */ } }
+  }
   // V5: geradores, membros, rótulos em lote, grupos e câmera curta viram itens comuns (engine/geradores.js)
   if (sb.versao >= 5) expandirV5(sb, { lerArquivo, avisos });
   if (!frases.length && palavras.length) frases = frasesDePalavras(palavras);
@@ -232,6 +241,8 @@ export function prepararStoryboard(entrada, { frases = [], palavras = [], canal 
   }
   if (!sb.cenas.length) sb.cenas.push({});
   tempoDasCenas(sb.cenas, frases, sb.duracao);
+  // V7: cenário escolhido à mão na cena não é trocado pelo "lugar do objeto" do diretor
+  if (sb.versao >= 7) for (const c of sb.cenas) if (c.ambiente?.fundo) c._fundoMao = true;
   // V3: lê a fala/nota de cada cena e escolhe cenário, horário e (se vazia) um protagonista
   if (sb.versao >= 3 && sb.contexto !== false) {
     const fr = (n) => frases.find((f) => f.n === n) || frases[n - 1];
@@ -261,6 +272,7 @@ export function prepararStoryboard(entrada, { frases = [], palavras = [], canal 
     if (sb.versao >= 5) marcarCamerasManuais(sb);
     sb.diretorAplicado = aplicarDiretor(sb, { textoDaCena, palavras, mundo, elenco });
   }
+  for (const c of sb.cenas) delete c._fundoMao;
 
   let fixos = []; // itens com "permanece": true das cenas anteriores
   sb.cenas.forEach((c, i) => {
@@ -287,6 +299,10 @@ export function prepararStoryboard(entrada, { frases = [], palavras = [], canal 
     }
     // V5: verbos "por dentro" (rótulos na palavra, fluxos internos, mergulho da câmera, passos, escala)
     if (sb.versao >= 5) expandirPorDentro(c, { palavras, avisos });
+    // V7: reações do personagem (choque, afundar, cair, lancado, soterrado, escorregar) viram clip + partículas + tremor + som
+    if (sb.versao >= 7) avisos.push(...expandirReacoes(c));
+    // V7: fluxo que corre num cano fica dentro do cano (gotas e dispersão no raio do cano; tubo opaco vira corte)
+    if (sb.versao >= 7) avisos.push(...ajustarFluxosNoCano(c));
     // padrões de entidades
     for (const p of c.personagens || []) for (const a of p.acoes || []) { a.de ??= c.inicio; a.ate ??= c.fim; }
     for (const e of [...(c.objetos || []), ...(c.personagens || [])]) {
@@ -303,7 +319,10 @@ export function prepararStoryboard(entrada, { frases = [], palavras = [], canal 
     }
     if (c.vida === false) delete c.vida;
     // V4: detalhamento automático (número 0..1.5; false desliga). A cena vence o vídeo.
-    if (sb.versao >= 4) { const d = c.detalhe ?? sb.detalhe ?? DETALHE_PADRAO; if (d === false || !(Number(d) > 0)) delete c.detalhe; else c.detalhe = Math.min(1.5, Number(d)); }
+    if (sb.versao >= 7) { // V7: todo cenário é detalhado (padrão 1, mínimo 0.8)
+      const d = c.detalhe ?? sb.detalhe ?? DETALHE_V7;
+      c.detalhe = Math.min(1.5, Math.max(DETALHE_MIN_V7, Number(d) || 0));
+    } else if (sb.versao >= 4) { const d = c.detalhe ?? sb.detalhe ?? DETALHE_PADRAO; if (d === false || !(Number(d) > 0)) delete c.detalhe; else c.detalhe = Math.min(1.5, Number(d)); }
     if (c.capitulo && !c.transicao) c.transicao = 'flash';
     if (sb.ritmo === 'continuo' && !c.transicao && i > 0) c.transicao = 'continua';
     // "continua" só faz sentido dentro do mesmo cenário: entre mundos diferentes a câmera atravessaria tudo
@@ -322,6 +341,10 @@ export function prepararStoryboard(entrada, { frases = [], palavras = [], canal 
     for (const o of c.objetos || []) delete o._mundo;
     for (const p of c.personagens || []) delete p._mundo;
   });
+
+  // V7: palavra-chave da legenda pelo sentido, chamada "comente", setas de força e rótulos em pílula
+  // sem voz ainda: as palavras saem do texto das frases (só para achar os termos da legenda)
+  if (sb.versao >= 7) aplicarEstiloV7(sb, { palavras: palavras.length ? palavras : frases.flatMap((f) => String(f.texto || '').split(/\s+/).filter(Boolean).map((palavra) => ({ palavra }))) });
 
   // créditos do canal (marca d'água discreta + cartão final "seguir")
   const handle = sb.creditos?.handle || canal?.handle || (canal?.nome ? `@${String(canal.nome).replace(/\s+/g, '')}` : null);

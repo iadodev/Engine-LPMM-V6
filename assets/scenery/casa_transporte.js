@@ -1,7 +1,8 @@
 // Casa por dentro, transporte, tecnologia e energia.
 
 import * as THREE from 'three';
-import { register, bx, cyl, ball, mesh, wheel, rbox, cylinder, sphere } from './kit.js';
+import { register, bx, cyl, ball, mesh, wheel, rbox, cylinder, sphere, mat } from './kit.js';
+import { montarCano } from './cano_geo.js';
 import { placaTexto } from './texto.js';
 
 const TAU = Math.PI * 2;
@@ -253,7 +254,7 @@ register('quadro_luz', {
 });
 register('casa_corte', {
   category: 'interior', label: 'Casa em corte (casa de bonecas)', description: 'Casa aberta na frente com 4 cômodos (sala, cozinha, quarto, banheiro), escada, canos azuis e fios amarelos à mostra. Ótima para "por dentro da casa".',
-  params: { canos: [true, 'mostra canos de água'], fios: [true, 'mostra fios elétricos'] }, variants: { limpa: { canos: false, fios: false } },
+  params: { canos: [true, 'mostra canos de água'], fios: [true, 'mostra fios elétricos'], canoReal: [false, 'canos e fios contínuos com curvas (a V7 liga sozinha)'] }, variants: { limpa: { canos: false, fios: false } },
   make(g, p) {
     const W = 8; const D = 5; const H = 3;
     bx(g, '#bdbdbd', W, 0.2, D, 0, 0, 0, 0.02);
@@ -276,7 +277,7 @@ register('casa_corte', {
     bx(g, '#90caf9', 1.6, 0.5, 2, -W / 4, H + 0.42, -1.0, 0.05);
     cyl(g, '#fafafa', 0.17, 0.12, 0.4, W / 4 - 0.8, H + 0.42, -1.6, 10); bx(g, '#fafafa', 0.9, 0.5, 0.6, W / 4 + 0.9, H + 0.42, -1.8, 0.05);
     for (let i = 0; i < 8; i++) bx(g, '#8d6e63', 1, 0.15, 0.35, 0.6, 0.2 + i * (H / 8), D / 2 - 0.4 - i * 0.35, 0.01);
-    const tubo = (pts, cor, r) => { for (let i = 1; i < pts.length; i++) { const a = new THREE.Vector3(...pts[i - 1]); const b = new THREE.Vector3(...pts[i]); const d = b.clone().sub(a); const m = mesh(cylinder(r, r, d.length(), 6), cor, { parent: g }); m.position.copy(a).add(b).multiplyScalar(0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); } };
+    const tubo = p.canoReal ? (pts, cor, r) => montarCano(g, { pontos: pts, raio: r, cor, conexoes: r >= 0.04 }, mat) : (pts, cor, r) => { for (let i = 1; i < pts.length; i++) { const a = new THREE.Vector3(...pts[i - 1]); const b = new THREE.Vector3(...pts[i]); const d = b.clone().sub(a); const m = mesh(cylinder(r, r, d.length(), 6), cor, { parent: g }); m.position.copy(a).add(b).multiplyScalar(0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); } };
     if (p.canos) { tubo([[W / 2 - 0.3, H * 2 + 0.6, -D / 2 + 0.2], [W / 2 - 0.3, 0.4, -D / 2 + 0.2], [W / 4 - 0.4, 0.4, -D / 2 + 0.2], [W / 4 - 0.4, 1.0, -D / 2 + 0.2]], '#1e88e5', 0.05); tubo([[W / 2 - 0.3, H + 0.6, -D / 2 + 0.2], [W / 4 + 0.9, H + 0.6, -D / 2 + 0.2]], '#1e88e5', 0.05); }
     if (p.fios) { tubo([[-W / 2 + 0.3, H * 2 + 0.1, -D / 2 + 0.15], [-W / 2 + 0.3, 1.2, -D / 2 + 0.15], [-W / 4, 1.2, -D / 2 + 0.15]], '#fdd835', 0.025); tubo([[-W / 2 + 0.3, H * 2, -D / 2 + 0.15], [W / 4, H * 2, -D / 2 + 0.15]], '#fdd835', 0.025); }
   },

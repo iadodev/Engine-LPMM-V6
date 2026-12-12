@@ -1,0 +1,133 @@
+{
+ "id": "cadeira_praia",
+ "nome": "Cadeira de praia",
+ "categoria": "objetos",
+ "descricao": "Cadeira de praia listrada com armação de alumínio",
+ "cores": {
+  "principal": "#29b6f6"
+ },
+ "variantes": {
+  "vermelha": {
+   "principal": "#ef5350"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.012,
+   "altura": 0.26,
+   "pos": [
+    -0.25,
+    0,
+    0.18
+   ],
+   "cor": "#bdbdbd",
+   "metal": 0.6,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.012,
+   "altura": 0.26,
+   "pos": [
+    -0.25,
+    0,
+    -0.2
+   ],
+   "cor": "#bdbdbd",
+   "metal": 0.6,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.5,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.5,
+    0.03,
+    0.42
+   ],
+   "pos": [
+    0,
+    0.25,
+    0
+   ],
+   "cor": "$principal",
+   "nome": "assento"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.5,
+    0.62,
+    0.03
+   ],
+   "pos": [
+    0,
+    0.25,
+    -0.21
+   ],
+   "cor": "$principal",
+   "giro": [
+    -25,
+    0,
+    0
+   ],
+   "nome": "encosto"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.502,
+    0.08,
+    0.032
+   ],
+   "pos": [
+    0,
+    0.4,
+    -0.28
+   ],
+   "cor": "#ffffff",
+   "giro": [
+    -25,
+    0,
+    0
+   ]
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.04,
+    0.03,
+    0.4
+   ],
+   "pos": [
+    -0.25,
+    0.42,
+    0
+   ],
+   "cor": "#bdbdbd",
+   "metal": 0.6,
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.5,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

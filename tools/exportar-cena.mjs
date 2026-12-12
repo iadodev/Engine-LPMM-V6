@@ -68,7 +68,9 @@ import { Canvas2D, fontesUsadas } from './canvas2d.mjs';
 import { criarCamada2D, tempoVisualEfeitos, anguloDeslize } from './camada2d.mjs';
 import { closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, rmSync, writeFileSync, writeSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import * as fsNode from 'node:fs';
+import * as zlibNode from 'node:zlib';
 
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const inicioProcesso = performance.now(); // fases no console, fora do pacote
@@ -93,6 +95,10 @@ const { prepararStoryboard } = await import('../engine/padroes.js');
 const { construirCena, atualizarCena, trajeto, resolverPonto } = await import('../engine/cena.js');
 const { sincronizarInstancias } = await import('../engine/lotes.js');
 const { criarCameraEm } = await import('../engine/camera.js');
+const { aplicarSubmerso } = await import('../engine/submerso.js');
+// V7: imagens PNG (rachaduras) lidas do disco na hora em que a textura é criada
+const { usarLeituraNode, definirPastaProjeto } = await import('../engine/imagens.js');
+usarLeituraNode(fsNode, zlibNode);
 const { criarFundos, CHAO, INTERNOS } = await import('../engine/fundos.js');
 const { definirVento, uniformesVentoV6 } = await import('../engine/vegetacao.js');
 const { arquivosCitados } = await import('../engine/geradores.js');
@@ -123,6 +129,7 @@ if (!modoTrilhas && (!tempos.length || tempos.some((t) => !Number.isFinite(t))))
 const saida = valorArg('--saida');
 if (!saida) uso();
 const dirProjeto = resolve(RAIZ, pastaProjeto);
+definirPastaProjeto(pathToFileURL(dirProjeto + '/'));
 
 // ---------- storyboard (mesma leitura do player, trocando fetch por disco) ----------
 const lerJSON = (caminho, opcional = false) => {
@@ -221,7 +228,7 @@ const ctx = {
   cenas: sb.cenas, // V6.12: física que continua entre cenas (igual ao player)
   fundoDe: (d) => ({ ...(sb.ambiente || {}), ...(d.ambiente || {}) }).fundo,
   ambienteDe: (d) => ({ ...(sb.ambiente || {}), ...(d.ambiente || {}) }), // V6.1: buraco na física
-  aspecto: W / H, dimAtual: () => fundos.dimAtual(), ehInterno: (f) => INTERNOS.has(f), nivel: () => 0, noiteAtual: () => noiteAgora,
+  aspecto: W / H, dimAtual: () => fundos.dimAtual(), pegadasAtuais: () => fundos.pegadasAtuais(), ehInterno: (f) => INTERNOS.has(f), nivel: () => 0, noiteAtual: () => noiteAgora,
 };
 function garantir(c) {
   if (c.pronta) return c;
@@ -339,7 +346,7 @@ function aplicarAmbiente(cena) {
   if (chave === ambAtual) return { horario, clima, fundo };
   ambAtual = chave;
   setEnvironmentTime(scene, env, horario);
-  ambInfo = fundos.aplicar(env, { fundo, chao: amb.chao, clima, horario, nuvens: amb.nuvens, sol: amb.sol, v3, v4, v5: sb.versao >= 5, horizonte: amb.horizonte, v6: sb.versao >= 6, corte: amb.corte, buraco: amb.buraco, povoado: amb.povoado, raios: amb.raios, variacao: amb.variacao || 0, vegetacao: (cena.def.vida?.vegetacao ?? 1) * (v4 && perfil ? perfil.vegetacao : 1) });
+  ambInfo = fundos.aplicar(env, { fundo, chao: amb.chao, clima, horario, nuvens: amb.nuvens, sol: amb.sol, v3, v4, v5: sb.versao >= 5, horizonte: amb.horizonte, v6: sb.versao >= 6, v7: sb.versao >= 7, corte: amb.corte, buraco: amb.buraco, povoado: amb.povoado, raios: amb.raios, variacao: amb.variacao || 0, vegetacao: (cena.def.vida?.vegetacao ?? 1) * (v4 && perfil ? perfil.vegetacao : 1) });
   fundos.noite(horario === 'noite' ? 1 : 0);
   noiteAgora = horario === 'noite' ? 1 : 0;
   const horiz = ambInfo.ceu[1];
@@ -846,6 +853,7 @@ function prepararQuadro(tReal) {
   env.sun.shadow.camera.updateProjectionMatrix();
   if (ambInfo?.clima !== 'neblina') scene.fog.far = Math.max(520, distCam * 6);
   fundos.atualizar(t, cam.pos, cam.look, ambInfo);
+  if (sb.versao >= 7) aplicarSubmerso(scene, cena, cam.pos); // V7: câmera debaixo d'água
   // etapa 11: escrita na resolução cheia do canvas (o render JS só reduz
   // placa longe da câmera; o pacote guarda o desenho cheio, determinístico)
   for (const es of cena.escritas || []) es.resolucao(camera, H, true);

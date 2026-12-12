@@ -1,0 +1,145 @@
+{
+ "id": "penteadeira",
+ "nome": "Penteadeira",
+ "categoria": "interior",
+ "descricao": "Penteadeira com gavetas, espelho redondo e perfumes",
+ "cores": {
+  "principal": "#f5f5f5"
+ },
+ "variantes": {
+  "madeira": {
+   "principal": "#a1887f"
+  },
+  "rosa": {
+   "principal": "#f8bbd0"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    1.1,
+    0.75,
+    0.45
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.3,
+    0.2,
+    0.01
+   ],
+   "pos": [
+    -0.35,
+    0.45,
+    0.226
+   ],
+   "cor": "#e0e0e0",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.7,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.015,
+   "pos": [
+    -0.35,
+    0.55,
+    0.235
+   ],
+   "cor": "#bdbdbd",
+   "repetir": {
+    "n": 2,
+    "passo": [
+     0.7,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.08,
+    0.12,
+    0.03
+   ],
+   "pos": [
+    0,
+    0.75,
+    -0.19
+   ],
+   "cor": "$principal"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.4,
+   "altura": 0.03,
+   "pos": [
+    0,
+    1.25,
+    -0.2
+   ],
+   "cor": "$principal",
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "lados": 24
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.36,
+   "altura": 0.01,
+   "pos": [
+    0,
+    1.25,
+    -0.17
+   ],
+   "cor": "#b3e5fc",
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "lados": 24,
+   "metal": 0.8,
+   "nome": "espelho"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.03,
+   "altura": 0.1,
+   "pos": [
+    0.35,
+    0.75,
+    0.05
+   ],
+   "cor": "#f48fb1",
+   "opacidade": 0.75,
+   "nome": "perfumes"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.025,
+   "altura": 0.08,
+   "pos": [
+    0.43,
+    0.75,
+    -0.03
+   ],
+   "cor": "#ce93d8",
+   "opacidade": 0.75,
+   "nome": "perfumes"
+  }
+ ]
+}

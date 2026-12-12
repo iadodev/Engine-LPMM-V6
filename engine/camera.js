@@ -75,6 +75,27 @@ function grupoEnt(cena, ids, t) {
   return { tipo: 'objeto', tamanho: [s.x, s.y, s.z], baseY: 0, yaw0: 0, _p: { x: m.x, y: box.min.y, z: m.z } };
 }
 
+// V7: distância para a caixa (sx, sy, sz, girada por yaw) caber na tela vista de (ang, elev), com folga.
+// Mede cada canto na direção da câmera: o que está mais perto da câmera ocupa mais (perspectiva).
+function distCaixa({ sx, sy, sz, yaw }, ang, elev, fovV, fovH, folga) {
+  const tH = Math.tan(fovH / 2); const tV = Math.tan(fovV / 2);
+  const ce = Math.cos(elev); const se = Math.sin(elev);
+  const dir = [Math.sin(ang) * ce, se, Math.cos(ang) * ce]; // do alvo para a câmera
+  const dirX = [Math.cos(ang), 0, -Math.sin(ang)];
+  const dirY = [-Math.sin(ang) * se, ce, -Math.cos(ang) * se];
+  const cy = Math.cos(yaw); const sy0 = Math.sin(yaw);
+  let d = 0.5;
+  for (const ix of [-1, 1]) for (const iy of [-1, 1]) for (const iz of [-1, 1]) {
+    const lx = (ix * sx) / 2; const lz = (iz * sz) / 2;
+    const o = [lx * cy + lz * sy0, (iy * sy) / 2, -lx * sy0 + lz * cy];
+    const x = o[0] * dirX[0] + o[2] * dirX[2];
+    const y = o[0] * dirY[0] + o[1] * dirY[1] + o[2] * dirY[2];
+    const z = o[0] * dir[0] + o[1] * dir[1] + o[2] * dir[2];
+    d = Math.max(d, (Math.abs(x) * folga) / tH + z, (Math.abs(y) * folga) / tV + z);
+  }
+  return d;
+}
+
 function enquadrar(cena, c, t, prog, aspecto) {
   const ent = c.alvos ? grupoEnt(cena, c.alvos, t) : cena.ents[c.alvo];
   if (!ent) throw new Error(`Câmera: alvo "${c.alvo}" não existe na cena de ${cena.def.inicio}s.`);
@@ -85,9 +106,13 @@ function enquadrar(cena, c, t, prog, aspecto) {
   let R;
   let dx = 0;
   let dz = 0;
+  const v7 = (cena.ctx?.versao ?? 0) >= 7;
+  let caixa7 = null; // V7: objeto/grupo enquadrado pelo tamanho que ele ocupa NA TELA (não pela maior medida)
   if (ent.tipo === 'personagem') {
     const s = ent.escala;
-    const [a, b] = { geral: [0.95, 1.5], medio: [1.25, 0.85], close: [1.5, 0.45], topo: [0.9, 1.5], detalhe: [1.55, 0.3] }[plano] || [1.25, 0.85];
+    // V7: plano médio e close mais perto (o personagem ocupa ~metade da altura da tela no vertical)
+    const tab = v7 ? { geral: [0.95, 1.5], medio: [1.15, 0.6], close: [1.45, 0.36], topo: [0.9, 1.5], detalhe: [1.55, 0.26] } : { geral: [0.95, 1.5], medio: [1.25, 0.85], close: [1.5, 0.45], topo: [0.9, 1.5], detalhe: [1.55, 0.3] };
+    const [a, b] = tab[plano] || tab.medio;
     cy = p.y + s * a;
     R = s * b;
   } else {
@@ -104,6 +129,7 @@ function enquadrar(cena, c, t, prog, aspecto) {
     }
     const m = Math.max(sx, sy, sz) / 2;
     R = m * ({ geral: 1.15, medio: 0.8, close: 0.5, topo: 1.2, detalhe: 0.32 }[plano] || 0.9);
+    if (v7) caixa7 = { sx, sy, sz, yaw: c.alvos ? 0 : (ent.yaw0 || 0) };
   }
   const off = ent.obj?.userData.offsetAncora?.(); // parte móvel (ex.: foguete subindo): a câmera acompanha
   if (off) cy += off[1] * (ent.escala || 1);
@@ -111,10 +137,33 @@ function enquadrar(cena, c, t, prog, aspecto) {
   const fovH = 2 * Math.atan(Math.tan(fovV / 2) * aspecto);
   let dist = R / Math.tan(Math.min(fovV, fovH) / 2);
   const [ap0, ap1] = Array.isArray(c.aproxima) ? c.aproxima : [1, c.aproxima ?? 1]; // V5: [início, fim]
-  dist *= lerp(ap0, ap1, smooth(prog));
   const yawBase = c.seguirGiro ? yawDe(cena, ent, t) : ent.yaw0;
-  const ang = ((c.angulo || 0) + (c.deriva || 0) * prog) * DEG + yawBase;
+  let angGraus = c.angulo || 0;
   const elev = (c.elevacao ?? (plano === 'topo' ? 70 : plano === 'close' || plano === 'detalhe' ? 5 : plano === 'medio' ? 10 : 16)) * DEG;
+  if (caixa7) {
+    const folga = { geral: 1.18, medio: 1.04, close: 0.86, topo: 1.18, detalhe: 0.78 }[plano] || 1.04;
+    const medir = (angRad) => distCaixa(caixa7, angRad, elev, fovV, fovH, folga);
+    // V7 "anguloAuto": gira a câmera (±45°) até o grupo ocupar mais a tela, sem um alvo esconder o outro
+    if (c.anguloAuto && c.alvos?.length >= 2) {
+      const cs = c.alvos.map((id) => cena.ents[id]).filter(Boolean).map((e) => ({ p: trajeto(e, cena.def.inicio ?? t), l: Math.max(e.tamanho[0], e.tamanho[2]) / 2 }));
+      let melhor = null;
+      for (let da = -45; da <= 45; da += 5) {
+        const a0 = (angGraus + da) * DEG + yawBase;
+        const rx = Math.cos(a0); const rz = -Math.sin(a0);
+        let ok = true;
+        for (let i = 0; i < cs.length && ok; i++) for (let j = i + 1; j < cs.length; j++) {
+          const sep = Math.abs((cs[i].p.x - cs[j].p.x) * rx + (cs[i].p.z - cs[j].p.z) * rz);
+          if (sep < 0.55 * Math.min(cs[i].l + cs[j].l, 2 * Math.min(cs[i].l, cs[j].l) + 0.6)) { ok = false; break; }
+        }
+        const d = medir(a0) * (1 + Math.abs(da) / 400); // empate: fica perto do ângulo pedido
+        if (ok && (!melhor || d < melhor.d)) melhor = { d, da };
+      }
+      if (melhor) angGraus += melhor.da;
+    }
+    dist = medir((angGraus + (c.deriva || 0) * prog) * DEG + yawBase);
+  }
+  dist *= lerp(ap0, ap1, smooth(prog));
+  const ang = (angGraus + (c.deriva || 0) * prog) * DEG + yawBase;
   const look = new THREE.Vector3(p.x + dx, cy, p.z + dz);
   if (c.olhaDesloca) look.add(new THREE.Vector3(...c.olhaDesloca));
   // V5: "subir" (fração da altura da tela) põe o objeto acima da legenda sem mudar o tamanho dele

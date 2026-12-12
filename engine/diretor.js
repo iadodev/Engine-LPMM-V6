@@ -9,6 +9,8 @@
 
 import * as THREE from 'three';
 import { SCENERY, CLIPS, PRESETS, makeScenery, sceneryBox } from '../assets/index.js';
+import { DIM_V5 } from './interiores_v5.js';
+import { DIM_V7 } from './interiores_v7.js';
 
 // tamanho real de cada objeto (medido uma vez e guardado)
 const TAM = new Map();
@@ -238,7 +240,8 @@ export function aplicarDiretor(sb, { textoDaCena, palavras = [], mundo = {}, ele
       const t = sem(texto);
       // vira para a câmera quando ela termina de chegar (na transição contínua ela ainda está deslizando no início)
       if (!(p.viraPara || []).length && !(p.movimentos || []).length) p.viraPara = [{ em: +(c.inicio + (desliza ? 0.95 : 0.02)).toFixed(2), alvo: 'camera' }];
-      const jaTem = (p.acoes || []).some((a) => (a.camada || 0) >= 2);
+      const reage = (p.acoes || []).some((a) => a.reacao); // V7: a reação manda no corpo e no rosto
+      const jaTem = reage || (p.acoes || []).some((a) => (a.camada || 0) >= 2);
       if (!jaTem) {
         let usados = 0;
         for (const [ps, clip, mascara] of VERBOS) {
@@ -251,16 +254,59 @@ export function aplicarDiretor(sb, { textoDaCena, palavras = [], mundo = {}, ele
         }
       }
       const emo = emocaoDoTexto(texto);
-      if (emo && !(p.acoes || []).some((a) => a.expressao || a.emocao)) {
+      if (emo && !reage && !(p.acoes || []).some((a) => a.expressao || a.emocao)) {
         (p.acoes ||= []).push({ emocao: emo.postura, de: c.inicio, ate: c.fim, camada: 3, intensidade: 0.55, mascara: ['head', 'face', 'chest'] });
         notas.push(`emoção ${emo.postura}`);
+      }
+    }
+    // ---- 2b. V7: o objeto do problema no lugar real dele (água subindo no banheiro, choque na sala...) ----
+    if (sb.versao >= 7 && c.lugar !== false && !c._fundoMao) {
+      const lugar = (c.objetos || []).map((o) => LUGAR_DO_OBJETO7(o)).find(Boolean);
+      const atual = c.ambiente?.fundo ?? sb.ambiente?.fundo;
+      if (lugar && atual !== lugar && !INTERNOS7.has(atual) && !(c.receitas || []).length) {
+        c.ambiente = { ...(c.ambiente || {}), fundo: lugar };
+        notas.push(`lugar ${lugar}`);
+      }
+    }
+    // ---- 2c. V7: dentro de um cômodo, a água sem tamanho enche o cômodo inteiro (até o teto, se a etapa chegar a 1)
+    //          e tomada, interruptor, quadro de luz, quadro e relógio ficam presos na parede do fundo ----
+    if (sb.versao >= 7 && c.lugar !== false) {
+      const dim = DIM_COMODO7[c.ambiente?.fundo ?? sb.ambiente?.fundo];
+      if (dim) {
+        const [L, P, H] = dim;
+        for (const o of c.objetos || []) {
+          if (o.asset === 'agua_subindo' && (o.variante === 'comodo' || semTamanho7(o))) {
+            o.params = { ...(o.params || {}), largura: +(L - 0.1).toFixed(2), comprimento: +(P - 0.1).toFixed(2), altura: o.params?.altura ?? H };
+            o.pos = [0, 0];
+            o._comodo7 = true;
+            notas.push('água enche o cômodo');
+          } else if (PAREDE7[o.asset] !== undefined && Array.isArray(o.pos)) {
+            const z = o.pos.length === 3 ? o.pos[2] : o.pos[1];
+            const x = o.pos[0];
+            const naParede = Math.abs(z + P / 2) < 0.35 || Math.abs(Math.abs(x) - L / 2) < 0.35;
+            if (!naParede) {
+              const zp = +(-P / 2 + PAREDE7[o.asset]).toFixed(3);
+              const xp = +Math.max(-L / 2 + 0.6, Math.min(L / 2 - 0.6, x)).toFixed(3);
+              o.pos = o.pos.length === 3 ? [xp, o.pos[1], zp] : [xp, zp];
+              o.giro = 0;
+              notas.push(`${o.id} na parede`);
+            }
+          }
+        }
       }
     }
     // ---- 3. câmera (só se não foi definida) ----
     if (!c.camera) {
       const comObj = (c.objetos || []).some((o) => String(o.id).startsWith('dir_'));
       const alvo = c.foco || nar || (c.objetos || [])[0]?.id;
-      if (alvo) {
+      // V7: a cena com um objeto principal e o narrador enquadra os dois juntos, de perto (o personagem grande,
+      // o objeto do lado), girando a câmera para os dois caberem; a abertura continua aberta
+      const principal7 = sb.versao >= 7 && i > 0 ? (c.objetos || []).find((o) => !o._mundo && !String(o.id).startsWith('dir_') && !ehLugar7(o)) : null;
+      const temNar7 = nar && (c.personagens || []).some((p) => p.id === nar);
+      if (principal7 && !c.foco && temNar7 && principal7.id) {
+        c.camera = { tipo: 'enquadrar', alvos: [principal7.id, nar], plano: 'medio', anguloAuto: true, angulo: [12, -12][i % 2], elevacao: 9, deriva: 5, aproxima: 0.95 };
+        notas.push('câmera V7 dupla');
+      } else if (alvo) {
         const papel = i === 0 ? 'abertura' : i === sb.cenas.length - 1 ? 'conclusao' : comObj ? 'detalhe' : 'explicacao';
         const PL = { abertura: { plano: 'geral', elevacao: 14, deriva: -10, aproxima: 0.88 }, conclusao: { plano: 'medio', elevacao: 8, deriva: 8, aproxima: 0.9 }, detalhe: { plano: 'geral', elevacao: 10, deriva: -6, aproxima: 0.9 }, explicacao: { plano: i % 3 === 2 ? 'close' : 'medio', elevacao: 7, deriva: 8, aproxima: 0.92 } }[papel];
         c.camera = { tipo: 'enquadrar', alvo, angulo: (comObj ? [10, -10, 12, -12] : [16, -20, 22, -14, 18, -24])[i % (comObj ? 4 : 6)], ...PL };
@@ -277,5 +323,25 @@ export function aplicarDiretor(sb, { textoDaCena, palavras = [], mundo = {}, ele
     if (notas.length) rel.push(`cena ${i + 1}: ${notas.join(', ')}`);
   });
   return rel;
+}
+// V7: objetos que são o próprio lugar (não são o "objeto da frase" para enquadrar junto)
+const GRANDES7 = new Set(['chao', 'rua_reta', 'calcada', 'rua', 'piso', 'gramado']);
+const ehLugar7 = (o) => o._comodo7 || GRANDES7.has(o.asset) || (o.asset === 'agua_subindo' && (o.variante === 'enchente' || (o.params?.largura ?? 0) > 4 || (o.params?.comprimento ?? 0) > 4));
+// água sem tamanho escrito: é o cômodo alagando (vai para o banheiro e enche o cômodo)
+const semTamanho7 = (o) => o.params?.largura == null && o.params?.comprimento == null && !['aquario', 'tanque', 'enchente'].includes(o.variante);
+// V7: cômodos [largura X, profundidade Z, altura], centrados na origem (engine/fundos.js e interiores_v5.js)
+const DIM_COMODO7 = {
+  interior: [11, 10, 3.4], sala_de_aula: [11, 10, 3.4], cozinha: [11, 10, 3.4], quarto: [11, 10, 3.4], laboratorio: [11, 10, 3.4],
+  banheiro: [9, 8, 3.4], apartamento: [15, 10, 3.2], escritorio: [14, 11, 3.3], ...DIM_V5, ...DIM_V7,
+};
+// objetos de parede e a distância da origem deles até a parede (m)
+const PAREDE7 = { tomada: 0.03, interruptor: 0.03, quadro_luz: 0.08, quadro: 0.04, relogio_parede: 0.05 };
+// V7: onde cada objeto de problema acontece de verdade (só troca um cenário aberto; um interior escolhido fica)
+const INTERNOS7 = new Set(['interior', 'cozinha', 'banheiro', 'quarto', 'sala_de_estar', 'apartamento', 'escritorio', 'lavanderia', 'garagem', 'oficina', 'laboratorio', 'sala_de_aula', 'sala_de_jantar', 'home_office', 'consultorio_dentista', 'sala_de_jogos', 'quarto_casal', 'mercadinho']);
+function LUGAR_DO_OBJETO7(o) {
+  if (o.asset === 'agua_subindo') return ehLugar7(o) ? null : 'banheiro';
+  if (o.asset === 'choque_eletrico') return 'sala_de_estar';
+  if (o.asset === 'vidro_trincado') return 'sala_de_estar';
+  return null;
 }
 function temNoTexto(t, termo) { return temPalavra(t, termo); }

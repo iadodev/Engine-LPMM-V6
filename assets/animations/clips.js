@@ -9,6 +9,7 @@
 import { DIMS, HIP_HEIGHT } from '../characters/skeleton.js';
 import { registrarClipsV4, EXPRESSOES_V4, ALIASES_V4 } from './clips_v4.js';
 import { registrarClipsV5 } from './clips_v5.js';
+import { registrarClipsV7 } from './clips_v7.js';
 
 const TAU = Math.PI * 2;
 const rad = (d) => (d * Math.PI) / 180;
@@ -880,6 +881,7 @@ export const CLIPS = {
 
 export const INFO_V4 = registrarClipsV4(CLIPS, { R, curve, smooth, clamp01, scalePose, gait, speechMouth, EXPRESSIONS, HIP_HEIGHT });
 registrarClipsV5(CLIPS, { R, smooth, clamp01, scalePose }); // V5: apontar, mexer em partes, apresentador, corpo
+registrarClipsV7(CLIPS, { R, smooth, clamp01, scalePose, HIP_HEIGHT }); // V7: reações (choque, afundar, cair, ser lançado...)
 export const CLIP_NAMES = Object.keys(CLIPS);
 
 // ---- calibração automática da velocidade de caminhada (pés não patinam) ----

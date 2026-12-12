@@ -54,6 +54,11 @@ instalar o Rust — ele não instala nada. O resultado fica em
 `compilar-rust-resultado.txt` (log completo em `compilar-rust.log`),
 mesmo em falha.
 
+**V7 — Linux e Mac:** `sh COMPILAR-RUST.sh` faz o mesmo (sem instalar nada) e deixa
+`rust/target/release/mundomodelado-render`. O motor escolhe o backend pelo sistema: DX12 no
+Windows, Metal no Mac, Vulkan/GL no Linux; sem placa, usa o adaptador de software (no Linux, o
+pacote `mesa-vulkan-drivers`). `MM_RUST_BACKEND=dx12|vulkan|gl|metal` força um.
+
 `PROVA-FINAL.ps1` (na raiz do kit) junta a prova num script só, um passo
 de cada vez e `--trabalhadores 1` onde a opção existe: compila
 (`COMPILAR-RUST.ps1`; sem cargo, para pedindo permissão e não prova com

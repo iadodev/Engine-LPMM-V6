@@ -1,0 +1,184 @@
+{
+ "id": "cadeira_dentista",
+ "nome": "Cadeira de dentista",
+ "categoria": "interior",
+ "descricao": "Cadeira de dentista reclinada, com refletor e bandeja",
+ "cores": {
+  "principal": "#26a69a"
+ },
+ "variantes": {
+  "azul": {
+   "principal": "#1e88e5"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.28,
+   "altura": 0.08,
+   "cor": "#eceff1",
+   "lados": 16
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.08,
+   "altura": 0.35,
+   "pos": [
+    0,
+    0.08,
+    0
+   ],
+   "cor": "#b0bec5",
+   "metal": 0.6
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.6,
+    0.12,
+    0.7
+   ],
+   "pos": [
+    0,
+    0.43,
+    0
+   ],
+   "cor": "$principal",
+   "arredondar": 0.05,
+   "nome": "assento"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.56,
+    0.1,
+    0.8
+   ],
+   "pos": [
+    0,
+    0.72,
+    -0.68
+   ],
+   "cor": "$principal",
+   "arredondar": 0.04,
+   "giro": [
+    30,
+    0,
+    0
+   ],
+   "nome": "encosto"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.3,
+    0.08,
+    0.25
+   ],
+   "pos": [
+    0,
+    1.02,
+    -1.12
+   ],
+   "cor": "$principal",
+   "arredondar": 0.03,
+   "giro": [
+    30,
+    0,
+    0
+   ]
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.5,
+    0.1,
+    0.55
+   ],
+   "pos": [
+    0,
+    0.32,
+    0.6
+   ],
+   "cor": "$principal",
+   "arredondar": 0.04,
+   "giro": [
+    25,
+    0,
+    0
+   ]
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.02,
+   "altura": 1.4,
+   "pos": [
+    0.45,
+    0.08,
+    -0.3
+   ],
+   "cor": "#b0bec5",
+   "metal": 0.6
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.04,
+    0.04,
+    0.62
+   ],
+   "pos": [
+    0.45,
+    1.46,
+    0
+   ],
+   "cor": "#b0bec5",
+   "metal": 0.6
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.08,
+   "pos": [
+    0.45,
+    1.43,
+    0.32
+   ],
+   "cor": "#fffde7",
+   "achatar": [
+    1.4,
+    0.6,
+    1
+   ],
+   "brilho": 1.2,
+   "nome": "refletor"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.015,
+   "altura": 0.9,
+   "pos": [
+    -0.52,
+    0.08,
+    0.3
+   ],
+   "cor": "#b0bec5",
+   "metal": 0.6
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.35,
+    0.02,
+    0.25
+   ],
+   "pos": [
+    -0.52,
+    0.98,
+    0.3
+   ],
+   "cor": "#cfd8dc",
+   "metal": 0.6,
+   "nome": "bandeja"
+  }
+ ]
+}

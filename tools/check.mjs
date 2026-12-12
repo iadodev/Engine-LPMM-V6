@@ -298,14 +298,16 @@ console.log('V4');
   const { prepararStoryboard } = await import('../engine/padroes.js');
   const ref = JSON.parse(fs.readFileSync(path.join(raiz, 'tests/compat/expansao.json'), 'utf8'));
   const ler = (a, p) => { try { return JSON.parse(fs.readFileSync(a, 'utf8')); } catch { return p; } };
-  const canal = ler(path.join(raiz, 'tests/compat/canal.json'), null); const dif = [];
+  const canal = ler(path.join(raiz, 'tests/compat/canal.json'), null); const dif = []; const semCopia = [];
   for (const [proj, h] of Object.entries(ref)) {
     const pp = path.join(raiz, 'tests/compat/projetos', proj); const sb = ler(path.join(pp, 'storyboard.json'));
-    if (!sb) { dif.push(`${proj} (sem cópia)`); continue; }
+    // V7: projetos pessoais do criador não vão para o repositório público; sem a cópia, só pula (não é regressão)
+    if (!sb) { semCopia.push(proj); continue; }
     const r = prepararStoryboard(sb, { palavras: ler(path.join(pp, sb.palavras || 'palavras.json'), []), frases: ler(path.join(pp, 'frases.json'), []), canal: sb.creditos === false ? null : canal });
     if (crypto.createHash('sha1').update(JSON.stringify(r.sb)).digest('hex') !== h) dif.push(proj);
   }
-  (dif.length ? fail : ok)(dif.length ? `compatibilidade: expansão mudou em ${dif.join(', ')}` : `compatibilidade: ${Object.keys(ref).length} projetos V1–V4 expandem idênticos à versão original`);
+  const conferidos = Object.keys(ref).length - semCopia.length;
+  (dif.length ? fail : ok)(dif.length ? `compatibilidade: expansão mudou em ${dif.join(', ')}` : `compatibilidade: ${conferidos} projetos V1–V4 expandem idênticos à versão original${semCopia.length ? ` (${semCopia.length} sem cópia neste repositório, pulados: ${semCopia.join(', ')})` : ''}`);
   // V5 (tokens): geradores/rótulos/grupos/câmera curta + o país dos 158 lotes escrito em V5 expande igual ao V4 congelado
   const { testarGeradores } = await import('../tests/v5/geradores.mjs');
   const falhasG = testarGeradores(prepararStoryboard);
@@ -328,13 +330,26 @@ console.log('V4');
     const falhas = await fn[1]();
     (falhas.length ? fail : ok)(falhas.length ? `V6 ${arq}: falhou ${falhas.join('; ')}` : `V6 ${arq.replace('.mjs', '')}: tudo certo`);
   }
+  // V7: cada tests/v7/<area>.mjs exporta testar<Area>V7() → lista de falhas
+  const dirV7 = path.join(raiz, 'tests/v7');
+  for (const arq of (fs.existsSync(dirV7) ? fs.readdirSync(dirV7) : []).filter((a) => a.endsWith('.mjs')).sort()) {
+    const mod = await import(`../tests/v7/${arq}`);
+    const fn = Object.entries(mod).find(([n, f]) => /^testar\w*V7$/.test(n) && typeof f === 'function');
+    if (!fn) { fail(`V7 ${arq}: não exporta testar…V7()`); continue; }
+    const falhas = await fn[1]();
+    (falhas.length ? fail : ok)(falhas.length ? `V7 ${arq}: falhou ${falhas.join('; ')}` : `V7 ${arq.replace('.mjs', '')}: tudo certo`);
+  }
   {
     const canon = (v) => (Array.isArray(v) ? v.map(canon) : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).sort().map((c) => [c, canon(v[c])])) : typeof v === 'number' ? +v.toFixed(6) : v);
     const pv4 = path.join(raiz, 'tests/compat/projetos/simulacao-pais-atualizacao-1'); const pv5 = path.join(raiz, 'tests/compat/v5/pais');
+    const temCopias = fs.existsSync(path.join(pv4, 'storyboard.json')) && fs.existsSync(path.join(pv5, 'storyboard.json'));
+    if (!temCopias) ok('V5 tokens: país dos 158 lotes sem cópia neste repositório (pulado)');
+    else {
     const op = { palavras: ler(path.join(pv4, 'palavras.json'), []), frases: ler(path.join(pv4, 'frases.json'), []), canal };
     const exp = (d) => { const r = prepararStoryboard(ler(path.join(d, 'storyboard.json')), { ...op, lerArquivo: (n) => fs.readFileSync(path.join(d, n), 'utf8') }); delete r.sb.versao; r.sb.cenas.forEach((c) => delete c.nota); return { s: JSON.stringify(canon(r.sb)), avisos: r.avisos }; };
     const a4 = exp(pv4); const a5 = exp(pv5); const tam = fs.statSync(path.join(pv5, 'storyboard.json')).size;
     (a4.s === a5.s && !a5.avisos.length && tam <= 10240 ? ok : fail)(`V5 tokens: país dos 158 lotes em ${tam} bytes (V4: ${fs.statSync(path.join(pv4, 'storyboard.json')).size}) expande igual ao V4`);
+    }
   }
   // perfis
   const P = await import('../engine/desempenho.js');

@@ -1,0 +1,33 @@
+{
+ "id": "caixa_papelao",
+ "nome": "Caixa de papelão",
+ "categoria": "interior",
+ "descricao": "Caixa de papelão fechada com fita",
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.5,
+    0.35,
+    0.4
+   ],
+   "arredondar": 0.008,
+   "cor": "#c8a165"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.09,
+    0.004,
+    0.41
+   ],
+   "pos": [
+    0,
+    0.35,
+    0
+   ],
+   "arredondar": 0.001,
+   "cor": "#e8d29a"
+  }
+ ]
+}

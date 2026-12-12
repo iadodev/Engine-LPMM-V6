@@ -1,0 +1,47 @@
+{
+ "id": "desentupidor",
+ "nome": "Desentupidor",
+ "categoria": "interior",
+ "descricao": "Desentupidor de pia e vaso: ventosa de borracha e cabo de madeira",
+ "cores": {
+  "principal": "#c62828"
+ },
+ "variantes": {
+  "preto": {
+   "principal": "#37474f"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.075,
+   "raioTopo": 0.045,
+   "altura": 0.08,
+   "lados": 14,
+   "cor": "$principal",
+   "nome": "ventosa"
+  },
+  {
+   "forma": "cilindro",
+   "raio": 0.013,
+   "altura": 0.48,
+   "pos": [
+    0,
+    0.07,
+    0
+   ],
+   "cor": "#a1887f",
+   "nome": "cabo"
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.02,
+   "pos": [
+    0,
+    0.55,
+    0
+   ],
+   "cor": "#8d6e63"
+  }
+ ]
+}

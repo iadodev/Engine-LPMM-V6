@@ -23,6 +23,8 @@ const TAB = {
   loja_roupas: [11, 9, 3.4, '#fafafa', '#c9a27a', 'madeira', [...fila('varal', [-3, 2], -2.8, 0), ['espelho', [4.6, -1], -90, {}, 'dir'], ['balcao', [-3.6, 2], 90], ['sapateira_madeira', [0, -4.1], 0, {}, 'tras'], ['banqueta_madeira', [3, 1.6], 0], ['vaso_flores', [-4.8, -3.8], 0]]],
 };
 export const FUNDOS_V5_NOMES = Object.keys(TAB);
+// V7: largura, profundidade e altura de cada cômodo (o diretor enche o cômodo de água e encosta objetos de parede)
+export const DIM_V5 = Object.fromEntries(Object.entries(TAB).map(([k, v]) => [k, v.slice(0, 3)]));
 export const CHAO_V5 = { sala_de_estar: 'madeira', consultorio: 'piso', farmacia: 'piso', padaria: 'madeira', academia: 'piso', salao_beleza: 'piso', oficina: 'concreto', garagem: 'concreto', lavanderia: 'azulejo', quarto_crianca: 'madeira', estudio: 'madeira', museu: 'madeira', cinema: 'carpete', loja_roupas: 'madeira' };
 
 export function registrarInterioresV5(C, { comodo, caixa, naParede }) {

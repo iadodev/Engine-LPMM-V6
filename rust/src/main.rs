@@ -1,7 +1,8 @@
 // Renderizador nativo MundoModelado V5 Rust.
-// Etapa 6: desenha um quadro do pacote .mmcena com wgpu headless, backend
-// DX12 (provado na UHD 620 do criador na etapa 2; Vulkan caiu ao abrir e
-// NAO e reserva nesta maquina; a reserva e o JS/Chrome).
+// Etapa 6: desenha um quadro do pacote .mmcena com wgpu headless. Backend
+// por sistema (V7, ver desenho::backends_da_plataforma): DX12 no Windows
+// (provado na UHD 620 do criador; Vulkan caiu ao abrir la), Metal no Mac,
+// Vulkan/GL no Linux, com adaptador de software como ultima reserva.
 // Etapa 7: sequencia de quadros no mesmo processo + prova de determinismo
 // (hash dos pixels, redesenho fora de ordem).
 // Etapa 13: subcomando video — desenha todas as cenas/quadros (ou faixa) e
@@ -411,7 +412,7 @@ fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     match args.as_slice() {
         [] => {
-            println!("mundomodelado-render 0.1.0 (etapa 13: video via pipe ffmpeg, DX12)");
+            println!("mundomodelado-render 0.1.0 (V7: video via pipe ffmpeg; backend {:?})", desenho::backends_da_plataforma());
             println!("{USO}");
             ExitCode::SUCCESS
         }

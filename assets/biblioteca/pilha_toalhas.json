@@ -1,0 +1,63 @@
+{
+ "id": "pilha_toalhas",
+ "nome": "Pilha de toalhas",
+ "categoria": "interior",
+ "descricao": "Toalhas de banho dobradas e empilhadas",
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.36,
+    0.06,
+    0.26
+   ],
+   "arredondar": 0.026,
+   "cor": "#4fc3f7"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.35,
+    0.06,
+    0.25
+   ],
+   "arredondar": 0.026,
+   "pos": [
+    0.01,
+    0.062,
+    0
+   ],
+   "cor": "#fff59d"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.36,
+    0.06,
+    0.26
+   ],
+   "arredondar": 0.026,
+   "pos": [
+    -0.01,
+    0.124,
+    0
+   ],
+   "cor": "#f48fb1"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.34,
+    0.06,
+    0.25
+   ],
+   "arredondar": 0.026,
+   "pos": [
+    0,
+    0.186,
+    0
+   ],
+   "cor": "#fafafa"
+  }
+ ]
+}

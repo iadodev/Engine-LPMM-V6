@@ -13,7 +13,7 @@ import {
   DEFAULT_CONFIG, JOINTS, GROUPS, SCENERY, SCENERY_IDS, CATEGORIES, makeScenery, sceneryBox,
   PRESETS_V4_NOMES, PRESET_CATEGORIAS, PROFISSOES_NOMES, CONTEXTOS_NOMES, TOP_TYPES, SHOE_TYPES, ACCESSORIES,
 } from '../assets/index.js';
-import { FUNDOS_NOMES, FUNDOS_V4_NOMES, FUNDOS_V5_NOMES, INTERNOS } from '../engine/fundos.js';
+import { FUNDOS_NOMES, FUNDOS_V4_NOMES, FUNDOS_V5_NOMES, FUNDOS_V7_NOMES, INTERNOS } from '../engine/fundos.js';
 import { PRESETS_V5 } from '../assets/characters/presets_v5.js';
 import { MUNDOS } from '../engine/mundos.js';
 import { EXPRESSOES_V4_NOMES } from '../assets/animations/clips.js';
@@ -70,7 +70,7 @@ const clips = CLIP_NAMES.map((name) => {
     grounded: c.grounded !== false,
     metersPerSecond: c.metersPerSecond ?? null,
     params: Object.fromEntries(Object.entries(c.params || {}).map(([k, v]) => [k, { default: v.default, description: v.description }])),
-    v4: !!c.v4, v5: !!c.v5, combo: c.combo || null, grupo: c.grupo || (c.v5 ? 'v5' : c.v4 ? 'v4' : 'v3'),
+    v4: !!c.v4, v5: !!c.v5, v7: !!c.v7, combo: c.combo || null, grupo: c.grupo || (c.v5 ? 'v5' : c.v4 ? 'v4' : 'v3'),
     custo: { nivel: 'baixo', compat: 'pc e celular' },
   };
 });
@@ -101,7 +101,7 @@ const scenery = SCENERY_IDS.map((id) => {
     custo: custoDe(obj),
   };
 });
-const fundos = FUNDOS_NOMES.map((f) => ({ id: f, v5: FUNDOS_V5_NOMES.includes(f), v4: FUNDOS_V4_NOMES.includes(f) || ['deserto', 'montanhas', 'polar', 'fundo_do_mar'].includes(f) && false, interno: INTERNOS.has(f), vivo: !!MUNDOS[f] || FUNDOS_V4_NOMES.includes(f) && !INTERNOS.has(f),
+const fundos = FUNDOS_NOMES.map((f) => ({ id: f, v5: FUNDOS_V5_NOMES.includes(f), ...(FUNDOS_V7_NOMES.includes(f) ? { v7: true } : {}), v4: FUNDOS_V4_NOMES.includes(f) || ['deserto', 'montanhas', 'polar', 'fundo_do_mar'].includes(f) && false, interno: INTERNOS.has(f), vivo: !!MUNDOS[f] || FUNDOS_V4_NOMES.includes(f) && !INTERNOS.has(f),
   custo: { nivel: (MUNDOS[f] || (FUNDOS_V4_NOMES.includes(f) && !INTERNOS.has(f))) ? 'alto' : INTERNOS.has(f) ? 'medio' : 'baixo', compat: 'pc e celular (estimado pelo tipo de cenário)' } }));
 
 const json = {
@@ -294,8 +294,8 @@ ${characters.filter((c) => !c.v4 && !c.v5).map((c) => c.id).join(', ')}
 Gente comum: \`{"preset":"pessoa","idade","genero","profissao","contexto"}\` · roupas/acessórios/itens: \`lista pecas\`.
 
 ## Animações (${clips.length})
-${clips.filter((c) => !c.v4 && !c.v5).map((c) => c.id).join(', ')}
-V4/V5 por grupo (\`lista animacoes <grupo>\`): ${[...new Set(clips.filter((c) => c.v4 || c.v5).map((c) => c.grupo))].map((g) => `${g} ${clips.filter((c) => c.grupo === g).length}`).join(' · ')}.
+${clips.filter((c) => !c.v4 && !c.v5 && !c.v7).map((c) => c.id).join(', ')}
+V4/V5/V7 por grupo (\`lista animacoes <grupo>\`): ${[...new Set(clips.filter((c) => c.v4 || c.v5 || c.v7).map((c) => c.grupo))].map((g) => `${g} ${clips.filter((c) => c.grupo === g).length}`).join(' · ')}.
 Expressões PT e emoção no corpo (\`ver emocao\`): \`{"emocao":"..."}\` (\`ver emocao\`).
 
 ## Objetos (${scenery.length})
@@ -305,6 +305,7 @@ ${familias.map(linhaFamilia).join('\n')}
 
 ## Cenários (${fundos.length}): \`lista cenarios\` (campo, cidade, fazenda, praia, floresta, espaco, interiores…)
 V5 (interiores, \`"versao": 5\`): ${fundos.filter((f) => f.v5).map((f) => f.id).join(', ')}.
+V7 (cômodos, \`"versao": 7\`): ${fundos.filter((f) => f.v7).map((f) => f.id).join(', ')}.
 ## Receitas (${Object.keys(RECEITAS).length}): npm run catalogo -- lista receitas
 ## Partículas (fluxos): ${Object.keys(MATERIAIS).slice(0, 12).join(', ')}… (ajuda -- fluxos)
 `;

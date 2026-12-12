@@ -1,0 +1,76 @@
+{
+ "id": "revisteiro",
+ "nome": "Revisteiro",
+ "categoria": "interior",
+ "descricao": "Cesto de revistas com três revistas",
+ "cores": {
+  "principal": "#8d6e63"
+ },
+ "pecas": [
+  {
+   "forma": "caixa",
+   "tam": [
+    0.36,
+    0.3,
+    0.2
+   ],
+   "cor": "$principal",
+   "arredondar": 0.02
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.3,
+    0.33,
+    0.015
+   ],
+   "pos": [
+    0,
+    0.03,
+    -0.05
+   ],
+   "cor": "#e53935",
+   "giro": [
+    0,
+    0,
+    3
+   ],
+   "nome": "revistas"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.3,
+    0.33,
+    0.015
+   ],
+   "pos": [
+    0,
+    0.03,
+    0
+   ],
+   "cor": "#1e88e5",
+   "giro": [
+    0,
+    0,
+    -2
+   ],
+   "nome": "revistas"
+  },
+  {
+   "forma": "caixa",
+   "tam": [
+    0.3,
+    0.33,
+    0.015
+   ],
+   "pos": [
+    0,
+    0.03,
+    0.05
+   ],
+   "cor": "#43a047",
+   "nome": "revistas"
+  }
+ ]
+}

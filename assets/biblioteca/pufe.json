@@ -1,0 +1,75 @@
+{
+ "id": "pufe",
+ "nome": "Pufe",
+ "categoria": "interior",
+ "descricao": "Pufe redondo estofado com costura",
+ "cores": {
+  "principal": "#ab47bc"
+ },
+ "variantes": {
+  "cinza": {
+   "principal": "#90a4ae"
+  },
+  "mostarda": {
+   "principal": "#fbc02d"
+  }
+ },
+ "pecas": [
+  {
+   "forma": "cilindro",
+   "raio": 0.22,
+   "altura": 0.38,
+   "cor": "$principal",
+   "lados": 20
+  },
+  {
+   "forma": "toro",
+   "raio": 0.22,
+   "espessura": 0.012,
+   "pos": [
+    0,
+    0.37,
+    0
+   ],
+   "cor": "#ffffff",
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "lados": 20
+  },
+  {
+   "forma": "toro",
+   "raio": 0.22,
+   "espessura": 0.012,
+   "pos": [
+    0,
+    0.02,
+    0
+   ],
+   "cor": "#ffffff",
+   "giro": [
+    90,
+    0,
+    0
+   ],
+   "lados": 20
+  },
+  {
+   "forma": "esfera",
+   "raio": 0.02,
+   "pos": [
+    0,
+    0.38,
+    0
+   ],
+   "cor": "$principal",
+   "achatar": [
+    1,
+    0.5,
+    1
+   ]
+  }
+ ]
+}

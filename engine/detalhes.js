@@ -9,7 +9,7 @@
 // Tudo é determinístico (semente pela cena): o mesmo storyboard gera sempre o mesmo resultado.
 
 import * as THREE from 'three';
-import { makeScenery } from '../assets/index.js';
+import { makeScenery, SCENERY } from '../assets/index.js';
 import { semente } from './util.js';
 import { espalhar, vegetar } from './vegetacao.js';
 import { fundirEstatico, assetParado } from './lotes.js';
@@ -33,6 +33,43 @@ const TEMA_DO_FUNDO = {
   campo: 'rural', fazenda: 'rural', plantacao: 'rural', montanhas: 'floresta', floresta: 'floresta', floresta_temperada: 'floresta', selva: 'tropical', savana: 'deserto',
   praia: 'praia', litoral: 'praia', deserto: 'deserto', polar: 'polar', obra: 'obra', fundo_do_mar: 'mar', fundo_rio: 'mar', espaco: 'espaco', lua: 'espaco',
 };
+// V7: cada cômodo ganha os objetos dele (inclusive os da biblioteca de objetos criados para vídeos)
+const COMODOS_V7 = {
+  banheiro: ['cesto_roupa', 'desentupidor', 'balde', 'tapete_banheiro', 'pilha_toalhas', 'papel_higienico', 'planta_vaso', 'lixeira', 'cesto_lixo_banheiro'],
+  cozinha: ['lixeira_cozinha', 'vassoura', 'rodo', 'balde', 'planta_vaso', 'caixa_papelao', 'garrafa_agua', 'cesto_lixo_banheiro'],
+  lavanderia: ['cesto_roupa', 'balde', 'rodo', 'vassoura', 'caixa_papelao', 'pilha_toalhas', 'escada_dobravel'],
+  quarto: ['tapete', 'abajur', 'cesto_roupa', 'puff', 'mochila', 'urso', 'planta_vaso', 'cabideiro', 'pufe', 'luminaria_chao'],
+  sala: ['tapete', 'puff', 'planta_vaso', 'vaso_flores', 'luminaria', 'estante_livros', 'abajur', 'cabideiro', 'pufe', 'revisteiro', 'vaso_ceramica', 'luminaria_chao'],
+  trabalho: ['planta_vaso', 'lixeira', 'luminaria', 'estante_livros', 'caixa_papelao', 'cabideiro', 'bebedouro', 'arquivo_aco', 'triturador_papel', 'quadro_avisos'],
+  escola: ['mochila', 'estante_livros', 'lixeira', 'planta_vaso', 'caixa_papelao', 'vassoura', 'quadro_avisos', 'lixeira_coleta'],
+  oficina: ['caixa_madeira', 'caixa_ferramentas', 'balde', 'vassoura', 'caixa_papelao', 'extintor', 'cavalete', 'galao_combustivel', 'pneu', 'maleta_ferramentas'],
+  loja: ['planta_vaso', 'lixeira', 'caixa_papelao', 'vassoura', 'extintor', 'vaso_flores', 'lixeira_coleta', 'vaso_jardim'],
+};
+// V7: os cenários abertos também ganham objetos da biblioteca (só na versão 7; a V6 continua igual)
+const EXTRAS_FORA_V7 = {
+  urbano: ['lixeira_coleta', 'vaso_jardim', 'bebedouro_passaro'],
+  rural: ['regador', 'casinha_cachorro', 'vaso_jardim', 'cavalete', 'churrasqueira'],
+  praia: ['guarda_sol', 'cadeira_praia'],
+  obra: ['cavalete', 'galao_combustivel', 'pneu', 'maleta_ferramentas', 'escada_dobravel', 'balde'],
+};
+const COMODO_DO_FUNDO = {
+  banheiro: 'banheiro', cozinha: 'cozinha', padaria: 'cozinha', restaurante: 'cozinha', lavanderia: 'lavanderia',
+  quarto: 'quarto', quarto_crianca: 'quarto', interior: 'sala', sala_de_estar: 'sala', apartamento: 'sala', estudio: 'sala',
+  escritorio: 'trabalho', recepcao: 'trabalho', consultorio: 'trabalho', hospital: 'trabalho', laboratorio: 'trabalho',
+  sala_de_aula: 'escola', biblioteca: 'escola', auditorio: 'escola', oficina: 'oficina', garagem: 'oficina', fabrica: 'oficina',
+  sala_de_jantar: 'sala', sala_de_jogos: 'sala', quarto_casal: 'quarto', home_office: 'trabalho', consultorio_dentista: 'trabalho', mercadinho: 'loja',
+  supermercado: 'loja', farmacia: 'loja', loja_roupas: 'loja', shopping: 'loja', academia: 'loja', salao_beleza: 'loja', museu: 'loja', cinema: 'loja',
+};
+export function temaV7(fundo, interno) {
+  const base = TEMAS[interno ? 'interior' : TEMA_DO_FUNDO[fundo] || 'rural'];
+  if (!base) return base;
+  if (!interno) {
+    const extras = (EXTRAS_FORA_V7[TEMA_DO_FUNDO[fundo] || 'rural'] || []).filter((id) => SCENERY[id]);
+    return extras.length ? { ...base, itens: [...base.itens, ...extras] } : base;
+  }
+  const itens = [...new Set([...(COMODOS_V7[COMODO_DO_FUNDO[fundo] || 'sala'] || []), 'planta_vaso'])].filter((id) => SCENERY[id]);
+  return { ...base, itens, n: 7 };
+}
 const P = new THREE.Vector3();
 const distSeg = (px, pz, ax, az, bx, bz) => { const dx = bx - ax; const dz = bz - az; const l2 = dx * dx + dz * dz || 1; const k = Math.max(0, Math.min(1, ((px - ax) * dx + (pz - az) * dz) / l2)); return Math.hypot(px - (ax + dx * k), pz - (az + dz * k)); };
 
@@ -47,7 +84,7 @@ export function criarDetalhes(cena, ctx, intensidade) {
 function montar(cena, ctx, intensidade) {
   const fundo = ctx.fundoDe?.(cena.def) || 'campo';
   const interno = ctx.ehInterno?.(fundo);
-  const tema = TEMAS[interno ? 'interior' : TEMA_DO_FUNDO[fundo] || 'rural'];
+  const tema = ctx.versao >= 7 ? temaV7(fundo, interno) : TEMAS[interno ? 'interior' : TEMA_DO_FUNDO[fundo] || 'rural'];
   if (!tema || intensidade <= 0) return null;
   const k = intensidade * (ctx.perfil?.detalhe ?? 1);
   const rnd = semente(4242 + Math.round((cena.def.inicio || 0) * 10));
@@ -80,14 +117,35 @@ function montar(cena, ctx, intensidade) {
   const raioMax = tema.interno ? Math.max(2.5, Math.min((dim?.L ?? 10), (dim?.P ?? 10)) / 2 - 0.9) : 24;
   const pontos = espalhar(rnd, Math.round(tema.n * k * 1.6), { centro, raio: raioMax, raioMin: tema.interno ? 1.8 : 4 }, { evitar, distMin: tema.interno ? 1.6 : 3 });
   let n = 0; const alvoN = Math.round(tema.n * k);
+  const v7Dentro = ctx.versao >= 7 && tema.interno && dim;
+  const ocupados = v7Dentro ? [...(ctx.pegadasAtuais?.() || [])] : [];
+  // V7: objeto alto (estante, arquivo, luminária…) vai para a parede de trás ou do lado mais perto, de frente para dentro
+  const encostar = (x, z, h, cx) => {
+    if (h < 1.2) return { pos: [x, z], giro: null };
+    const L = dim.L ?? 10; const Pp = dim.P ?? 10; const prof = (cx.max.z - cx.min.z) / 2 + 0.06;
+    const op = [[Math.abs(z + Pp / 2), [x, -Pp / 2 + prof], 0], [Math.abs(x + L / 2), [-L / 2 + prof, z], Math.PI / 2], [Math.abs(x - L / 2), [L / 2 - prof, z], -Math.PI / 2]];
+    op.sort((a, b) => a[0] - b[0]);
+    return { pos: op[0][1], giro: op[0][2] };
+  };
   for (const [x, z] of pontos) {
     if (n >= alvoN) break;
     const asset = tema.itens[Math.floor(rnd() * tema.itens.length)];
     let o; try { o = makeScenery(asset, tema.cor && asset === 'pedregulho' ? { cor: tema.cor } : {}); } catch { continue; }
     const caixa = new THREE.Box3().setFromObject(o); const h = caixa.max.y - caixa.min.y;
     if (corredor(x, z, 1.6) || tapa(x, z, h)) continue;
+    let px = x; let pz = z; let giro = rnd() * Math.PI * 2;
+    if (v7Dentro) { // V7: nada em cima dos móveis do cômodo; o que é alto encosta na parede, de frente para dentro
+      const enc = encostar(x, z, h, caixa);
+      if (!enc) continue;
+      [px, pz] = enc.pos; if (enc.giro !== null) giro = enc.giro;
+      const sx = (caixa.max.x - caixa.min.x) / 2; const sz = (caixa.max.z - caixa.min.z) / 2; const r = enc.giro !== null ? 0 : Math.hypot(sx, sz) - Math.max(sx, sz);
+      const ex = (enc.giro !== null && Math.abs(Math.sin(enc.giro)) > 0.5 ? sz : sx) + r; const ez = (enc.giro !== null && Math.abs(Math.sin(enc.giro)) > 0.5 ? sx : sz) + r;
+      const ret = { x0: px - ex, x1: px + ex, z0: pz - ez, z1: pz + ez };
+      if (ocupados.some((b) => ret.x0 < b.x1 + 0.15 && ret.x1 > b.x0 - 0.15 && ret.z0 < b.z1 + 0.15 && ret.z1 > b.z0 - 0.15)) continue;
+      ocupados.push(ret);
+    }
     if (ctx.lotes && assetParado(o)) fundirEstatico(o, { chave: `${asset}|det` });
-    o.position.set(x, 0, z); o.rotation.y = rnd() * Math.PI * 2;
+    o.position.set(px, 0, pz); o.rotation.y = giro;
     o.userData.secundario = true;
     grp.add(o); secundarios.push(o); n++;
   }
